@@ -14015,7 +14015,7 @@ msgstr "Số phút khiêu chiến mỗi lượt, 0 nghĩa là không giới hạ
 
 #: app/content/tasks/currencywars.py:57
 msgid "启用局内自动推荐攻略阵容"
-msgstr ""
+msgstr "Bật tự động dùng đội hình gợi ý trong trận"
 
 #: app/content/tasks/currencywars.py:58
 msgid "当读取自动推荐阵容失败时，会用你上面选的货币战争策略阵容"
@@ -14034,6 +14034,8 @@ msgstr "Đã đến thời gian giới hạn mỗi lượt, lượt chơi đã �
 #: module/search/setting_text.py:3
 msgid "启用局内自动推荐攻略阵容，失败时回退到所选货币战争策略阵容"
 msgstr ""
+"Bật tự động dùng đội hình gợi ý trong trận, khi thất bại sẽ quay về đội hình"
+" chiến lược Chiến Tranh Tiền Tệ đã chọn"
 
 #: module/special_catalog.py:72
 msgid "先进入游戏，停在大世界、活动札记或厨房里"
@@ -14976,200 +14978,237 @@ msgstr "Chế độ PlayCover chưa hỗ trợ sao chép chữ"
 #: app/card/playcover_setting_cards.py:10
 msgid "逐项检查这台 Mac 能不能通过 PlayCover 运行，不会启动游戏"
 msgstr ""
+"Kiểm tra từng mục xem máy Mac này có chạy được bằng PlayCover không, không "
+"mở game"
 
 #: app/content/backend.py:27
 msgid "PlayCover"
-msgstr ""
+msgstr "PlayCover"
 
 #: app/content/backend.py:38
 msgid "在 Mac 上运行 iOS 版游戏。"
-msgstr ""
+msgstr "Chạy bản game iOS trên Mac."
 
 #: app/content/settings/run_mode.py:175
 msgid "环境检查会连接游戏，请等任务结束后再检查"
 msgstr ""
+"Kiểm tra môi trường sẽ kết nối với game, hãy đợi nhiệm vụ kết thúc rồi kiểm "
+"tra"
 
 #: app/main_window.py:1721
 msgid "PlayCover 不需要单独启动游戏"
-msgstr ""
+msgstr "Với PlayCover không cần tự mở game riêng"
 
 #: app/main_window.py:1722
 msgid "运行任务时会自动在后台启动游戏，也可以直接在 PlayCover 中打开"
 msgstr ""
+"Khi chạy nhiệm vụ, game sẽ tự mở ở chế độ nền, bạn cũng có thể mở thẳng "
+"trong PlayCover"
 
 #: app/pages/run_mode.py:168
 msgid "这台电脑不能使用「{name}」运行方式，请重新选择。"
-msgstr ""
+msgstr "Máy tính này không dùng được cách chạy «{name}», hãy chọn lại."
 
 #: app/setup/dialog.py:237
 msgid "PlayCover、云游戏或安卓设备"
-msgstr ""
+msgstr "PlayCover, Cloud hoặc thiết bị Android"
 
 #: app/setup/steps.py:31
 msgid "在 Mac 上运行 iOS 版游戏，不占用鼠标，游戏窗口可以被遮挡"
 msgstr ""
+"Chạy bản game iOS trên Mac, không chiếm chuột, cửa sổ game có thể bị che"
 
 #: app/setup/steps.py:32
 msgid "实验性功能，只支持清体力、每日实训、领取奖励和历战余响"
 msgstr ""
+"Tính năng thử nghiệm, chỉ hỗ trợ Tiêu thể lực, Huấn luyện hằng ngày, Nhận "
+"thưởng và Dư Âm Chiến Đấu"
 
 #: app/setup/steps.py:33
 msgid "需要支持 MaaTools 的 PlayCover 版本，任务期间游戏窗口不能最小化"
 msgstr ""
+"Cần bản PlayCover có hỗ trợ MaaTools, trong lúc chạy nhiệm vụ không được thu"
+" nhỏ cửa sổ game"
 
 #: app/setup/steps.py:441
 msgid "安装支持 MaaTools 的 PlayCover 版本（hguandl/PlayCover），在其中安装星穹铁道 iOS 版并手动登录一次"
 msgstr ""
+"Cài bản PlayCover có hỗ trợ MaaTools (hguandl/PlayCover), cài Honkai: Star "
+"Rail bản iOS trong đó và tự đăng nhập một lần"
 
 #: app/setup/steps.py:442
 msgid "在 PlayCover 中右键游戏 › 设置，开启 MaaTools，分辨率选 1280×720，关闭键位映射"
 msgstr ""
+"Trong PlayCover, nhấp chuột phải vào game › Cài đặt, bật MaaTools, chọn độ "
+"phân giải 1280×720, tắt ánh xạ phím"
 
 #: app/setup/steps.py:443
 msgid "运行任务时会自动在后台启动游戏；国服和国际服都装了时，请先打开要运行的那一个"
 msgstr ""
+"Khi chạy nhiệm vụ, game sẽ tự mở ở chế độ nền; nếu cài cả bản máy chủ Trung "
+"Quốc lẫn bản quốc tế, hãy mở trước bản muốn chạy"
 
 #: app/setup/steps.py:472
 msgid "准备 PlayCover"
-msgstr ""
+msgstr "Chuẩn bị PlayCover"
 
 #: app/setup/steps.py:482
 msgid "小助手通过 PlayCover 的 MaaTools 接口截图和点击，不需要选择游戏路径。"
 msgstr ""
+"Trợ lý chụp màn hình và bấm qua giao diện MaaTools của PlayCover, không cần "
+"chọn đường dẫn game."
 
 #: app/tools/playcover_service.py:22
 msgid "芯片"
-msgstr ""
+msgstr "Chip"
 
 #: app/tools/playcover_service.py:25
 msgid "MaaTools"
-msgstr ""
+msgstr "MaaTools"
 
 #: app/tools/playcover_service.py:33
 msgid "仅支持 Apple Silicon"
-msgstr ""
+msgstr "Chỉ hỗ trợ Apple Silicon"
 
 #: app/tools/playcover_service.py:35
 msgid "没有找到 PlayCover"
-msgstr ""
+msgstr "Không tìm thấy PlayCover"
 
 #: app/tools/playcover_service.py:38
 msgid "PlayCover 中没有安装星穹铁道"
-msgstr ""
+msgstr "Chưa cài Honkai: Star Rail trong PlayCover"
 
 #: app/tools/playcover_service.py:45
 msgid "没有读到 PlayCover 中的游戏设置，将按默认端口 1717 连接"
 msgstr ""
+"Không đọc được cài đặt game trong PlayCover, sẽ kết nối theo cổng mặc định "
+"1717"
 
 #: app/tools/playcover_service.py:45
 msgid "请在 PlayCover 中打开这个游戏的设置，确认已开启 MaaTools"
-msgstr ""
+msgstr "Hãy mở cài đặt của game này trong PlayCover, xác nhận đã bật MaaTools"
 
 #: app/tools/playcover_service.py:48
 msgid "没有开启"
-msgstr ""
+msgstr "Chưa bật"
 
 #: app/tools/playcover_service.py:48
 msgid ""
 "请在 PlayCover 中右键游戏 › 设置，开启 MaaTools 后完全退出并重新打开游戏。设置里没有 MaaTools 时，说明当前 "
 "PlayCover 不是支持 MaaTools 的版本"
 msgstr ""
+"Trong PlayCover, nhấp chuột phải vào game › Cài đặt, bật MaaTools rồi thoát "
+"hẳn và mở lại game. Nếu trong cài đặt không có MaaTools, nghĩa là bản "
+"PlayCover hiện tại không hỗ trợ MaaTools"
 
 #: app/tools/playcover_service.py:51
 msgid "已开启，端口 {port}"
-msgstr ""
+msgstr "Đã bật, cổng {port}"
 
 #: app/tools/playcover_service.py:71
 msgid "这台电脑不是 Apple Silicon 芯片的 Mac"
-msgstr ""
+msgstr "Máy tính này không phải Mac chip Apple Silicon"
 
 #: app/tools/playcover_service.py:72
 msgid "PlayCover 运行方式仅支持 Apple Silicon 芯片的 Mac，请改用云·星穹铁道或安卓设备"
 msgstr ""
+"Cách chạy PlayCover chỉ hỗ trợ Mac chip Apple Silicon, hãy chuyển sang Cloud"
+" Star Rail hoặc thiết bị Android"
 
 #: app/tools/playcover_service.py:74
 msgid "Apple Silicon"
-msgstr ""
+msgstr "Apple Silicon"
 
 #: app/tools/playcover_service.py:78
 msgid "请安装支持 MaaTools 的 PlayCover 版本（hguandl/PlayCover），并在其中安装星穹铁道 iOS 版"
 msgstr ""
+"Hãy cài bản PlayCover có hỗ trợ MaaTools (hguandl/PlayCover) và cài Honkai: "
+"Star Rail bản iOS trong đó"
 
 #: app/tools/playcover_service.py:80
 msgid "已安装"
-msgstr ""
+msgstr "Đã cài"
 
 #: app/tools/playcover_service.py:89
 msgid "国服和国际服都已安装"
-msgstr ""
+msgstr "Đã cài cả bản máy chủ Trung Quốc lẫn bản quốc tế"
 
 #: app/tools/playcover_service.py:89
 msgid "运行任务前，请先打开要运行的那一个"
-msgstr ""
+msgstr "Trước khi chạy nhiệm vụ, hãy mở bản muốn chạy"
 
 #: app/tools/playcover_service.py:92
 msgid "{client}：{detail}"
-msgstr ""
+msgstr "{client}: {detail}"
 
 #: app/tools/playcover_service.py:95
 msgid "游戏没有运行，打开要运行的那一个游戏后可以检查连接"
-msgstr ""
+msgstr "Game chưa chạy, mở bản game muốn chạy rồi có thể kiểm tra kết nối"
 
 #: app/tools/playcover_service.py:98
 msgid "{client}（{bundle}），正在运行"
-msgstr ""
+msgstr "{client} ({bundle}), đang chạy"
 
 #: app/tools/playcover_service.py:98
 msgid "{client}（{bundle}）"
-msgstr ""
+msgstr "{client} ({bundle})"
 
 #: app/tools/playcover_service.py:106
 msgid "游戏没有运行。运行任务时会自动在后台启动游戏"
-msgstr ""
+msgstr "Game chưa chạy. Khi chạy nhiệm vụ, game sẽ tự mở ở chế độ nền"
 
 #: app/tools/playcover_service.py:107
 msgid "想现在检查连接，可以先在 PlayCover 中打开游戏，再重新检查"
 msgstr ""
+"Muốn kiểm tra kết nối ngay, hãy mở game trong PlayCover rồi kiểm tra lại"
 
 #: app/tools/playcover_service.py:114
 msgid "开启 MaaTools 或修改端口后，需要完全退出游戏再重新打开"
-msgstr ""
+msgstr "Sau khi bật MaaTools hoặc đổi cổng, cần thoát hẳn game rồi mở lại"
 
 #: app/tools/playcover_service.py:117
 msgid "已连接，画面 {width}×{height}，MaaTools 协议 v{version}"
-msgstr ""
+msgstr "Đã kết nối, hình ảnh {width}×{height}, giao thức MaaTools v{version}"
 
 #: app/tools/playcover_service.py:120
 msgid "游戏窗口已最小化。运行任务前请还原窗口；窗口可以被遮挡或放在其他屏幕，但不能最小化"
 msgstr ""
+"Cửa sổ game đang bị thu nhỏ. Hãy mở lại cửa sổ trước khi chạy nhiệm vụ; cửa "
+"sổ có thể bị che hoặc nằm ở màn hình khác, nhưng không được thu nhỏ"
 
 #: app/tools/playcover_service.py:122
 msgid "截图会缩放到 1280×720，建议在 PlayCover 的游戏设置中把分辨率设为 1280×720"
 msgstr ""
+"Ảnh chụp sẽ được co giãn về 1280×720, nên đặt độ phân giải 1280×720 trong "
+"cài đặt game của PlayCover"
 
 #: app/pages/run_mode.py:16
 msgid "仅 Apple Silicon"
-msgstr ""
+msgstr "Chỉ Apple Silicon"
 
 #: app/pages/run_mode.py:18
 msgid "通过 PlayCover 在 Mac 上运行 iOS 版游戏，支持清体力、每日实训、领奖和历战余响。"
 msgstr ""
+"Chạy bản game iOS trên Mac qua PlayCover, hỗ trợ Tiêu thể lực, Huấn luyện "
+"hằng ngày, Nhận thưởng và Dư Âm Chiến Đấu."
 
 #: app/tools/playcover_service.py:90
 msgid "国服和国际服正在同时运行"
-msgstr ""
+msgstr "Bản máy chủ Trung Quốc và bản quốc tế đang chạy cùng lúc"
 
 #: app/tools/playcover_service.py:90
 msgid "请先关闭不需要的那一个，只保留要运行的游戏"
-msgstr ""
+msgstr "Hãy đóng bản không cần, chỉ giữ lại bản game muốn chạy"
 
 #: app/tools/playcover_service.py:91
 msgid "两个游戏正在同时运行，只保留一个后可以检查连接"
 msgstr ""
+"Hai bản game đang chạy cùng lúc, chỉ giữ lại một bản rồi có thể kiểm tra kết"
+" nối"
 
 #: module/accounts/reasons.py:5
 msgid "本周期已完成"
-msgstr ""
+msgstr "Đã xong trong chu kỳ này"
 
 #~ msgid "无效的 control_backend：{value}，可选值为 local、cloud、adb"
 #~ msgstr ""
