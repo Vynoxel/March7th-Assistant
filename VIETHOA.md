@@ -1,38 +1,32 @@
-# Việt hoá March7thAssistant
+# Việt hóa March7thAssistant
 
-Dữ liệu bản địa hoá lấy từ [moesnow/March7thAssistant](https://github.com/moesnow/March7thAssistant)
-(commit `10680a2`, 2026-12-09, giấy phép GPL-3.0, xem `LICENSE`). Upstream **chưa có tiếng Việt**,
-nên repo này gom mọi thứ cần để dịch, giữ nguyên đường dẫn như upstream.
+Repo này là bản Việt hóa của [moesnow/March7thAssistant](https://github.com/moesnow/March7thAssistant) (GPL-3.0). Bản gốc **không có tiếng Việt**, nên repo giữ phần tiếng Việt riêng và tự đồng bộ phần còn lại từ bản gốc.
+
+## Phần tiếng Việt
 
 | Đường dẫn | Nội dung |
 |---|---|
-| `assets/locales/vi_VN/LC_MESSAGES/march7th.po` | **File cần dịch**: 3426 chuỗi, `msgstr` để trống |
-| `assets/locales/march7th.pot` | Template gốc (msgid là tiếng Trung giản thể) |
-| `assets/locales/{en_US,ja_JP,ko_KR,zh_CN,zh_TW}/…` | Bản dịch có sẵn để tham khảo (nên dịch theo `en_US`) |
-| `assets/docs/*.md`, `*_en_US.md` | 6 tài liệu UI cần dịch thành `{Tên}_vi_VN.md` |
-| `assets/config/*_names.json`, `special_programs.jsonc` | Tên nhân vật/phó bản được đưa qua `tr()` |
-| `module/localization/`, `tools/i18n/`, `app/common/translator.py` | Code runtime + công cụ (đã thêm `vi_VN`) |
-| `I18N.md` | Hướng dẫn i18n gốc (tiếng Trung) |
+| `assets/locales/vi_VN/LC_MESSAGES/march7th.po` | Giao diện máy tính (msgid tiếng Trung giản thể) |
+| `assets/docs/*_vi_VN.md` | Tài liệu tiếng Việt, gồm cả Changelog |
+| `Android/app/src/main/res/values-vi/strings.xml` | Giao diện Android |
+| `Android/app/src/main/python/android_vi_logs.py` | Nhật ký chạy trên Android (phần Python) |
+| `Android/app/src/main/kotlin/top/m7a/ViAppLog.kt` | Nhật ký do app Android tự ghi |
+| `Android/app/src/main/kotlin/top/m7a/ViGameNames.kt` | Tên phó bản, nhân vật trên Android (tự sinh từ file .po) |
+| `.github/README.md`, `.github/CHUC_NANG.md`, `.github/CHANGELOG_VIETHOA.md` | README, danh sách chức năng, changelog Việt hóa |
 
-Quy tắc chính (theo `I18N.md`): giữ nguyên placeholder như `{count}`, `{name}`; chuỗi chưa dịch để trống
-(không chép tiếng Anh vào); tiếng Việt dùng dấu câu nửa độ rộng `, . : ! ?`; số nhiều chỉ có `msgstr[0]`.
+Quy tắc dịch (theo `I18N.md` của bản gốc): giữ nguyên placeholder như `{count}`, `%1$s`; dấu câu nửa độ rộng `, . : ! ?`; thuật ngữ game theo tên tiếng Việt chính thức (Sức Mạnh Khai Phá, Dư Âm Chiến Đấu, Đài Hoa Nhân Tạo, Hư Ảnh Ngưng Đọng, Hang Động Xâm Thực, Vinh Dự Vô Danh, Ngọc Ánh Sao…).
 
-Để chạy thử: chép `assets/locales/vi_VN/`, `module/localization/languages.py` và `tools/i18n/__init__.py`
-vào bản clone upstream, rồi chạy `python -m tools.i18n compile` và `python -m tools.i18n check`.
+## Tự đồng bộ với bản gốc
 
-## Tự động đồng bộ với upstream
+`.github/workflows/sync-upstream.yml` kiểm tra repo gốc 5 phút một lần (hoặc bấm tay ở tab Actions → "Sync upstream" → "Run workflow"). Có commit mới thì lấy nhánh `main` của bản gốc ghi đè lên repo này, commit, rồi tự bắt đầu build. Commit đã đồng bộ ghi ở `.github/sync/UPSTREAM_COMMIT`.
 
-Workflow `.github/workflows/sync-upstream.yml` kiểm tra repo gốc 5 phút một lần (hoặc bấm tay ở tab Actions →
-"Sync upstream" → "Run workflow"). Nó lấy bản mới nhất của nhánh `main` upstream, ghi đè lên repo này
-rồi commit, chỉ khi upstream có thay đổi. Commit upstream đã đồng bộ được ghi ở `.github/sync/UPSTREAM_COMMIT`.
-
-Giữ nguyên khi đồng bộ (không bị upstream ghi đè):
-- `assets/locales/vi_VN/`: được dựng lại theo `march7th.pot` mới của upstream, giữ mọi chuỗi đã dịch;
-  chuỗi đã dịch mà upstream bỏ đi được giữ ở cuối file dạng `#~`.
-- `assets/docs/*_vi_VN.md`, `VIETHOA.md`, `.github/workflows/`, `.github/sync/`.
-- Đăng ký `vi_VN` trong `module/localization/languages.py` và `tools/i18n/__init__.py` được thêm lại
-  sau mỗi lần đồng bộ. Nếu upstream đổi cấu trúc hai file đó, workflow sẽ báo lỗi thay vì âm thầm bỏ qua.
-
-Mọi file khác phải giống hệt upstream: sửa ở đây sẽ bị ghi đè ở lần đồng bộ sau.
+Sau mỗi lần đồng bộ:
+- `add_vi_vn.py` đăng ký lại `vi_VN` và dựng lại file .po theo `march7th.pot` mới, giữ mọi chuỗi đã dịch. Chuỗi mới để trống (hiện tiếng Trung) cho tới khi được dịch.
+- `patch_android_vi.py` gắn lại các chỉnh sửa riêng: cập nhật trong app lấy từ repo này, client VN, link «Trang Việt hóa», dịch nhật ký, tải lại khi rớt mạng, APK arm64. Nếu bản gốc đổi code ở chỗ cần sửa, script báo lỗi chứ không bỏ qua.
+- Các file trong bảng trên, `.github/workflows/`, `.github/sync/` không bị ghi đè. Mọi file khác giống hệt bản gốc.
 
 Chạy tay trên máy: `pip install polib && bash .github/sync/sync_upstream.sh` (chỉ stage, không commit).
+
+## Phát hành
+
+`.github/workflows/android-vi.yml` build APK (bản đầy đủ và bản arm64), bản Windows và Docker image, rồi tạo release `v<bản gốc>.<n>`. Lần đồng bộ tự động chỉ ra release khi bản gốc lên số phiên bản mới; sửa phần tiếng Việt (push vào `Android/`, `assets/locales/`, `.github/CHANGELOG_VIETHOA.md`) thì ra release ngay.

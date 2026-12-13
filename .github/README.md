@@ -30,14 +30,23 @@ Gặp sự cố, hãy xem trước khi hỏi: [Câu hỏi thường gặp](../as
 
 </div>
 
-> Đây là bản Việt hóa của [moesnow/March7thAssistant](https://github.com/moesnow/March7thAssistant) (giấy phép GPL-3.0). Repo tự đồng bộ với repo gốc khoảng 5 phút một lần và thêm giao diện, nhật ký, tài liệu tiếng Việt. Chi tiết Việt hóa xem [VIETHOA.md](../VIETHOA.md).
+> Đây là bản Việt hóa của [moesnow/March7thAssistant](https://github.com/moesnow/March7thAssistant) (giấy phép GPL-3.0). Repo tự đồng bộ với repo gốc khoảng 5 phút một lần và thêm giao diện, nhật ký, tài liệu tiếng Việt. Danh sách chức năng theo nền tảng xem [CHUC_NANG.md](CHUC_NANG.md), thay đổi của bản Việt hóa xem [CHANGELOG_VIETHOA.md](CHANGELOG_VIETHOA.md), cách Việt hóa và đồng bộ xem [VIETHOA.md](../VIETHOA.md).
+
+## Khác gì so với bản gốc
+
+- Giao diện máy tính, giao diện Android, nhật ký chạy trên Android, tài liệu và thông báo cập nhật đều bằng tiếng Việt; thuật ngữ game theo tên tiếng Việt (Sức Mạnh Khai Phá, Dư Âm Chiến Đấu, Đài Hoa Nhân Tạo, Vinh Dự Vô Danh…)
+- Android hỗ trợ thêm **client Việt Nam** (`com.HoYoverse.hkrpgvn`, 3T Online)
+- Có APK riêng cho điện thoại arm64, nhẹ hơn khoảng 47 MB; cập nhật trong app tự chọn đúng bản, tự tải tiếp khi rớt mạng
+- Cập nhật trong app (Android và Windows) lấy từ repo này; thông báo cập nhật tách thẻ «Việt hóa» và thẻ bản gốc
+- Số phiên bản dạng `v<bản gốc>.<n>`, ví dụ `v2026.12.12.3` là lần phát hành thứ 3 dựa trên bản gốc `v2026.12.12`
 
 ## Tính năng
 
 - **Hằng ngày**: Tiêu thể lực, Huấn luyện hằng ngày, nhận thưởng, Ủy thác, dọn bản đồ
 - **Hằng tuần**: Dư Âm Chiến Đấu, Vũ Trụ Mô Phỏng, Vũ Trụ Phân Kỳ, Chiến Tranh Tiền Tệ, Hồi Ức Hỗn Độn, Truyện Hư Cấu, Ảo Ảnh Tận Thế
 - **Cloud Star Rail**: hỗ trợ chạy nền, chạy không cửa sổ và chạy bằng [Docker](../assets/docs/Docker_vi_VN.md)
-- **Bản Android**: cài thẳng lên điện thoại, game chạy trong màn hình ảo ở nền, hỗ trợ Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md)
+- **Bản Android**: cài thẳng lên điện thoại, game chạy trong màn hình ảo ở nền, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và Nhận thưởng, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md)
+- **PlayCover (macOS, thử nghiệm)**: chạy bản game iOS trên Mac chip Apple Silicon, không chiếm chuột, xem [PlayCover (macOS)](../assets/docs/PlayCover_vi_VN.md)
 - **Luân phiên nhiều tài khoản**: bản Windows chạy client trên máy có thể thêm nhiều tài khoản và làm nhiệm vụ lần lượt theo thứ tự; máy chủ chính thức Trung Quốc đổi tài khoản ngay trong khung đăng nhập của game, lịch hẹn giờ và `m7a.exe --account` cũng chạy được theo tài khoản, xem [Chi tiết tính năng và cài đặt](../assets/docs/Reference_vi_VN.md)
 - **Xuất lịch sử Warp**: hỗ trợ chuẩn [UIGF](https://uigf.org/zh/standards/uigf.html)/[SRGF](https://uigf.org/zh/standards/srgf.html)
 - **Hộp công cụ**: tự động hội thoại, mở khóa FPS, mã đổi quà, chế độ cảm ứng
@@ -55,6 +64,7 @@ Chi tiết xem phần cài đặt trong giao diện hoặc [file cấu hình](..
 
 ## Lưu ý
 
+- Ngôn ngữ **chữ trong game** phải đặt là **Tiếng Trung giản thể (简体中文)**, vì trợ lý nhận diện màn hình bằng chữ Trung; tiếng Việt chỉ là giao diện của trợ lý. Giọng nói trong game để ngôn ngữ nào cũng được
 - Lỗi về tính năng của trợ lý hãy báo ở [Issue của repo gốc](https://github.com/moesnow/March7thAssistant/issues), hỏi đáp thảo luận ở [Discussions](https://github.com/moesnow/March7thAssistant/discussions)
 - Lỗi dịch hoặc chữ tiếng Việt khó hiểu hãy báo ở [Issue của repo này](https://github.com/Vynoxel/March7th-Assistant/issues)
 - Hoan nghênh [PR](https://github.com/moesnow/March7thAssistant/pulls) cho repo gốc, trước khi gửi hãy đọc [Hướng dẫn đóng góp](../CONTRIBUTING.md)
@@ -65,6 +75,7 @@ Chi tiết xem phần cài đặt trong giao diện hoặc [file cấu hình](..
 
 - Bản này ký bằng khóa riêng, khác bản chính thức: hãy gỡ bản chính thức (三月七小助手) trước khi cài lần đầu.
 - Mục «Cập nhật ứng dụng» trong app kiểm tra và tải bản mới từ repo này, kèm thông báo cập nhật tiếng Việt.
+- Khi cài mà báo «gói cài không có chữ ký / không chứa chứng chỉ», nghĩa là file tải chưa đủ hoặc bị hỏng: xóa APK rồi tải lại.
 
 **Windows (giao diện Tiếng Việt):** tải `March7thAssistant_full.7z` (hoặc `.zip`) ở [bản phát hành mới nhất của repo này](https://github.com/Vynoxel/March7th-Assistant/releases/latest), giải nén rồi bấm đúp `March7th Launcher.exe` có biểu tượng March 7th để mở giao diện. Giao diện mặc định là Tiếng Việt, và mục cập nhật trong app tải bản mới từ repo này.
 
