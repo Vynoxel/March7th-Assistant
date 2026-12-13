@@ -15167,6 +15167,10 @@ msgstr ""
 msgid "两个游戏正在同时运行，只保留一个后可以检查连接"
 msgstr ""
 
+#: module/accounts/reasons.py:5
+msgid "本周期已完成"
+msgstr ""
+
 #~ msgid "无效的 control_backend：{value}，可选值为 local、cloud、adb"
 #~ msgstr ""
 #~ "control_backend không hợp lệ: {value}, giá trị có thể chọn là local, cloud, "
