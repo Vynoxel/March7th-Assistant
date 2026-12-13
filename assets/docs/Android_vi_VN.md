@@ -45,6 +45,7 @@ Các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ, c�
    - **GitHub**: miễn phí, tên tệp là `March7thAssistant_full_android.apk`. Truy cập từ Trung Quốc đại lục có thể rất chậm, thậm chí không kết nối được.
 2. Tải xong thì mở gói cài. Nếu hệ thống báo "không cho phép cài ứng dụng không rõ nguồn gốc", hãy cho phép trình duyệt (hoặc trình quản lý tệp) cài ứng dụng theo hướng dẫn, quay lại rồi bấm cài lần nữa.
 3. Một số điện thoại sẽ báo "ứng dụng rủi ro", "chưa được kiểm tra", hoặc bị "chế độ thuần" (pure mode) chặn, đó là vì trợ lý không được tải từ cửa hàng ứng dụng. Xác nhận gói cài đến từ trang chính thức hoặc GitHub rồi cho phép cài theo hướng dẫn của hệ thống là được.
+4. Nếu khi cài báo "Cài đặt thất bại", "Gói cài không chứa chứng chỉ nào", "Gói cài không có file chữ ký", nghĩa là gói cài tải chưa đủ hoặc bị hỏng khi tải (gói cài chính thức đều có chữ ký). Xóa file APK đã tải rồi tải lại; nếu lặp lại nhiều lần thì đổi trình duyệt hoặc mạng.
 
 > Trợ lý March 7th hoàn toàn miễn phí, nếu bạn phải trả tiền để có nó, hãy hoàn tiền ngay và tố cáo người bán.
 

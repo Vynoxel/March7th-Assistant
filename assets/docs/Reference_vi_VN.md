@@ -9,8 +9,8 @@ Lần đầu dùng hãy xem [Hướng dẫn sử dụng](/assets/docs/Tutorial_v
 | Nền tảng | Game cục bộ | Game đám mây | Thiết bị di động |
 |------|---------|--------|--------|
 | Windows | ✅ | ✅ | ✅ (ADB) |
-| macOS | ❌ | ✅ | ❌ |
-| Linux | ❌ | ✅ | ❌ |
+| macOS | ❌ | ✅ | ✅ (ADB), ⚠️ (PlayCover, thử nghiệm) |
+| Linux | ❌ | ✅ | ✅ (ADB) |
 | Docker | ❌ | ✅ | ❌ |
 | Android | ❌ | ✅ (Termux) | ✅ (bản Android) |
 
@@ -18,12 +18,13 @@ Lần đầu dùng hãy xem [Hướng dẫn sử dụng](/assets/docs/Tutorial_v
 
 **Cloud Star Rail** hỗ trợ Windows, macOS, Linux và Android. Người dùng macOS, Linux có thể chạy từ mã nguồn, cũng có thể [triển khai bằng Docker](/assets/docs/Docker_vi_VN.md). Điện thoại Android khuyên dùng thẳng [bản Android](/assets/docs/Android_vi_VN.md), muốn chạy game đám mây trong Termux có thể tham khảo [Triển khai Termux trên Android](/assets/docs/Termux_vi_VN.md). Bật Cloud Star Rail rồi, các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Vũ Trụ Phân Kỳ không còn cần cửa sổ cố định, có thể chạy nền. Càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn phải giữ toàn màn hình ở cửa sổ chính.
 
-**Thiết bị di động** nghĩa là game chạy trên điện thoại, máy tính bảng Android hoặc trình giả lập, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và nhận phần thưởng, các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ, càn quét bản đồ tạm chưa hỗ trợ. Hiện có hai cách dùng, dùng chung một quy trình di động, hỗ trợ cùng các nhiệm vụ:
+**Thiết bị di động** nghĩa là game chạy trên điện thoại, máy tính bảng Android, trình giả lập hoặc PlayCover trên macOS, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và nhận phần thưởng, các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ, càn quét bản đồ tạm chưa hỗ trợ. Hiện có ba cách dùng, dùng chung một quy trình di động, các nhiệm vụ hỗ trợ về cơ bản giống nhau:
 
 - **Bản Android**: cài thẳng trên điện thoại hoặc máy tính bảng Android, nhờ Shizuku hoặc Root để chạy game ở nền, chi tiết xem [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md).
-- **"Thiết bị Android" của bản máy tính**: ở "Cài đặt → Cách chạy" của bản máy tính Windows chọn "Thiết bị Android", kết nối điện thoại hoặc trình giả lập (như MuMu) qua ADB. Điện thoại không cần cài Shizuku, còn kết hợp được lịch hẹn giờ của bản máy tính. Cách kết nối xem mục "Thiết bị Android" bên dưới.
+- **"Thiết bị Android" của bản máy tính**: ở "Cài đặt → Cách chạy" của bản máy tính chọn "Thiết bị Android", kết nối điện thoại hoặc trình giả lập (như MuMu) qua ADB. Điện thoại không cần cài Shizuku, còn kết hợp được lịch hẹn giờ của bản máy tính. Cách kết nối xem mục "Thiết bị Android" bên dưới.
+- **"PlayCover" trên macOS (thử nghiệm)**: trên Mac chip Apple Silicon, chạy bản game iOS qua PlayCover có giao diện MaaTools, dùng lại cùng quy trình di động (tạm chưa hỗ trợ mã đổi quà), không chiếm chuột. Chi tiết xem [PlayCover (macOS)](/assets/docs/PlayCover_vi_VN.md).
 
-Dù dùng cách nào, thiết bị đều cần Android 10 trở lên, đã cài Honkai: Star Rail (server chính thức, server Bilibili, server quốc tế hoặc Cloud Star Rail), ngôn ngữ game đặt là Tiếng Trung giản thể và đã tự đăng nhập một lần. Trình giả lập nên đặt độ phân giải là 1280×720 (màn hình ngang, 240 DPI).
+Bản Android và "Thiết bị Android" của bản máy tính đều cần Android 10 trở lên, đã cài Honkai: Star Rail (server chính thức, server Bilibili, server quốc tế hoặc Cloud Star Rail), ngôn ngữ game đặt là Tiếng Trung giản thể và đã tự đăng nhập một lần. Trình giả lập nên đặt độ phân giải là 1280×720 (màn hình ngang, 240 DPI).
 
 Game cục bộ muốn vừa dùng máy tính vừa chạy, có thể chọn "Nền" ở "Cài đặt → Cách chạy → Client cục bộ → Chế độ thao tác cục bộ". Khi cần hoàn toàn không chiếm desktop hiện tại, khuyên dùng [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md) (thử nghiệm, cần Windows bản Pro hoặc Enterprise). Chi tiết xem [Chạy nền](/assets/docs/Background_vi_VN.md).
 
@@ -61,7 +62,7 @@ Muốn làm xong nhiệm vụ hằng ngày trước rồi mới chạy nội dun
 - Khi Huấn luyện hằng ngày hoặc nhận thưởng hằng ngày được xếp trước nhiệm vụ khác, cuối Chạy toàn bộ sẽ thêm một mục "Nhận thưởng kết thúc", nhận lại phần thưởng Huấn luyện và Vinh Dự Vô Danh mà các nhiệm vụ sau tiện tay hoàn thành.
 - Nhiệm vụ xếp trước dùng Sức Mạnh Khai Phá trước. Ví dụ khi bật "Tự chạy Chiết Xuất Trang Sức nhanh", xếp phần thưởng điểm Chiến Tranh Tiền Tệ trước Chuẩn bị hằng ngày thì Sức Mạnh Khai Phá sẽ được dùng cho Chiết Xuất Trang Sức trước.
 
-Khi cách chạy là "Thiết bị Android" hoặc dùng app bản Android, thứ tự Chạy toàn bộ cố định, không điều chỉnh được.
+Khi cách chạy là "Thiết bị Android", "PlayCover" hoặc dùng app bản Android, thứ tự Chạy toàn bộ cố định, không điều chỉnh được.
 
 ### Tiêu thể lực
 
@@ -328,7 +329,7 @@ Muốn tự điền tài khoản mật khẩu khi đăng nhập hết hạn, tr�
 
 ### Cách chạy
 
-"Nơi chạy game" ở trên cùng chọn Client cục bộ, Cloud Star Rail hoặc thiết bị Android, bên dưới chỉ hiển thị cài đặt của cách đã chọn.
+"Nơi chạy game" ở trên cùng: trên Windows và Linux hiện "Client cục bộ", "Cloud Star Rail", "Thiết bị Android" (trong đó "Client cục bộ" chỉ chọn được trên Windows, trên Linux bị làm mờ); trên macOS thì "PlayCover" (thử nghiệm) thay cho "Client cục bộ" (chỉ chọn được trên Mac chip Apple Silicon, trên Mac Intel bị làm mờ). "Cloud Star Rail" và "Thiết bị Android" chọn được trên Windows, macOS (kể cả Mac Intel) và Linux. Bên dưới chỉ hiển thị cài đặt của cách đã chọn.
 
 #### Client cục bộ
 
@@ -360,6 +361,12 @@ Thiết bị cần Android 10 trở lên, đã cài "Honkai: Star Rail" (máy ch
 Ở "Client game" chọn game cài trên thiết bị: máy chủ chính thức, máy chủ Bilibili, máy chủ quốc tế hoặc Cloud Star Rail. Khi chọn Cloud Star Rail, phía dưới trang này sẽ thêm nhóm "Cloud Star Rail", chỉ có ba mục: "Dùng thời lượng trả phí", "Thời gian xếp hàng tối đa (phút)" (dùng chung với game đám mây trên trình duyệt), và "Cho phép dùng dữ liệu di động" (khi thiết bị không kết nối Wi‑Fi có tiếp tục dùng dữ liệu di động để chơi không, mặc định không cho phép, lúc đó sẽ dừng nhiệm vụ lần này). Sau mỗi lượt nhiệm vụ kết thúc, kể cả khi lỗi hoặc bị dừng, trợ lý đều sẽ thoát game đám mây và đóng Cloud Star Rail.
 
 Kết nối rồi, trước tiên vào "Kiểm tra môi trường" bấm "Bắt đầu kiểm tra", xử lý các mục chưa đạt theo hướng dẫn. Kiểm tra môi trường sẽ chiếm thiết bị, hãy chờ nhiệm vụ kết thúc rồi mới kiểm tra. Đường dẫn adb, số serial thiết bị, loại thiết bị và thời lượng chạm trong "Cài đặt nâng cao" thường không cần sửa. Các bước chi tiết xem [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md).
+
+#### PlayCover
+
+Cách chạy thử nghiệm, chỉ hỗ trợ Mac chip Apple Silicon. Chọn rồi, trợ lý kết nối với Honkai: Star Rail bản iOS qua PlayCover có giao diện MaaTools, chạy Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và nhận phần thưởng (tạm chưa hỗ trợ mã đổi quà và nhập chữ).
+
+Client game và cổng được nhận tự động, không cần tự điền. Trước khi dùng, hãy bật MaaTools trong cài đặt game của PlayCover, đặt độ phân giải 1280×720 và tắt ánh xạ phím, ngôn ngữ trong game đặt Tiếng Trung giản thể và đã tự đăng nhập một lần. Chọn xong thì vào "Kiểm tra môi trường" bấm "Bắt đầu kiểm tra", xử lý các mục chưa đạt theo hướng dẫn (không mở game; khi nhiệm vụ đang chạy hãy đợi xong rồi mới kiểm tra). Trong lúc chạy nhiệm vụ, cửa sổ game có thể bị che nhưng không được thu nhỏ. Chi tiết xem [PlayCover (macOS)](/assets/docs/PlayCover_vi_VN.md).
 
 ### Game và khởi động
 

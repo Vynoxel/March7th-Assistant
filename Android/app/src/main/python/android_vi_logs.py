@@ -732,6 +732,8 @@ _TABLE = {
     '已领取{a}':
         'Đã nhận {a}',
 
+    # utils/runs.py
+    "运行 {a} 的停止原因未能写入：{b}": "Không ghi được lý do dừng của lần chạy {a}: {b}",
 }
 
 _FIELD = re.compile(r"\{(\w+)\}")

@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Dịch phần mới của bản gốc: thông báo kết quả lượt chạy (Android), tiến độ cập nhật, tài liệu PlayCover (macOS)
 - Đồng bộ với bản gốc 5 phút một lần thay vì 6 tiếng
 - Dịch phần mới của bản gốc: hướng dẫn và kiểm tra môi trường PlayCover (Mac)
 - Thuật ngữ theo wiki Việt: Dư Âm Chiến Đấu, Đài Hoa Nhân Tạo, Hư Ảnh Ngưng Đọng, Hang Động Xâm Thực, Vinh Dự Vô Danh, Chứng Nhận Tiếp Tế Đội Tàu, Ngọc Ánh Sao, Sức Mạnh Khai Phá Dự Bị, Vùng Không Biết, Rèn Luyện

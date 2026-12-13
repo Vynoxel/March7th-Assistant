@@ -15,6 +15,7 @@ Trợ lý cần một nơi để chạy game. Lần đầu mở, nó sẽ hỏi 
 | Client cục bộ | Honkai: Star Rail cài trên máy tính của bạn | Máy tính Windows, hỗ trợ mọi nhiệm vụ, khuyên dùng nhất |
 | Cloud Star Rail | Game đám mây trong trình duyệt | Máy Mac, Linux, hoặc người không muốn tốn card đồ họa, cần có thời lượng game đám mây |
 | Thiết bị Android | Điện thoại nối bằng cáp, hoặc trình giả lập Android trên máy tính | Người chỉ muốn Tiêu thể lực, làm Huấn luyện hằng ngày, cần Android 10 trở lên, hỗ trợ server chính thức, server Bilibili, server quốc tế và Cloud Star Rail |
+| PlayCover | Bản game iOS chạy qua PlayCover trên Mac | Mac chip Apple Silicon, hỗ trợ Tiêu thể lực, Huấn luyện hằng ngày, Nhận thưởng và Dư Âm Chiến Đấu |
 
 Nếu chọn "Client cục bộ", trước khi bắt đầu hãy kiểm tra mấy việc sau:
 
@@ -42,7 +43,7 @@ Thường không cần tự chỉnh độ phân giải: khi bật tự động �
 
 Sau khi đồng ý tuyên bố miễn trừ trách nhiệm, trợ lý sẽ mở trình hướng dẫn cài đặt lần đầu. Đi theo nó hết năm bước là xong phần cài đặt cơ bản.
 
-1. **Game chạy ở đâu?** Chọn "Client cục bộ", "Cloud Star Rail" hoặc "Thiết bị Android". Chơi trên máy tính Windows thì chọn Client cục bộ là được.
+1. **Game chạy ở đâu?** Chọn "Client cục bộ" (trên macOS là "PlayCover"), "Cloud Star Rail" hoặc "Thiết bị Android". Chơi trên máy tính Windows thì chọn Client cục bộ là được.
 2. **Tìm game.** Client cục bộ sẽ tự tìm game. Không tìm thấy thì bấm "Chọn StarRail.exe", vào thư mục cài game để chọn nó. Bản Epic cần bật "Khởi động qua Epic". Game đám mây và thiết bị Android ở bước này sẽ chọn trình duyệt hoặc kết nối thiết bị.
 3. **Mỗi ngày muốn trợ lý làm gì?** Bật các nhiệm vụ bạn muốn làm mỗi ngày, rồi chọn phó bản cần cày khi Tiêu thể lực. Cũng có thể bấm các tùy chọn sau "Chọn nhanh" để chọn một nhóm cùng lúc.
 4. **Khi nào chạy?** Chọn một trong ba: "Tôi tự bấm bắt đầu", "Chạy hẹn giờ hằng ngày", "Chạy sau khi đăng nhập Windows". Mục "Sau khi chạy xong" bên dưới có thể chọn tắt máy, ngủ… khi làm xong.
@@ -196,4 +197,5 @@ Khi tạm thời không báo cáo được (ví dụ mạng kém), bấm "Xuất
 - [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md): dùng trực tiếp trên điện thoại Android.
 - [Trợ lý AI](/assets/docs/Agent_vi_VN.md): để trợ lý AI giúp bạn điều khiển trợ lý.
 - [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md): chạy game trong một màn hình khác, hoàn toàn không chiếm màn hình hiện tại.
+- [PlayCover (macOS)](/assets/docs/PlayCover_vi_VN.md): chạy bản game iOS trên Mac Apple Silicon (thử nghiệm).
 - [Triển khai Docker](/assets/docs/Docker_vi_VN.md) và [Triển khai Termux trên Android](/assets/docs/Termux_vi_VN.md): chạy bằng game đám mây trên máy chủ hoặc điện thoại.

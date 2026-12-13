@@ -82,7 +82,7 @@
     <string name="notification_step">Đang thực hiện: %1$s (%2$d/%3$d)</string>
 
     <!-- Kết quả các bước của lượt này -->
-    <string name="result_title">Kết quả lượt này</string>
+    <string name="result_title">Kết quả lượt này · %1$s</string>
     <string name="step_running">Đang chạy</string>
     <string name="step_done">Đã hoàn thành</string>
     <string name="step_failed">Chưa hoàn thành</string>
@@ -115,8 +115,8 @@
     <string name="home_ready_detail">Game sẽ chạy trong màn hình ảo ở nền, bạn vẫn dùng điện thoại bình thường.</string>
     <string name="home_setup">Hãy cấp quyền trước</string>
     <string name="home_setup_detail">Trợ lý cần Shizuku hoặc Root để khởi động và điều khiển game ở nền.</string>
-    <string name="home_recovering">Đang kiểm tra phần còn sót của lần chạy trước</string>
-    <string name="home_recovering_detail">Lần trước chưa kết thúc bình thường, đang thu hồi màn hình ảo còn sót lại, sắp xong rồi.</string>
+    <string name="home_recovering">Đang kiểm tra âm thanh game</string>
+    <string name="home_recovering_detail">Đang kiểm tra xem có cần bật lại âm thanh game sau lần chạy trước không, vui lòng đợi.</string>
     <string name="home_preparing_detail">Đang tải mô hình nhận dạng chữ và khởi động dịch vụ trên thiết bị, thường chỉ mất vài giây.</string>
     <string name="home_launching">Đang khởi động game</string>
     <string name="home_launching_detail">Mất khoảng một đến hai phút. Trong lúc đó màn hình game sẽ hiện lên vài giây, lúc này đừng chạm vào màn hình, cũng đừng mở game trực tiếp từ màn hình chính, game sẽ tự chạy trong màn hình ảo ở nền.</string>
@@ -142,16 +142,16 @@
     <string name="home_running">Đang thực hiện %1$s</string>
     <string name="home_running_step">Đang %1$s (bước %2$d / %3$d)</string>
     <string name="home_running_detail">Bạn vẫn dùng điện thoại bình thường. Hãy giữ máy mở khóa, đừng bấm nút nguồn, cũng đừng mở game trực tiếp từ màn hình chính (có thể xem hình ảnh trực tiếp ở trang này).</string>
-    <string name="home_stopping_detail">Làm xong bước hiện tại sẽ dừng, sau đó giải phóng màn hình ảo.</string>
+    <string name="home_stopping_detail">Đang dừng lượt này, vui lòng đợi dọn dẹp xong.</string>
     <string name="home_cleaning_detail">Đang đóng phiên trên thiết bị, sắp xong rồi.</string>
     <string name="home_done">%1$s đã hoàn thành</string>
-    <string name="home_done_detail">Điểm năng động và chi tiết phần thưởng đều được ghi trong nhật ký.</string>
-    <string name="home_stopped_detail">Màn hình ảo đã được giải phóng, có thể bắt đầu lại bất cứ lúc nào.</string>
+    <string name="home_done_detail">Xem chi tiết lần chạy trong nhật ký.</string>
+    <string name="home_stopped_detail">Lượt này đã dừng, có thể bắt đầu lại.</string>
     <string name="home_failed">Lần này chưa hoàn thành</string>
-    <string name="home_failed_detail">Nguyên nhân và cách xử lý ở bên dưới, làm theo xong rồi bắt đầu lại.</string>
+    <string name="home_failed_detail">Xem chi tiết bên dưới, xác định nguyên nhân rồi thử lại.</string>
     <string name="pill_partial">Hoàn thành một phần</string>
-    <string name="home_partial">Có %1$d bước chưa hoàn thành</string>
-    <string name="home_partial_detail">Các bước còn lại vẫn chạy bình thường, chi tiết ở bên dưới.</string>
+    <string name="home_partial">Có %1$d bước bị lỗi</string>
+    <string name="home_partial_detail">Kết quả từng bước được liệt kê bên dưới.</string>
     <string name="home_permission">Cách cấp quyền</string>
     <string name="home_task">Nhiệm vụ hiện tại</string>
     <string name="home_task_change">Bấm để đổi</string>
@@ -449,12 +449,12 @@
     <string name="status_details">Chi tiết</string>
     <string name="status_service">Dịch vụ trên thiết bị</string>
     <string name="service_idle">Chưa khởi động</string>
-    <string name="service_recovering">Đang dọn phần còn sót</string>
+    <string name="service_recovering">Đang kiểm tra âm thanh game</string>
     <string name="service_starting">Đang khởi động</string>
     <string name="service_connected">Đã kết nối</string>
     <string name="service_cleaning">Đang đóng</string>
     <string name="service_idle_detail">Tự khởi động khi nhiệm vụ bắt đầu, tự thoát khi kết thúc</string>
-    <string name="service_recovering_detail">Đang thu hồi màn hình ảo còn sót lại từ lần kết thúc bất thường trước</string>
+    <string name="service_recovering_detail">Đang kiểm tra xem có cần bật lại âm thanh game sau lần chạy trước không.</string>
     <string name="service_starting_detail">Đang khởi động bằng cách cấp quyền đã chọn</string>
     <string name="service_connected_detail">Phụ trách lấy hình ảnh game và giả lập thao tác bấm</string>
     <string name="service_cleaning_detail">Đang đóng phiên và giải phóng màn hình ảo</string>
@@ -515,7 +515,7 @@
     <string name="feedback_busy">Nhiệm vụ vẫn đang chạy, kết thúc rồi hãy báo cáo.</string>
     <string name="feedback_empty">Chưa có bản ghi nào để báo cáo, hãy chạy một nhiệm vụ rồi quay lại.</string>
     <string name="feedback_run">Lượt này</string>
-    <string name="feedback_run_started">Bắt đầu lúc %1$s</string>
+    <string name="feedback_run_started">Ghi lúc %1$s</string>
     <string name="feedback_run_unfinished">Không kết thúc bình thường</string>
     <string name="feedback_contents">Sẽ gửi các nội dung sau</string>
     <string name="feedback_logs">Nhật ký chạy</string>
@@ -670,8 +670,8 @@
     <string name="error_asleep_advice">Trợ lý đã thử tự bật sáng màn hình, nhưng hệ thống vẫn tắt nó.\n1. Bật sáng và mở khóa màn hình rồi bắt đầu, tránh gập máy, cho vào túi hoặc bật chính sách buộc tắt màn hình.\n2. Trong lúc chạy đừng bấm nút nguồn.\n3. Muốn tắt màn hình tiết kiệm điện, hãy bật «Tắt màn hình khi game sẵn sàng» trong cài đặt.</string>
     <string name="error_inject_title">Hệ thống chặn thao tác bấm giả lập</string>
     <string name="error_inject_advice">Hãy bật công tắc tương ứng trong «Tùy chọn nhà phát triển» theo hãng điện thoại, chỉnh xong khởi động lại dịch vụ Shizuku rồi thử lại:\n• Xiaomi / Redmi (MIUI / HyperOS): bật «Gỡ lỗi USB (Cài đặt bảo mật)».\n• OPPO / OnePlus / realme (ColorOS / realme UI): bật «Tắt giám sát quyền»; từ ColorOS 16.0.7 đổi tên thành «Disable system optimization», nếu không thấy có thể tạm chuyển sang tiếng Anh, bật Disable system optimization ở cuối Developer options (phía trên Autofill) (trong cửa sổ bật lên chọn Turn on anyway ở dưới cùng), bật xong chuyển lại ngôn ngữ cũ.\n• vivo / iQOO: nếu máy có «Mô phỏng thao tác chạm qua USB», hãy bật lên.</string>
-    <string name="error_interrupted_title">Lần chạy trước bị dừng bất ngờ</string>
-    <string name="error_interrupted_advice">Lần trước trợ lý bị hệ thống đóng, màn hình ảo còn sót lại đã được kiểm tra và thu hồi, có thể bắt đầu lại ngay.\nNếu hay xảy ra:\n1. Đặt chế độ pin của trợ lý và game thành «Không hạn chế», và cho phép tự khởi động.\n2. Đừng dọn dẹp tất cả trong danh sách ứng dụng gần đây.</string>
+    <string name="error_interrupted_title">Không xác định được lần chạy trước có kết thúc bình thường không</string>
+    <string name="error_interrupted_advice">Hãy xem nhật ký của lần chạy trước, kiểm tra tình trạng game rồi bắt đầu lại.\nNếu hay gặp:\n1. Đặt chế độ tiết kiệm pin của trợ lý và game thành «Không giới hạn», và cho phép tự khởi động.\n2. Đừng dọn sạch ứng dụng trong danh sách gần đây.</string>
     <string name="error_disconnected_title">Mất kết nối với dịch vụ trên thiết bị</string>
     <string name="error_disconnected_advice">Trong lúc nhiệm vụ chạy, trợ lý bị mất kết nối với dịch vụ trên thiết bị, nguyên nhân thường gặp là trợ lý bị chuyển xuống nền rồi bị hệ thống đóng băng hoặc dọn đi, hoặc dịch vụ cấp quyền thoát giữa chừng. Nếu cần báo lỗi, hãy bấm «Báo cáo sự cố» trước khi thử lại để gửi bản ghi lượt này cho chúng tôi.\nNếu xảy ra nhiều lần:\n1. Trong cài đặt ứng dụng của hệ thống, đặt chế độ pin của trợ lý (và game) thành «Không hạn chế» hoặc «Cho phép hoạt động nền», và cho phép tự khởi động.\n2. Khi dùng Shizuku, hãy chắc chắn nó vẫn đang chạy và không bị hệ thống dọn đi.</string>
     <string name="error_shizuku_stopped_title">Dịch vụ Shizuku dừng giữa chừng</string>
@@ -681,7 +681,7 @@
     <string name="error_foreground_title">Hệ thống không cho phép khởi động nhiệm vụ nền</string>
     <string name="error_foreground_advice">1. Giữ trợ lý ở phía trước, rồi bấm bắt đầu lần nữa.\n2. Vẫn không được thì trong cài đặt ứng dụng của hệ thống, cho phép thông báo và đặt chế độ pin thành «Không hạn chế».</string>
     <string name="error_task_title">Nhiệm vụ chưa làm xong</string>
-    <string name="error_task_advice">Hãy xem vài dòng màu đỏ cuối cùng ở trang «Nhật ký» để biết nhiệm vụ dừng ở bước nào. Nếu cần báo lỗi, hãy bấm «Báo cáo sự cố» trước để gửi bản ghi lượt này cho chúng tôi, rồi thử lại.</string>
+    <string name="error_task_advice">Hãy xem các dòng lỗi của bước thất bại ở trang «Nhật ký». Nếu cần báo lỗi, hãy bấm «Báo cáo sự cố» trước để gửi bản ghi lượt này cho chúng tôi, rồi thử lại.</string>
     <string name="error_runtime_title">Lỗi khi chạy</string>
     <string name="error_runtime_advice">Trước khi thử lại, hãy bấm «Báo cáo sự cố» để gửi bản ghi lượt này cho chúng tôi.</string>
     <string name="error_unknown_title">Nhiệm vụ thất bại</string>
@@ -828,4 +828,8 @@
     <string name="update_cdk_read_failed">Không đọc được CDK đã lưu, vui lòng điền lại.</string>
     <string name="update_cdk_save_failed">Lưu CDK thất bại, vui lòng thử lại.</string>
     <string name="update_cdk_remove_failed">Xóa CDK thất bại, vui lòng thử lại.</string>
+    <string name="status_unknown_task">Không xác định được tên nhiệm vụ</string>
+    <string name="feedback_preparing">Đang chuẩn bị bản ghi lượt này, xong là có thể báo cáo.</string>
+    <string name="feedback_unavailable">Chuẩn bị bản ghi lượt này thất bại, không thể báo cáo hoặc xuất. Hãy xem chi tiết lỗi ở trang Nhật ký.</string>
+    <string name="feedback_unmatched_run">Bản ghi lưu gần nhất (không xác định được có thuộc lần chạy trước không)</string>
 </resources>
