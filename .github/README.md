@@ -30,7 +30,7 @@ Gặp sự cố, hãy xem trước khi hỏi: [Câu hỏi thường gặp](../as
 
 </div>
 
-> Đây là bản Việt hóa của [moesnow/March7thAssistant](https://github.com/moesnow/March7thAssistant) (giấy phép GPL-3.0). Repo tự đồng bộ với repo gốc 6 tiếng một lần và thêm giao diện, nhật ký, tài liệu tiếng Việt. Chi tiết Việt hóa xem [VIETHOA.md](../VIETHOA.md).
+> Đây là bản Việt hóa của [moesnow/March7thAssistant](https://github.com/moesnow/March7thAssistant) (giấy phép GPL-3.0). Repo tự đồng bộ với repo gốc khoảng 5 phút một lần và thêm giao diện, nhật ký, tài liệu tiếng Việt. Chi tiết Việt hóa xem [VIETHOA.md](../VIETHOA.md).
 
 ## Tính năng
 

@@ -2,11 +2,12 @@ name: Sync upstream
 
 on:
   schedule:
-    - cron: "37 */6 * * *"  # every 6 hours
+    - cron: "*/5 * * * *"  # every 5 minutes, GitHub's shortest schedule (runs can start a few minutes late)
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write  # start the Vietnamese build after a sync
 
 concurrency:
   group: sync-upstream
@@ -18,16 +19,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Cheap check first: most runs find nothing new and stop here.
+      - name: Check upstream for new commits
+        id: check
+        run: |
+          head=$(git ls-remote https://github.com/moesnow/March7thAssistant.git refs/heads/main | cut -f1)
+          [[ -n "$head" && "$head" == "$(< .github/sync/UPSTREAM_COMMIT)" ]] && echo "same=true" >> "$GITHUB_OUTPUT" || true
+
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.same != 'true'
         with:
           python-version: "3.13"
 
       - run: pip install polib
+        if: steps.check.outputs.same != 'true'
 
       - name: Mirror upstream, keep Vietnamese files
+        if: steps.check.outputs.same != 'true'
         run: bash .github/sync/sync_upstream.sh
 
       - name: Commit and push if upstream changed
+        if: steps.check.outputs.same != 'true'
         run: |
           if git diff --cached --quiet; then
             echo "Already up to date."
@@ -37,3 +49,7 @@ jobs:
           git config user.email "dov77471@gmail.com"
           git commit -m "Sync upstream moesnow/March7thAssistant@$(cut -c1-7 .github/sync/UPSTREAM_COMMIT)"
           git push
+          # Pushes made with GITHUB_TOKEN do not trigger push workflows, so start the build here.
+          gh workflow run android-vi.yml --ref main -f from_sync=true
+        env:
+          GH_TOKEN: ${{ github.token }}

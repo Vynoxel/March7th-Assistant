@@ -1,5 +1,5 @@
 # Builds the Android app and the Windows package (Vietnamese UI included) and publishes both as one
-# release of this repo, tagged <upstream version>-<run number> with the asset names the in-app
+# release of this repo, tagged <upstream version>.<n> with the asset names the in-app
 # updaters look for (APK; March7thAssistant_full.zip/.7z and update.7z for the desktop updater).
 # Signed with .github/sync/android-vi.keystore when the ANDROID_VI_KEY_PASSWORD secret is set
 # (the first such run creates the keystore and commits it), so new builds install over old ones.
@@ -8,23 +8,25 @@ name: Bản Tiếng Việt (Android + Windows)
 
 on:
   workflow_dispatch:
+    inputs:
+      from_sync:
+        description: Started by Sync upstream (release only on a new upstream version)
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
       - 'Android/**'
       - 'assets/locales/**'
       - '.github/CHANGELOG_VIETHOA.md'
-  # Sync pushes with GITHUB_TOKEN, which does not trigger push workflows.
-  workflow_run:
-    workflows: [Sync upstream]
-    types: [completed]
 
 permissions:
   contents: write
 
 concurrency:
   group: android-vi
-  cancel-in-progress: true
+  # A sync-started run must not cancel a build already in progress.
+  cancel-in-progress: ${{ !inputs.from_sync }}
 
 defaults:
   run:
@@ -50,7 +52,7 @@ jobs:
         with:
           ref: main
 
-      # Every release is a full 164 MB download for users, so the 6-hourly sync only releases
+      # Every release is a full 164 MB download for users, so a sync only releases
       # when upstream ships a new version; other changes go out with the next push or manual run.
       - name: Skip if this upstream version is already released
         id: skip
@@ -58,7 +60,7 @@ jobs:
           sha=$(git rev-parse HEAD)
           latest=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName -q .tagName 2>/dev/null || true)
           base=$(< assets/config/version.txt)
-          if [[ "$GITHUB_EVENT_NAME" == workflow_run && ( "$latest" == "$base."* || "$latest" == "$base-"* ) ]]; then
+          if [[ "${{ inputs.from_sync }}" == true && ( "$latest" == "$base."* || "$latest" == "$base-"* ) ]]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"

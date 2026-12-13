@@ -22,7 +22,7 @@ vào bản clone upstream, rồi chạy `python -m tools.i18n compile` và `pyth
 
 ## Tự động đồng bộ với upstream
 
-Workflow `.github/workflows/sync-upstream.yml` chạy 6 tiếng một lần (hoặc bấm tay ở tab Actions →
+Workflow `.github/workflows/sync-upstream.yml` kiểm tra repo gốc 5 phút một lần (hoặc bấm tay ở tab Actions →
 "Sync upstream" → "Run workflow"). Nó lấy bản mới nhất của nhánh `main` upstream, ghi đè lên repo này
 rồi commit, chỉ khi upstream có thay đổi. Commit upstream đã đồng bộ được ghi ở `.github/sync/UPSTREAM_COMMIT`.
 
