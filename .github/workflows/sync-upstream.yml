@@ -1,8 +1,10 @@
 name: Sync upstream
 
+# GitHub drops most runs of a 5-minute schedule, so each run polls upstream every 5 minutes for
+# almost 6 hours itself; the hourly schedule only makes sure such a run is always going.
 on:
   schedule:
-    - cron: "*/5 * * * *"  # every 5 minutes, GitHub's shortest schedule (runs can start a few minutes late)
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,40 +18,52 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
 
-      # Cheap check first: most runs find nothing new and stop here.
-      - name: Check upstream for new commits
-        id: check
-        run: |
-          head=$(git ls-remote https://github.com/moesnow/March7thAssistant.git refs/heads/main | cut -f1)
-          [[ -n "$head" && "$head" == "$(< .github/sync/UPSTREAM_COMMIT)" ]] && echo "same=true" >> "$GITHUB_OUTPUT" || true
-
       - uses: actions/setup-python@v5
-        if: steps.check.outputs.same != 'true'
         with:
           python-version: "3.13"
 
       - run: pip install polib
-        if: steps.check.outputs.same != 'true'
 
-      - name: Mirror upstream, keep Vietnamese files
-        if: steps.check.outputs.same != 'true'
-        run: bash .github/sync/sync_upstream.sh
-
-      - name: Commit and push if upstream changed
-        if: steps.check.outputs.same != 'true'
+      - name: Poll upstream every 5 minutes, mirror it and keep Vietnamese files
         run: |
-          if git diff --cached --quiet; then
-            echo "Already up to date."
-            exit 0
-          fi
           git config user.name "Vynoxel"
           git config user.email "dov77471@gmail.com"
-          git commit -m "Sync upstream moesnow/March7thAssistant@$(cut -c1-7 .github/sync/UPSTREAM_COMMIT)"
-          git push
-          # Pushes made with GITHUB_TOKEN do not trigger push workflows, so start the build here.
-          gh workflow run android-vi.yml --ref main -f from_sync=true
-        env:
-          GH_TOKEN: ${{ github.token }}
+          end=$((SECONDS + 340 * 60))
+          fails=0
+          while (( SECONDS < end )); do
+            head=$(git ls-remote https://github.com/moesnow/March7thAssistant.git refs/heads/main | cut -f1) || head=""
+            if [[ -n "$head" && "$head" != "$(< .github/sync/UPSTREAM_COMMIT)" ]]; then
+              # set -e is ignored inside an if/&& test, so run the subshell on its own and check $?
+              set +e
+              (
+                set -e
+                git pull -q --rebase origin main  # pick up Vietnamese commits pushed meanwhile
+                bash .github/sync/sync_upstream.sh
+                if ! git diff --cached --quiet; then
+                  git commit -q -m "Sync upstream moesnow/March7thAssistant@$(cut -c1-7 .github/sync/UPSTREAM_COMMIT)"
+                  git push -q || { git pull -q --rebase origin main && git push -q; }
+                  # Pushes made with GITHUB_TOKEN do not trigger push workflows, so start the build here.
+                  gh workflow run android-vi.yml --ref main -f from_sync=true
+                fi
+              )
+              rc=$?
+              set -e
+              if (( rc == 0 )); then
+                fails=0
+              else
+                fails=$((fails + 1))
+                echo "::warning::Sync attempt failed ($fails in a row), retrying in 5 minutes"
+                git fetch -q origin main || true
+                git reset -q --hard origin/main && git clean -fdq
+                # A sync that keeps failing (e.g. upstream changed code the patch scripts edit) needs a person.
+                (( fails < 3 )) || { echo "::error::Sync failed 3 times in a row"; exit 1; }
+              fi
+            fi
+            sleep 300
+          done

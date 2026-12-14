@@ -50,8 +50,10 @@ po = polib.POFile(wrapwidth=78)
 po.header = pot.header
 po.metadata = dict(pot.metadata, **{"Language-Team": "vi_VN", "Language": "vi_VN",
                                     "Plural-Forms": "nplurals=1; plural=0;"})
+used = set()
 for e in pot:
-    o = done.pop(key(e), None)
+    o = done.get(key(e))  # get, not pop: upstream's template sometimes lists the same msgid twice
+    used.add(key(e))
     e.obsolete = False
     if e.msgid_plural:
         e.msgstr_plural = {0: (o.msgstr_plural.get(0, "") if o is not None and o.msgid_plural else "")}
@@ -59,7 +61,9 @@ for e in pot:
         e.msgstr = o.msgstr if o is not None and not o.msgid_plural else ""
     e.flags = [f for f in e.flags if f != "fuzzy"] + (["fuzzy"] if o is not None and "fuzzy" in o.flags else [])
     po.append(e)
-for o in done.values():  # translated text no longer in upstream's template: keep, don't lose work
+for k, o in done.items():  # translated text no longer in upstream's template: keep, don't lose work
+    if k in used:
+        continue
     o.obsolete = True
     po.append(o)
 po_path.parent.mkdir(parents=True, exist_ok=True)
