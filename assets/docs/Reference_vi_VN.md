@@ -468,7 +468,7 @@ Cài đặt của mục này:
 
 #### Dữ liệu lưu ở đâu
 
-Cài mới mặc định lưu cài đặt, tài khoản, Quy trình và các bản ghi trong thư mục `userdata` của thư mục chương trình. Bản desktop Windows khi nâng cấp sẽ sao lưu trước rồi mới di chuyển. Các bản cài cũ có sẵn trên Linux và macOS vẫn dùng vị trí cũ. Có thể tìm nó ở "Thư mục dữ liệu".
+Cài mới mặc định lưu cài đặt, tài khoản, Quy trình và các bản ghi trong thư mục `userdata` của thư mục chương trình. Bản desktop Windows và macOS khi nâng cấp sẽ sao lưu trước rồi mới di chuyển. Các bản cài cũ có sẵn trên Linux vẫn dùng vị trí cũ. Có thể tìm nó ở "Thư mục dữ liệu".
 
 Muốn tự chuyển sang vị trí mới, trước tiên dừng trợ lý, chép thư mục cài đặt cũ sang chỗ khác. Khởi động bằng `--data-dir ./userdata`, ở "Cài đặt → Dữ liệu và sao lưu → Nhập từ thư mục bản cũ" chọn thư mục cài đặt cũ vừa chép. Nhật ký, ảnh chụp màn hình và dữ liệu trình duyệt game đám mây cần chép riêng vào `userdata/logs/`, `userdata/screenshots/` và `userdata/browser/` khi trợ lý đã đóng.
 

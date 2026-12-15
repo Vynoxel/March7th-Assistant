@@ -56,7 +56,7 @@
     <string name="shizuku_android17_empty_list">Shizuku chính thức trên Android 17 sẽ hiện «Đã cấp quyền cho 0 ứng dụng» ở trang chính, bấm vào danh sách cũng trống. Đây chỉ là lỗi hiển thị, không có nghĩa là chưa cấp quyền, hãy dựa vào trạng thái «Sẵn sàng» hiển thị ở đây.</string>
     <string name="shizuku_android17_stop_warning">Máy này chạy Android 17 nhưng phiên bản Shizuku đã cài quá cũ, trên Android 17 dịch vụ sẽ dừng ngay sau khi mở game, kể cả khi đang hiện sẵn sàng. Hãy đổi sang bản tương thích tích hợp sẵn: bấm «Gỡ bản gốc» trước, gỡ xong quay lại đây bấm «Cài đặt ngoại tuyến», rồi ghép nối, khởi động và cấp quyền lại. Hai bản có chữ ký khác nhau, không gỡ sẽ báo xung đột khi cài.</string>
     <string name="shizuku_install_failed">Không thể chuẩn bị gói cài Shizuku, vui lòng thử lại.</string>
-    <string name="open_shizuku">Mở quản lý cấp quyền</string>
+    <string name="open_shizuku">Mở %1$s</string>
     <string name="authorize">Cấp quyền</string>
     <string name="check_root">Kiểm tra Root</string>
     <string name="shizuku_manual">Hướng dẫn kích hoạt Shizuku</string>
@@ -403,8 +403,8 @@
     <string name="guide_start_wireless_reboot">Không cần máy tính. Sau khi khởi động lại điện thoại, hãy vào Shizuku bấm «Khởi động» lần nữa.</string>
     <string name="guide_other_wireless">Android 11 trở lên khởi động thế nào</string>
     <string name="guide_other_usb">Android 10 khởi động thế nào</string>
-    <string name="guide_grant_title">Cho phép trợ lý dùng dịch vụ</string>
-    <string name="guide_grant_pending">Dịch vụ chạy rồi mới cấp quyền</string>
+    <string name="guide_grant_title">Cho phép trợ lý trong Shizuku</string>
+    <string name="guide_grant_pending">Shizuku chạy rồi mới cấp quyền</string>
     <string name="guide_grant_done">Đã cấp quyền</string>
     <string name="guide_grant_detail">Bấm nút bên dưới, trong cửa sổ bật lên chọn «Luôn cho phép».</string>
     <string name="guide_grant_hint">Không thấy cửa sổ? Vào phần quản lý cấp quyền của dịch vụ đang dùng và cho phép March7th Assistant.</string>
@@ -743,7 +743,7 @@
     <string name="settings_manual_summary">Hướng dẫn ghép nối, khởi động và xử lý lỗi theo hãng điện thoại</string>
     <string name="settings_telemetry">Thu thập dữ liệu sử dụng ẩn danh</string>
     <string name="settings_telemetry_details">Xem giải thích</string>
-    <string name="settings_telemetry_description">Dùng mã cài đặt ngẫu nhiên để thống kê mức độ hoạt động, gửi phiên bản app, phiên bản Android và cấp API, hãng sản xuất, mẫu máy và kiến trúc CPU. Thống kê nhiệm vụ gồm loại nhiệm vụ, cách cấp quyền, cài đặt tắt màn hình, kết quả và thời gian chạy; lỗi chỉ ghi giai đoạn cố định, mã lỗi và bước.\n\nKhi tắt sẽ ngừng thu thập và gửi, đồng thời xóa dữ liệu đang chờ gửi. Nhật ký và ảnh chụp chỉ được gửi khi bạn báo cáo hoặc chia sẻ, tắt mục này vẫn báo cáo được.</string>
+    <string name="settings_telemetry_description">Dùng mã cài đặt ngẫu nhiên để thống kê mức độ hoạt động, gửi phiên bản app, phiên bản Android và cấp API, hãng sản xuất, mẫu máy và kiến trúc CPU. Thống kê nhiệm vụ gồm loại nhiệm vụ, cách cấp quyền, cài đặt tắt màn hình, kết quả và thời gian chạy; lỗi chỉ ghi giai đoạn cố định, mã lỗi và bước; khi cửa sổ cấp quyền không hiện, ghi thêm tên và phiên bản dịch vụ cấp quyền đang dùng.\n\nKhi tắt sẽ ngừng thu thập và gửi, đồng thời xóa dữ liệu đang chờ gửi. Nhật ký và ảnh chụp chỉ được gửi khi bạn báo cáo hoặc chia sẻ, tắt mục này vẫn báo cáo được.</string>
 
     <!-- Cập nhật ứng dụng -->
     <string name="update_title">Cập nhật ứng dụng</string>
@@ -832,4 +832,16 @@
     <string name="feedback_preparing">Đang chuẩn bị bản ghi lượt này, xong là có thể báo cáo.</string>
     <string name="feedback_unavailable">Chuẩn bị bản ghi lượt này thất bại, không thể báo cáo hoặc xuất. Hãy xem chi tiết lỗi ở trang Nhật ký.</string>
     <string name="feedback_unmatched_run">Bản ghi lưu gần nhất (không xác định được có thuộc lần chạy trước không)</string>
+    <string name="permission_outdated">Phiên bản quá cũ</string>
+    <string name="guide_grant_manual_link">Không thấy cửa sổ? Chuyển sang cấp quyền thủ công trong %1$s</string>
+    <string name="guide_grant_denied">Bạn đã bấm «Từ chối» trong cửa sổ. Bấm «Cấp quyền» lần nữa, lần này chọn «Luôn cho phép».</string>
+    <string name="guide_grant_not_shown">%1$s không hiện cửa sổ cấp quyền. Bản thân trợ lý không thiếu quyền, không cần tìm trong cài đặt điện thoại, chỉ cần bật công tắc của trợ lý trong %1$s là được.</string>
+    <string name="guide_grant_manual_shizuku">1. Bấm nút bên dưới để mở Shizuku.\n2. Bấm «Đã cấp quyền cho 0 ứng dụng» ở trang chủ (số không nhất thiết là 0).\n3. Vào «Quản lý ứng dụng», bấm dòng «三月七小助手 / March7th Assistant» để bật công tắc bên phải.\n4. Quay lại trợ lý, chỗ này sẽ tự chuyển thành «Đã cấp quyền».</string>
+    <string name="guide_grant_manual_other">Mở %1$s, cho phép «March7th Assistant» trong danh sách ứng dụng được cấp quyền của nó, rồi quay lại đây.</string>
+    <string name="guide_grant_manual_sui">Sui không có ứng dụng riêng: nhấn giữ biểu tượng «Cài đặt» ở màn hình chính, bấm lối tắt «Sui» (hoặc nhập *#*#784784#*#* trên bàn phím gọi điện), cho phép «March7th Assistant» trong đó, rồi quay lại đây.</string>
+    <string name="guide_grant_manual_unknown">Cho phép «March7th Assistant» trong dịch vụ cấp quyền bạn đang dùng, rồi quay lại đây.</string>
+    <string name="guide_grant_open_manager">Mở %1$s để cấp quyền thủ công</string>
+    <string name="guide_grant_retry">Thử hiện cửa sổ lần nữa</string>
+    <string name="guide_grant_not_shown_android17">Shizuku không hiện cửa sổ cấp quyền. Shizuku chính thức trên Android 17 có danh sách cấp quyền trống, không bật công tắc thủ công được, hãy làm theo hướng dẫn ở trên để chuyển sang bản tương thích tích hợp sẵn.</string>
+    <string name="guide_grant_outdated">%1$s trên điện thoại này quá cũ, trợ lý không dùng được (cần Shizuku 13 trở lên). Bấm «Cài đặt ngoại tuyến» bên dưới để cài bản mới, cài xong thì khởi động lại dịch vụ trong Shizuku. Nếu báo xung đột khi cài, hãy gỡ bản cũ trước rồi cài.</string>
 </resources>

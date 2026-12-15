@@ -18,7 +18,7 @@ Quy tắc dịch (theo `I18N.md` của bản gốc): giữ nguyên placeholder n
 
 ## Tự đồng bộ với bản gốc
 
-`.github/workflows/sync-upstream.yml` kiểm tra repo gốc 5 phút một lần: mỗi lượt chạy tự lặp gần 6 tiếng, lịch hằng giờ chỉ để luôn có một lượt đang chạy (lịch 5 phút của GitHub hay bị bỏ qua). Cũng có thể bấm tay ở tab Actions → "Sync upstream" → "Run workflow". Có commit mới thì lấy nhánh `main` của bản gốc ghi đè lên repo này, commit, rồi tự bắt đầu build. Commit đã đồng bộ ghi ở `.github/sync/UPSTREAM_COMMIT`.
+`.github/workflows/sync-upstream.yml` kiểm tra repo gốc 5 phút một lần: mỗi lượt chạy tự lặp gần 6 tiếng rồi tự mở lượt kế tiếp, nên chạy liên tục không phụ thuộc lịch của GitHub (lịch chỉ dùng để khởi động lại nếu chuỗi bị đứt). Cũng có thể bấm tay ở tab Actions → "Sync upstream" → "Run workflow". Có commit mới thì lấy nhánh `main` của bản gốc ghi đè lên repo này, commit, rồi tự bắt đầu build. Commit đã đồng bộ ghi ở `.github/sync/UPSTREAM_COMMIT`.
 
 Sau mỗi lần đồng bộ:
 - `add_vi_vn.py` đăng ký lại `vi_VN` và dựng lại file .po theo `march7th.pot` mới, giữ mọi chuỗi đã dịch. Chuỗi mới để trống (hiện tiếng Trung) cho tới khi được dịch.

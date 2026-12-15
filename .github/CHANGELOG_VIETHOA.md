@@ -2,6 +2,8 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Đồng bộ chạy liên tục: mỗi lượt tự mở lượt kế tiếp, không trông vào lịch của GitHub nữa
+- Dịch phần mới của bản gốc: hướng dẫn cấp quyền Shizuku thủ công khi không hiện cửa sổ (Android)
 - Đồng bộ bản gốc đáng tin hơn: mỗi lượt tự kiểm tra 5 phút/lần trong gần 6 tiếng (lịch 5 phút của GitHub hay bị bỏ qua)
 - Dịch phần mới của bản gốc: tải cập nhật, lỗi thiết bị Android trên bản máy tính
 - Dịch phần mới của bản gốc: thông báo kết quả lượt chạy (Android), tiến độ cập nhật, tài liệu PlayCover (macOS)

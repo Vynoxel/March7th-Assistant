@@ -1,11 +1,15 @@
 name: Sync upstream
 
-# GitHub drops most runs of a 5-minute schedule, so each run polls upstream every 5 minutes for
-# almost 6 hours itself; the hourly schedule only makes sure such a run is always going.
+# GitHub drops most scheduled runs here (about one a day gets through), so each run polls upstream
+# every 5 minutes for almost 6 hours, then starts the next run itself. The schedule only restarts
+# the chain if it breaks; a push of this file starts it right away.
 on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sync-upstream.yml']
 
 permissions:
   contents: write
@@ -67,3 +71,6 @@ jobs:
             fi
             sleep 300
           done
+
+      - name: Start the next polling run
+        run: gh workflow run sync-upstream.yml --ref main
