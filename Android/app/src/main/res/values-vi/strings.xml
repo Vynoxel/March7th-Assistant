@@ -121,8 +121,8 @@
     <string name="home_launching">Đang khởi động game</string>
     <string name="home_launching_detail">Mất khoảng một đến hai phút. Trong lúc đó màn hình game sẽ hiện lên vài giây, lúc này đừng chạm vào màn hình, cũng đừng mở game trực tiếp từ màn hình chính, game sẽ tự chạy trong màn hình ảo ở nền.</string>
     <string name="home_returning_detail">Đang chờ game quay lại màn hình ảo và khôi phục hình ảnh.</string>
-    <string name="home_manual_login_detail">Game đang dừng ở màn hình đăng nhập, bạn cần đăng nhập trên màn hình.</string>
-    <string name="home_manual_login_notice">Game đang chờ đăng nhập. Hãy đăng nhập trên màn hình điện thoại; nếu không đăng nhập được thì bấm «Dừng», tự mở game đăng nhập xong rồi bắt đầu lại.</string>
+    <string name="home_manual_login_detail">Game cần đăng nhập hoặc xác minh bảo mật, nhiệm vụ lần này không thể tiếp tục.</string>
+    <string name="home_manual_login_notice">Hãy mở game, hoàn tất đăng nhập hoặc xác minh bảo mật rồi quay lại trợ lý bắt đầu lại.</string>
     <string name="home_slow_start_notice">Đã chờ game sẵn sàng hơn 3 phút. Nếu game đang tải bản cập nhật hoặc kiểm tra tài nguyên, có thể tiếp tục chờ; nếu màn hình cứ đứng ở màn hình khởi động hoặc có cửa sổ bật lên, hãy bấm «Dừng» rồi tự mở game để kiểm tra.</string>
     <string name="home_slow_start_cloud_notice">Đã chờ Cloud Star Rail vào game hơn 3 phút. Nếu màn hình cứ đứng ở màn hình khởi động hoặc có cửa sổ bật lên, hãy bấm «Dừng» rồi tự mở Cloud Star Rail để kiểm tra.</string>
     <string name="home_slow_start_display_notice">Ngoài ra, hãy chắc chắn đã tắt chế độ tiết kiệm pin, chế độ bảo vệ mắt và mọi cài đặt làm thay đổi độ phân giải hay hình ảnh của hệ thống, để tránh việc không nhận dạng được hình ảnh ở nền.</string>
@@ -130,7 +130,7 @@
     <string name="home_slow_start_oplus_display_notice">Với máy OPPO / OnePlus / realme, hãy kiểm tra «Trợ lý game / Không gian game» của hệ thống có đang điều chỉnh độ phân giải, siêu phân giải, tiết kiệm điện cho Star Rail không (hoặc đưa game ra khỏi Không gian game), và mục «Màn hình và độ sáng → Độ phân giải màn hình» có bật chuyển đổi thông minh không.</string>
     <string name="home_slow_start_vivo_display_notice">Với máy vivo / iQOO, hãy kiểm tra trong «Game Cube» của hệ thống các mục siêu phân giải, tăng cường chất lượng hình ảnh, điều chỉnh khung hình tiết kiệm điện/cân bằng cho Star Rail, cũng như chế độ bảo vệ mắt và tiết kiệm pin của hệ thống.</string>
     <string name="home_slow_start_oplus_notice">Nếu máy OPPO / OnePlus / realme cứ đứng ở màn hình vào game mà bấm không được, hãy bật «Tắt giám sát quyền» trong Tùy chọn nhà phát triển (từ ColorOS 16.0.7 đổi tên thành «Disable system optimization», nếu không thấy có thể tạm chuyển hệ thống sang tiếng Anh để bật) rồi khởi động lại Shizuku.</string>
-    <string name="home_startup_unresponsive_notice">Đã bấm vào màn hình vào game nhiều lần nhưng vẫn không phản hồi. Có thể mở «Hình ảnh game» ở trên để xem có cửa sổ bật lên hay đang đứng ở trang tiêu đề không; nếu chắc chắn bấm không được, hãy bấm «Dừng» và làm theo hướng dẫn để kiểm tra.</string>
+    <string name="home_startup_unresponsive_notice">Đã bấm vào màn hình vào game nhiều lần nhưng vẫn không phản hồi, trợ lý vẫn đang thử. Có thể mở «Hình ảnh game» ở trên để xem có cửa sổ bật lên hay đang đứng ở trang tiêu đề không; nếu chắc chắn bấm không được, hãy bấm «Dừng» và làm theo hướng dẫn để kiểm tra.</string>
     <string name="home_startup_unresponsive_miui_notice">Với máy Xiaomi / Redmi, hãy chắc chắn đã bật «Gỡ lỗi USB (Cài đặt bảo mật)» trong Tùy chọn nhà phát triển, bật xong khởi động lại Shizuku rồi thử lại.</string>
     <string name="home_startup_display_degraded_notice">Đã thấy màn hình vào game, nhưng hình ảnh ở nền bị mờ hoặc bị co giãn nên không nhận dạng được nút «Nhấn để vào». Hãy bấm «Dừng», thoát hẳn game khỏi nền và tắt tiết kiệm pin, bảo vệ mắt hoặc điều chỉnh hình ảnh của trợ lý game rồi thử lại.</string>
     <string name="home_preflight_power_save_notice">Điện thoại đang bật chế độ tiết kiệm pin của hệ thống, có thể khiến hình ảnh game bị co giãn hoặc nhận dạng thất bại. Nên tắt tiết kiệm pin trong cài đặt hệ thống trước khi chạy.</string>
@@ -472,7 +472,7 @@
     <string name="game_flashing">Đang hiện trên màn hình thật</string>
     <string name="game_flashing_detail">Game tạm thời hiện trên màn hình điện thoại, hãy đừng chạm vào màn hình trước khi game chuyển về màn hình ảo.</string>
     <string name="game_ready">Sẵn sàng</string>
-    <string name="game_manual_login">Chờ đăng nhập</string>
+    <string name="game_manual_login">Cần đăng nhập</string>
     <string name="status_game_nowhere">Chưa biết game đang ở màn hình nào</string>
     <string name="status_game_virtual">Ở màn hình ảo ở nền (màn hình %1$d)</string>
     <string name="status_game_physical">Ở màn hình điện thoại (màn hình 0)</string>
@@ -662,8 +662,8 @@
     <string name="oplus_permission_monitoring_confirm_checkbox">Tôi đã bật «Tắt giám sát quyền» (hoặc «Disable system optimization») và khởi động lại Shizuku</string>
     <string name="oplus_permission_monitoring_later_button">Chưa bật</string>
     <string name="oplus_permission_monitoring_confirm_button">Đã bật, không nhắc lại</string>
-    <string name="error_login_title">Bạn cần đăng nhập game trước</string>
-    <string name="error_login_advice">1. Mở game trên điện thoại, đăng nhập xong và vào tới màn hình điều khiển được nhân vật.\n2. Quay lại trợ lý bắt đầu lại.</string>
+    <string name="error_login_title">Cần đăng nhập hoặc xác minh bảo mật</string>
+    <string name="error_login_advice">1. Mở game trên điện thoại, hoàn tất đăng nhập hoặc xác minh bảo mật, vào tới màn hình điều khiển được nhân vật.\n2. Quay lại trợ lý bắt đầu lại.</string>
     <string name="error_locked_title">Điện thoại đang khóa màn hình</string>
     <string name="error_locked_advice">Mở khóa điện thoại rồi bắt đầu. Trong lúc chạy đừng khóa màn hình, khóa rồi thì thao tác bấm không tới được game.</string>
     <string name="error_asleep_title">Màn hình điện thoại đã tắt</string>
@@ -777,7 +777,7 @@
     <string name="update_open_mirror">Mở MirrorChyan</string>
     <string name="update_check">Kiểm tra cập nhật</string>
     <string name="update_checking">Đang kiểm tra cập nhật…</string>
-    <string name="update_check_failed">Kiểm tra cập nhật thất bại, vui lòng thử lại.</string>
+    <string name="update_check_failed">Kiểm tra cập nhật thất bại, vui lòng thử lại sau.</string>
     <string name="update_check_failed_cached">Kiểm tra cập nhật thất bại. Lần trước phát hiện phiên bản mới %1$s.</string>
     <string name="update_no_android_release">Kênh này chưa có gói phát hành Android.</string>
     <string name="update_download_failed">Tải thất bại, có thể thử lại hoặc đổi nguồn tải.</string>
@@ -844,4 +844,24 @@
     <string name="guide_grant_retry">Thử hiện cửa sổ lần nữa</string>
     <string name="guide_grant_not_shown_android17">Shizuku không hiện cửa sổ cấp quyền. Shizuku chính thức trên Android 17 có danh sách cấp quyền trống, không bật công tắc thủ công được, hãy làm theo hướng dẫn ở trên để chuyển sang bản tương thích tích hợp sẵn.</string>
     <string name="guide_grant_outdated">%1$s trên điện thoại này quá cũ, trợ lý không dùng được (cần Shizuku 13 trở lên). Bấm «Cài đặt ngoại tuyến» bên dưới để cài bản mới, cài xong thì khởi động lại dịch vụ trong Shizuku. Nếu báo xung đột khi cài, hãy gỡ bản cũ trước rồi cài.</string>
+    <string name="pill_configure">Cần cài đặt</string>
+    <string name="home_configure">Còn cần hoàn tất cài đặt</string>
+    <string name="home_no_steps">Hiện không có việc gì để chạy. Hãy vào trang «Nhiệm vụ» chọn việc muốn làm.</string>
+    <string name="home_missing_client">Không tìm thấy client game đã chọn. Hãy cài trước, hoặc chọn client đã cài trong «Cài đặt».</string>
+    <string name="home_keep_awake_unavailable">Không giữ được hệ thống thức. Nhiệm vụ vẫn chạy tiếp, hãy tránh để điện thoại tự khóa màn hình.</string>
+    <string name="home_mute_unavailable">Không tắt tiếng game được. Nhiệm vụ vẫn chạy tiếp, game có thể phát ra âm thanh.</string>
+    <string name="game_login_retrying">Mạng gặp sự cố khi đăng nhập game, đang tự động thử lại, vui lòng đợi.</string>
+    <string name="game_move_retrying">Đang thử đưa game về lại</string>
+    <string name="game_move_retrying_detail">Game chưa về được màn hình ảo, trợ lý đang thử lại, tạm thời đừng chạm vào màn hình.</string>
+    <string name="game_move_failed">Đưa game về màn hình ảo thất bại</string>
+    <string name="game_move_failed_detail">Game chưa về được màn hình ảo. Hãy tắt game rồi chạy lại nhiệm vụ.</string>
+    <string name="game_exit_dialog">Xác nhận thoát</string>
+    <string name="game_manual_action">Cần xử lý</string>
+    <string name="status_panel_fallback">Giữ màn hình sáng</string>
+    <string name="status_panel_fallback_detail">Không tắt được màn hình điện thoại, nhiệm vụ sẽ giữ màn hình sáng và chạy tiếp. Đừng bấm nút nguồn để khóa màn hình.</string>
+    <string name="error_exit_dialog_title">Không tự hủy được hộp xác nhận thoát game</string>
+    <string name="error_exit_dialog_advice">Hãy mở game, chọn Hủy trong hộp xác nhận thoát, rồi quay lại trợ lý bắt đầu lại.</string>
+    <string name="error_manual_action_title">Cửa sổ game cần xử lý thủ công</string>
+    <string name="error_manual_action_advice">Hãy mở game, kiểm tra và xử lý thông báo trên màn hình, rồi quay lại trợ lý bắt đầu lại.</string>
+    <string name="update_download_cancelled">Đã hủy tải.</string>
 </resources>

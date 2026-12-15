@@ -70,7 +70,9 @@ import java.time.format.DateTimeFormatter
 import java.util.Locale
 import kotlin.math.ceil
 
-private val startedFormat = DateTimeFormatter.ofPattern("M月d日 HH:mm", Locale.CHINA)
+private val startedFormat = DateTimeFormatter.ofPattern(
+    if (Locale.getDefault().language == "vi") "dd/MM HH:mm" else "M月d日 HH:mm", Locale.CHINA,
+)
 private val frameFormat = DateTimeFormatter.ofPattern("HH:mm:ss", Locale.ROOT)
 
 private fun Long.format(pattern: DateTimeFormatter): String = Instant.ofEpochMilli(this).atZone(ZoneId.systemDefault()).format(pattern)

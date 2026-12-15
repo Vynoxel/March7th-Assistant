@@ -105,6 +105,12 @@ EDITS = {
          '    return UpdateHistory(listOf(latest) + listOfNotNull(base) + skipped, partial = versions.firstKey() > installed)\n'),
     ],
     # A 164 MB download over mobile data often drops once; resume it a few times before giving up.
+    UI + "FeedbackScreen.kt": [
+        ('private val startedFormat = DateTimeFormatter.ofPattern("M月d日 HH:mm", Locale.CHINA)\n',
+         'private val startedFormat = DateTimeFormatter.ofPattern(\n'
+         '    if (Locale.getDefault().language == "vi") "dd/MM HH:mm" else "M月d日 HH:mm", Locale.CHINA,\n'
+         ')\n'),
+    ],
     UI + "UpdateNotes.kt": [
         ("    val latest = remember(release) { listOf(VersionNote(release.version, cleanUpdateNote(release.notes))) }\n",
          "    val latest = remember(release) { viReleaseCards(release.version, release.notes) }\n"),

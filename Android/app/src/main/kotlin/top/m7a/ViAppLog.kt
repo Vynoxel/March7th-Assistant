@@ -18,6 +18,9 @@ private val runResults = mapOf(
 private val rules: List<Pair<Regex, (MatchResult) -> String>> = listOf(
     Regex("""Python 启动与资源准备耗时 (\d+) ms""") to { m -> "Khởi động Python và chuẩn bị tài nguyên mất ${m.groupValues[1]} ms" },
     Regex("""设备端服务启动耗时 (\d+) ms""") to { m -> "Khởi động dịch vụ trên thiết bị mất ${m.groupValues[1]} ms" },
+    Regex("""任务执行失败：(.*)""", RegexOption.DOT_MATCHES_ALL) to { m -> "Chạy nhiệm vụ thất bại: ${m.groupValues[1]}" },
+    Regex("""启动设备端服务：(.*)""", RegexOption.DOT_MATCHES_ALL) to { m -> "Khởi động dịch vụ trên thiết bị: ${m.groupValues[1]}" },
+    Regex("""启动电池与后台环境：(.*)""", RegexOption.DOT_MATCHES_ALL) to { m -> "Môi trường pin và chạy nền lúc khởi động: ${m.groupValues[1]}" },
     Regex("""任务开始时应用在前台""") to { _ -> "Lúc bắt đầu nhiệm vụ, app đang mở" },
     Regex("""任务开始时应用在后台""") to { _ -> "Lúc bắt đầu nhiệm vụ, app đang chạy nền" },
     Regex("""本轮结束：(.*)""", RegexOption.DOT_MATCHES_ALL) to { m -> "Kết thúc lượt: ${runResults[m.groupValues[1]] ?: m.groupValues[1]}" },
