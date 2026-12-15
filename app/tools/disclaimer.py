@@ -3,13 +3,16 @@ from qfluentwidgets import InfoBar, InfoBarPosition
 
 from ..card.messagebox_custom import MessageBoxDisclaimer
 from module.config import cfg
-from module.localization import tr
+from module.localization import tr, get_current_language
 from module.logger import log
 import markdown
 import base64
 import traceback
 import sys
 import os
+
+
+VI_DISCLAIMER = '- Chương trình này là dự án mã nguồn mở miễn phí, nếu bạn đã trả tiền thì hãy đòi hoàn tiền ngay!!!\n\n- Dự án đang bị đe dọa nghiêm trọng vì nạn bán lại, hãy giúp chúng tôi!!!\n\n- Trên Xianyu có hơn 4000 người bán lại! Mỗi đồng bạn trả cho người bán lại đều khiến tự động hóa mã nguồn mở khó khăn hơn, hãy đòi hoàn tiền và tố cáo người bán!!!\n\n<h1 style="color:#f18cb9">Lưu ý: phần mềm không cho phép bất kỳ ai bán dưới bất kỳ hình thức nào.</h1>\n\n<h1 style="color:#f18cb9">Nếu đã mua trên Xianyu hay nơi khác, có thể dùng ảnh chụp cửa sổ này để đòi hoàn tiền.</h1>\n\n(Mirror酱 là đối tác của chúng tôi, cung cấp dịch vụ tăng tốc tải về, không thuộc hành vi bán lại nói trên.)\n\nPhần mềm này mã nguồn mở, miễn phí, chỉ dùng để học tập và trao đổi. Nhóm phát triển có quyền giải thích cuối cùng đối với dự án.\n\nMọi vấn đề phát sinh khi dùng phần mềm này không liên quan tới dự án và nhóm phát triển.\n\nLưu ý, theo [Tuyên bố chơi game công bằng của Honkai: Star Rail](https://sr.mihoyo.com/news/111246?nav=news&type=notice) của MiHoYo:\n\n    "Nghiêm cấm sử dụng hack, phần mềm tăng tốc, script hoặc công cụ bên thứ ba khác phá hoại tính công bằng của game."\n    "Khi phát hiện, miHoYo (sau đây gọi là "chúng tôi") sẽ tùy mức độ và số lần vi phạm mà áp dụng các biện pháp như khấu trừ lợi ích vi phạm, khóa tài khoản game, cấm vĩnh viễn tài khoản game."\n'
 
 
 def disclaimer(self):
@@ -23,7 +26,7 @@ a {
 """
     content = "LSDmraTnqIvluo/kuLrlhY3otLnlvIDmupDpobnnm67vvIzlpoLmnpzkvaDku5jkuobpkrHor7fnq4vliLvpgIDmrL7vvIHvvIHvvIEKCi0g5pys6aG555uu5bey57uP5Zug5YCS5Y2W6KGM5Li65Y+X5Yiw5Lil6YeN5aiB6IOB77yM6K+35biu5Yqp5oiR5Lus77yB77yB77yBCgotIOmXsumxvOWAkueLlzQwMDAr77yB5L2g5LuY57uZ5YCS54uX55qE5q+P5LiA5YiG6ZKx6YO95Lya6K6p5byA5rqQ6Ieq5Yqo5YyW5pu06Imw6Zq+77yM6K+36YCA5qy+5bm25Li+5oql5ZWG5a6277yB77yB77yBCgo8aDEgc3R5bGU9ImNvbG9yOiNmMThjYjkiPuazqOaEj++8mui9r+S7tuacquaOiOadg+S7u+S9leS6uuS7peS7u+S9leaWueW8j+i/m+ihjOWUruWNlu+8jDwvaDE+Cgo8aDEgc3R5bGU9ImNvbG9yOiNmMThjYjkiPuWmguWcqOmXsumxvOetieW3sui0reS5sO+8jOWPr+WHreatpOW8ueeql+aIquWbvuimgeaxgumAgOasvjwvaDE+CgrvvIhNaXJyb3LphbEg5piv5oiR5Lus55qE5ZCI5L2c5LyZ5Ly077yM5o+Q5L6b5LiL6L295Yqg6YCf5pyN5Yqh77yM5LiN5bGe5LqO5LiK6L+w5ZSu5Y2W6KGM5Li644CC77yJCgrmnKzova/ku7blvIDmupDjgIHlhY3otLnvvIzku4XkvpvlrabkuaDkuqTmtYHkvb/nlKjjgILlvIDlj5HogIXlm6LpmJ/mi6XmnInmnKzpobnnm67nmoTmnIDnu4jop6Pph4rmnYPjgIIKCuS9v+eUqOacrOi9r+S7tuS6p+eUn+eahOaJgOaciemXrumimOS4juacrOmhueebruS4juW8gOWPkeiAheWboumYn+aXoOWFs+OAggoK6K+35rOo5oSP77yM5qC55o2uTWlIb1lv55qEIFvltKnlnY865pif56m56ZOB6YGT55qE5YWs5bmz5ri45oiP5a6j6KiAXShodHRwczovL3NyLm1paG95by5jb20vbmV3cy8xMTEyNDY/bmF2PW5ld3MmdHlwZT1ub3RpY2UpOgoKICAgICLkuKXnpoHkvb/nlKjlpJbmjILjgIHliqDpgJ/lmajjgIHohJrmnKzmiJblhbbku5bnoLTlnY/muLjmiI/lhazlubPmgKfnmoTnrKzkuInmlrnlt6XlhbfjgIIiCiAgICAi5LiA57uP5Y+R546w77yM57Gz5ZOI5ri477yI5LiL5Lqm56ew4oCc5oiR5Lus4oCd77yJ5bCG6KeG6L+d6KeE5Lil6YeN56iL5bqm5Y+K6L+d6KeE5qyh5pWw77yM6YeH5Y+W5omj6Zmk6L+d6KeE5pS255uK44CB5Ya757uT5ri45oiP6LSm5Y+344CB5rC45LmF5bCB56aB5ri45oiP6LSm5Y+3562J5o6q5pa944CCIg=="
     try:
-        dialog = MessageBoxDisclaimer(base64.b64decode("5YWN6LSj5aOw5piO").decode("utf-8"),html_style + markdown.markdown(base64.b64decode(content).decode("utf-8")),self.window())
+        dialog = MessageBoxDisclaimer("Miễn trừ trách nhiệm" if get_current_language() == "vi_VN" else base64.b64decode("5YWN6LSj5aOw5piO").decode("utf-8"),html_style + markdown.markdown(VI_DISCLAIMER if get_current_language() == "vi_VN" else base64.b64decode(content).decode("utf-8")),self.window())
         result = dialog.exec()
     except Exception as e:
         # 用户没有看到免责声明，不能继续运行

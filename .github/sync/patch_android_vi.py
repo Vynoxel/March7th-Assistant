@@ -18,7 +18,46 @@ UI = "Android/app/src/main/kotlin/top/m7a/ui/"
 REPO = "Vynoxel/March7th-Assistant"
 REPO_ID = "1491046892"  # numeric id GitHub redirects /repos/{owner}/{repo} to
 
+VI_DISCLAIMER = (
+    '- Chương trình này là dự án mã nguồn mở miễn phí, nếu bạn đã trả tiền thì hãy đòi hoàn tiền ngay!!!\n'
+    '\n'
+    '- Dự án đang bị đe dọa nghiêm trọng vì nạn bán lại, hãy giúp chúng tôi!!!\n'
+    '\n'
+    '- Trên Xianyu có hơn 4000 người bán lại! Mỗi đồng bạn trả cho người bán lại đều khiến tự động hóa mã nguồn mở khó khăn hơn, hãy đòi hoàn tiền và tố cáo người bán!!!\n'
+    '\n'
+    '<h1 style="color:#f18cb9">Lưu ý: phần mềm không cho phép bất kỳ ai bán dưới bất kỳ hình thức nào.</h1>\n'
+    '\n'
+    '<h1 style="color:#f18cb9">Nếu đã mua trên Xianyu hay nơi khác, có thể dùng ảnh chụp cửa sổ này để đòi hoàn tiền.</h1>\n'
+    '\n'
+    '(Mirror酱 là đối tác của chúng tôi, cung cấp dịch vụ tăng tốc tải về, không thuộc hành vi bán lại nói trên.)\n'
+    '\n'
+    'Phần mềm này mã nguồn mở, miễn phí, chỉ dùng để học tập và trao đổi. Nhóm phát triển có quyền giải thích cuối cùng đối với dự án.\n'
+    '\n'
+    'Mọi vấn đề phát sinh khi dùng phần mềm này không liên quan tới dự án và nhóm phát triển.\n'
+    '\n'
+    'Lưu ý, theo [Tuyên bố chơi game công bằng của Honkai: Star Rail](https://sr.mihoyo.com/news/111246?nav=news&type=notice) của MiHoYo:\n'
+    '\n'
+    '    "Nghiêm cấm sử dụng hack, phần mềm tăng tốc, script hoặc công cụ bên thứ ba khác phá hoại tính công bằng của game."\n'
+    '    "Khi phát hiện, miHoYo (sau đây gọi là "chúng tôi") sẽ tùy mức độ và số lần vi phạm mà áp dụng các biện pháp như khấu trừ lợi ích vi phạm, khóa tài khoản game, cấm vĩnh viễn tài khoản game."\n'
+)
+
 EDITS = {
+    # The disclaimer is base64 on purpose (upstream fights resellers stripping it): the Chinese text stays as is;
+    # a Vietnamese UI shows the full translation instead (the dialog cannot scroll, so not both).
+    "app/tools/disclaimer.py": [
+        ("from module.localization import tr\n", "from module.localization import tr, get_current_language\n"),
+        ("\n\ndef disclaimer(self):\n",
+         '\n\nVI_DISCLAIMER = ' + repr(VI_DISCLAIMER) + '\n\n\ndef disclaimer(self):\n'),
+        ('markdown.markdown(base64.b64decode(content).decode("utf-8"))',
+         'markdown.markdown(VI_DISCLAIMER if get_current_language() == "vi_VN" else base64.b64decode(content).decode("utf-8"))'),
+        ('MessageBoxDisclaimer(base64.b64decode("5YWN6LSj5aOw5piO").decode("utf-8"),',
+         'MessageBoxDisclaimer("Miễn trừ trách nhiệm" if get_current_language() == "vi_VN" else base64.b64decode("5YWN6LSj5aOw5piO").decode("utf-8"),'),
+    ],
+    "app/card/messagebox_custom.py": [
+        ("from module.localization import tr, get_raw_instance_names,", "from module.localization import tr, get_current_language, get_raw_instance_names,"),
+        ('            title=base64.b64decode("6ZiF6K+75pe26Ze05aSq55+t5LqG77yM5aSa5YGc55WZ5LiA5Lya5ZCnKO+8vuKIgO+8vuKXjyk=").decode("utf-8"),',
+         '            title="Bạn đọc nhanh quá, ở lại thêm chút nhé (＾∀＾●)" if get_current_language() == "vi_VN" else base64.b64decode("6ZiF6K+75pe26Ze05aSq55+t5LqG77yM5aSa5YGc55WZ5LiA5Lya5ZCnKO+8vuKIgO+8vuKXjyk=").decode("utf-8"),'),
+    ],
     UI + "AppUpdater.kt": [
         ('"https://github.com/moesnow/March7thAssistant/releases"', f'"https://github.com/{REPO}/releases"'),
     ],

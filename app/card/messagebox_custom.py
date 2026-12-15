@@ -22,7 +22,7 @@ from app.common.scroll_dialog import (SplitFadeDialogMixin, available_host_size,
                                       build_scroll_area)
 from module.config import cfg
 from module.search.setting_text import technique_labels
-from module.localization import tr, get_raw_instance_names, get_instance_names, instance_display_to_raw
+from module.localization import tr, get_current_language, get_raw_instance_names, get_instance_names, instance_display_to_raw
 from module.instance_limits import ECHO
 import datetime
 import json
@@ -915,7 +915,7 @@ class MessageBoxDisclaimer(MessageBoxHtml):
 
     def _show_fast_warning(self):
         InfoBar.error(
-            title=base64.b64decode("6ZiF6K+75pe26Ze05aSq55+t5LqG77yM5aSa5YGc55WZ5LiA5Lya5ZCnKO+8vuKIgO+8vuKXjyk=").decode("utf-8"),
+            title="Bạn đọc nhanh quá, ở lại thêm chút nhé (＾∀＾●)" if get_current_language() == "vi_VN" else base64.b64decode("6ZiF6K+75pe26Ze05aSq55+t5LqG77yM5aSa5YGc55WZ5LiA5Lya5ZCnKO+8vuKIgO+8vuKXjyk=").decode("utf-8"),
             content="",
             orient=Qt.Horizontal,
             isClosable=True,

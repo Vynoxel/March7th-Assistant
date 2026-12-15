@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Máy tính: dịch hộp thoại miễn trừ trách nhiệm lúc mở lần đầu (trước chỉ có tiếng Trung)
 - Đồng bộ chạy liên tục: mỗi lượt tự mở lượt kế tiếp, không trông vào lịch của GitHub nữa
 - Dịch phần mới của bản gốc: hướng dẫn cấp quyền Shizuku thủ công khi không hiện cửa sổ (Android)
 - Đồng bộ bản gốc đáng tin hơn: mỗi lượt tự kiểm tra 5 phút/lần trong gần 6 tiếng (lịch 5 phút của GitHub hay bị bỏ qua)
