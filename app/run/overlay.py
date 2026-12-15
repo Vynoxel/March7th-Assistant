@@ -249,6 +249,10 @@ class GameLogOverlay(QWidget):
         else:
             self._pending_line = parts.pop() if parts else combined
 
+        from module.localization import get_current_language
+        if get_current_language() == "vi_VN":
+            from utils.vi_logs import translate_line
+            parts = [translate_line(line) for line in parts]
         for line in parts:
             self._lines.append(line)
 

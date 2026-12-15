@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Máy tính: cửa sổ «Nhật ký nhiệm vụ» nổi trên game cũng hiện tiếng Việt
 - Android: dịch 20 câu mới và 7 câu bản gốc đã đổi (đăng nhập/xác minh, đưa game về màn hình ảo, giữ màn hình sáng…), ngày tháng ở trang Phản hồi, 3 dòng log app
 - Dịch log của Vũ Trụ Mô Phỏng (Auto_Simulated_Universe) và càn quét bản đồ (Fhoe-Rail) trên trang «Chạy»
 - Thuật ngữ theo wiki Việt: Vũ Trụ Sai Phân, Chiết Xuất Phụ Kiện Vị Diện, Kể Chuyện Hư Cấu, Nụ Hoa Ký Ức/Aether/Quý Báu/Hủy Diệt/Bảo Hộ/Săn Bắn/Trù Phú/Tri Thức/Hòa Hợp/Hư Vô, tên trạm Vũ Trụ Sai Phân

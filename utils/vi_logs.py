@@ -2216,6 +2216,7 @@ _TABLE = {
     '{a} 被别的程序占着（多半是你正开着它），这次没更新成；{b} 秒内不再重试，关掉它就会自己跟上': '{a} đang bị chương trình khác chiếm (thường là bạn đang mở nó), lần này chưa cập nhật được; trong {b} giây sẽ không thử lại, đóng nó lại là tự cập nhật theo',
     '图片样本已存：{a}': 'Đã lưu mẫu ảnh: {a}',
     '存图片样本失败（{a}）：{b}': 'Lưu mẫu ảnh thất bại ({a}): {b}',
+    '已关闭正在运行的后台浏览器': 'Đã đóng trình duyệt chạy nền đang mở',
 }
 
 _FIELD = re.compile(r"\{(\w+)\}")
@@ -2255,6 +2256,22 @@ def translate(message, field=None):
     return message
 
 
+# One raw output line as the run overlay shows it: "2026-12-15 20:58:24,842 | INFO | msg" or a box row "|  title  |".
+_LOG_LINE = re.compile(r"(\s*(?:\d{4}-\d\d-\d\d[ T])?\d\d:\d\d:\d\d(?:[.,]\d+)?\s*\|\s*"
+                       r"(?:DEBUG|INFO|WARNING|ERROR|CRITICAL)\s*\|\s?)(.*)\Z", re.I | re.S)
+_BOX_ROW = re.compile(r"(\s*\|\s*)(.*?)(\s*\|\s*)\Z", re.S)
+
+
+def translate_line(line, field=None):
+    """Dịch một dòng thô (còn giờ và mức log, hoặc là hàng trong khung), giữ nguyên phần đầu."""
+    for pattern in (_LOG_LINE, _BOX_ROW):
+        match = pattern.match(line)
+        if match:
+            tail = match.group(3) if pattern is _BOX_ROW else ""
+            return match.group(1) + translate(match.group(2), field) + tail
+    return translate(line, field)
+
+
 if __name__ == "__main__":  # tự kiểm tra: python -m utils.vi_logs
     assert translate("任务已停止") == "Nhiệm vụ đã dừng"
     assert translate("OCR 运行时就绪，用时 1.23 秒") == "Môi trường OCR đã sẵn sàng, mất 1.23 giây"
@@ -2270,4 +2287,6 @@ if __name__ == "__main__":  # tự kiểm tra: python -m utils.vi_logs
     assert translate("INFO [2026-12-15 10:00:00,123] [simul.py:12] 当前层数：3") == \
         "INFO [2026-12-15 10:00:00,123] [simul.py:12] Tầng hiện tại: 3"
     assert translate("10:00:00.123 - fhoe.main:12 - v3 - 开始运行") == "10:00:00.123 - fhoe.main:12 - v3 - Bắt đầu chạy"
+    assert translate_line("2026-12-15 20:58:51,430 | INFO | 未登录") == "2026-12-15 20:58:51,430 | INFO | Chưa đăng nhập"
+    assert translate_line("|              开始运行              |") == "|              Bắt đầu chạy              |"
     print("ok", len(_RULES))

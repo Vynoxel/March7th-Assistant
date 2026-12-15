@@ -59,6 +59,15 @@ EDITS = {
          "        self.nameLabel = BodyLabel(VI_STATIONS.get(name, name) if vi else name, self)\n"
          "        self.nameLabel.setFixedWidth(90 if vi else 60)\n"),
     ],
+    # The floating run overlay shows raw output lines; translate each finished line for a Vietnamese UI.
+    "app/run/overlay.py": [
+        ("        for line in parts:\n            self._lines.append(line)\n",
+         "        from module.localization import get_current_language\n"
+         "        if get_current_language() == \"vi_VN\":\n"
+         "            from utils.vi_logs import translate_line\n"
+         "            parts = [translate_line(line) for line in parts]\n"
+         "        for line in parts:\n            self._lines.append(line)\n"),
+    ],
     "module/overview/run_log.py": [
         ("        if final and self.box is not None:\n            entries.extend(self._close_box())\n        return entries\n",
          "        if final and self.box is not None:\n            entries.extend(self._close_box())\n"
