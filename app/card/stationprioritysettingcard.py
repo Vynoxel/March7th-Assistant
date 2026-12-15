@@ -15,9 +15,6 @@ FIXED_STATIONS = {"首领": 0, "休整": 0, "转化": 0}
 VI_STATIONS = {"首领": "Thủ Lĩnh", "休整": "Nghỉ Ngơi", "转化": "Chuyển hóa", "战斗": "Chiến Đấu", "精英": "Tinh Anh",
                "事件": "Sự Kiện", "奖励": "Phần thưởng", "异常": "Dị thường", "铸造": "Rèn đúc", "空白": "Trống",
                "商店": "Cửa hàng", "财富": "Tài phú"}
-VI_STATIONS = {"首领": "Thủ lĩnh", "休整": "Nghỉ ngơi", "转化": "Chuyển hóa", "战斗": "Chiến đấu", "精英": "Tinh anh",
-               "事件": "Sự kiện", "奖励": "Phần thưởng", "异常": "Dị thường", "铸造": "Rèn đúc", "空白": "Trống",
-               "商店": "Cửa hàng", "财富": "Tài phú"}
 
 # 默认可配置站点优先级
 DEFAULT_STATION_PRIORITY = {

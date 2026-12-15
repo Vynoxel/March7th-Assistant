@@ -1516,8 +1516,8 @@ msgstr "Số lần Chiết Xuất Phụ Kiện Vị Diện mỗi tuần"
 #: app/setting_interface.py:353
 msgid "目标有足够资源后，执行饰品提取的次数，其余时间执行侵蚀隧洞"
 msgstr ""
-"Số lần chạy Chiết Xuất Phụ Kiện Vị Diện sau khi mục tiêu đủ tài nguyên, thời gian "
-"còn lại chạy Hang Động Xâm Thực"
+"Số lần chạy Chiết Xuất Phụ Kiện Vị Diện sau khi mục tiêu đủ tài nguyên, thời"
+" gian còn lại chạy Hang Động Xâm Thực"
 
 #: app/setting_interface.py:357
 msgid "仅识别到侵蚀隧洞/饰品提取时使用自定义副本"
@@ -1614,7 +1614,9 @@ msgstr "Phân Tách Vị Diện"
 
 #: app/setting_interface.py:459
 msgid "存在双倍次数时体力优先「饰品提取」"
-msgstr "Khi có lượt nhân đôi, ưu tiên dùng thể lực cho \"Chiết Xuất Phụ Kiện Vị Diện\""
+msgstr ""
+"Khi có lượt nhân đôi, ưu tiên dùng thể lực cho \"Chiết Xuất Phụ Kiện Vị "
+"Diện\""
 
 #: app/setting_interface.py:464
 msgid "活动热点通知"
@@ -1873,8 +1875,8 @@ msgstr "Tự động Chiết Xuất Phụ Kiện Vị Diện"
 #: app/setting_interface.py:661
 msgid "在领取积分奖励后自动执行饰品提取消耗沉浸器"
 msgstr ""
-"Sau khi nhận thưởng điểm, tự động Chiết Xuất Phụ Kiện Vị Diện để tiêu Thiết Bị Kết "
-"Nối"
+"Sau khi nhận thưởng điểm, tự động Chiết Xuất Phụ Kiện Vị Diện để tiêu Thiết "
+"Bị Kết Nối"
 
 #: app/setting_interface.py:666
 msgid "启用低性能兼容模式"
@@ -8300,6 +8302,14 @@ msgstr ""
 msgid "导出排查包"
 msgstr "Xuất gói chẩn đoán"
 
+#: app/data_settings.py:93
+msgid "已取消导出排查包"
+msgstr ""
+
+#: app/data_settings.py:95
+msgid "排查包已保存，部分截图未能导出"
+msgstr ""
+
 #: app/data_settings.py:70
 msgid "导出脱敏设置、最近运行和最近失败的日志、失败记录与截图，以及崩溃、配置和桌面分身日志。分享前请检查截图。"
 msgstr ""
@@ -9467,8 +9477,8 @@ msgstr "Giá trị hiện tại do môi trường chạy quy định"
 #: module/search/setting_text.py:3
 msgid "当日成功通关差分宇宙的次数，任何方式运行并成功通关都会记录此值"
 msgstr ""
-"Số lần vượt Vũ Trụ Sai Phân thành công trong ngày, chạy bằng bất kỳ cách nào "
-"mà vượt thành công đều được ghi lại"
+"Số lần vượt Vũ Trụ Sai Phân thành công trong ngày, chạy bằng bất kỳ cách nào"
+" mà vượt thành công đều được ghi lại"
 
 #: module/content_pages.py:42
 msgid "快捷键"
@@ -14755,6 +14765,18 @@ msgstr "Đang che UID trong ảnh chụp màn hình…"
 msgid "这次运行没有保存游戏画面"
 msgstr "Lần chạy này không lưu hình ảnh game"
 
+#: app/run/report.py:449
+msgid "截图不可用"
+msgstr ""
+
+#: app/run/report.py:453
+msgid "这份报告未附带截图。"
+msgstr ""
+
+#: app/run/report.py:465
+msgid "部分截图不可用，只能附带预览中的画面。"
+msgstr ""
+
 #: app/run/report.py:404
 msgid "出错时的游戏画面（{count} 张）"
 msgstr "Hình ảnh game lúc xảy ra lỗi ({count} ảnh)"
@@ -14860,9 +14882,9 @@ msgstr "Báo cáo một chạm"
 msgid "关掉窗口也会接着上报，传完会提示编号。"
 msgstr "Đóng cửa sổ vẫn tiếp tục báo cáo, gửi xong sẽ hiện mã."
 
-#: app/run/report.py:648
-msgid "上次没发完，这次会接着发同样的内容。"
-msgstr "Lần trước chưa gửi xong, lần này sẽ gửi tiếp nội dung y như vậy."
+#: app/run/report.py:706
+msgid "上次上报未完成。点击「{action}」继续发送同一份报告。"
+msgstr ""
 
 #: app/run/report.py:691
 msgid "正在上报（{done}/{total}）"
@@ -15299,6 +15321,25 @@ msgstr "Đã xong trong chu kỳ này"
 #: module/docs/catalog.py:31
 msgid "PlayCover（macOS）"
 msgstr "PlayCover (macOS)"
+
+#: app/main_window.py:518
+msgid "这是运行在桌面分身中的小助手。分身内固定使用本地客户端与前台模式，也不执行任务完成后的关机等操作"
+msgstr ""
+
+#: app/content/account_model.py:355
+msgid "账号设置已保存，但读取最新账号配置失败，请稍后重试"
+msgstr ""
+
+#: app/main_window.py:1303
+msgid "账号配置同步失败"
+msgstr ""
+
+#: app/content/account_model.py:372
+msgid "读取最新账号配置失败，已暂停账号相关编辑和任务启动，请稍后重试"
+msgstr ""
+
+#~ msgid "上次没发完，这次会接着发同样的内容。"
+#~ msgstr "Lần trước chưa gửi xong, lần này sẽ gửi tiếp nội dung y như vậy."
 
 #~ msgid "检测更新失败(╥╯﹏╰╥)"
 #~ msgstr "Kiểm tra cập nhật thất bại (╥╯﹏╰╥)"
