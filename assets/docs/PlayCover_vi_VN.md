@@ -23,7 +23,7 @@ Nếu quen dùng dòng lệnh, có thể ghi thẳng `control_backend: playcover
 
 ## Giới hạn khi chạy
 
-- **Nhiệm vụ hỗ trợ**: giống thiết bị Android, hỗ trợ Tiêu thể lực (gồm kế hoạch thể lực, mục tiêu bồi dưỡng và phó bản mặc định), Dư Âm Chiến Đấu, Huấn luyện hằng ngày và Nhận thưởng. Sự kiện, Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ, Vũ Trụ Mô Phỏng, càn quét bản đồ, Treasures Lightward, tự động hội thoại, mở khóa FPS và luân phiên nhiều tài khoản tạm chưa hỗ trợ.
+- **Nhiệm vụ hỗ trợ**: giống thiết bị Android, hỗ trợ Tiêu thể lực (gồm kế hoạch thể lực, mục tiêu bồi dưỡng và phó bản mặc định), Dư Âm Chiến Đấu, Huấn luyện hằng ngày và Nhận thưởng. Sự kiện, Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Vũ Trụ Mô Phỏng, càn quét bản đồ, Treasures Lightward, tự động hội thoại, mở khóa FPS và luân phiên nhiều tài khoản tạm chưa hỗ trợ.
 - **Thứ tự chạy toàn bộ cố định**: giống thiết bị Android, không điều chỉnh được thứ tự.
 - **Không được thu nhỏ cửa sổ**: trong lúc chạy nhiệm vụ, cửa sổ game có thể bị cửa sổ khác che, cũng có thể đặt ở màn hình khác hoặc màn hình ảo, nhưng không được thu nhỏ hay ẩn. Khi thu nhỏ, PlayCover không cập nhật hình ảnh và không nhận thao tác bấm, trợ lý phát hiện được sẽ dừng nhiệm vụ và nhắc mở lại cửa sổ.
 - **Không hỗ trợ nhập chữ và mã đổi quà**: giống chế độ cảm ứng, không hỗ trợ nhập chữ, cũng tạm chưa hỗ trợ mã đổi quà.

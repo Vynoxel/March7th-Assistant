@@ -159,7 +159,7 @@ Ví dụ thường gặp:
 - `command: ["python", "main.py", "daily"]`: chỉ chạy Huấn luyện hằng ngày
 - `command: ["python", "main.py", "power"]`: chỉ chạy Tiêu thể lực
 - `command: ["python", "main.py", "currencywars"]`: chỉ chạy Chiến Tranh Tiền Tệ
-- `command: ["python", "main.py", "divergent"]`: chỉ chạy Vũ Trụ Phân Kỳ
+- `command: ["python", "main.py", "divergent"]`: chỉ chạy Vũ Trụ Sai Phân
 - `command: ["python", "main.py", "notify"]`: thử gửi thông báo
 
 > **Lưu ý**:

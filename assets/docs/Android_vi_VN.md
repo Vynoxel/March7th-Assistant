@@ -21,7 +21,7 @@ Cả quá trình chỉ có ba bước: **cài app → cấp quyền theo hướn
 
 "Nhận phần thưởng" gồm Ủy thác, thư, hỗ trợ, Huấn luyện hằng ngày, Vinh Dự Vô Danh, mã đổi quà và tin nhắn, có thể bật tắt từng mục trong cài đặt. Bật mã đổi quà thì trợ lý sẽ tự lấy mã mới nhất, khi đổi sẽ ghi đè nội dung trong clipboard của điện thoại.
 
-Các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ, càn quét bản đồ, Treasures Lightward, cùng các tính năng như tự chạy theo lịch hẹn giờ, gửi thông báo tới QQ / WeChat, hiện chỉ có [bản máy tính](/assets/docs/Tutorial_vi_VN.md) hỗ trợ. Bản Android mỗi lần cần bạn tự bấm "Bắt đầu (开始)".
+Các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, càn quét bản đồ, Treasures Lightward, cùng các tính năng như tự chạy theo lịch hẹn giờ, gửi thông báo tới QQ / WeChat, hiện chỉ có [bản máy tính](/assets/docs/Tutorial_vi_VN.md) hỗ trợ. Bản Android mỗi lần cần bạn tự bấm "Bắt đầu (开始)".
 
 ## Chuẩn bị trước khi dùng
 
@@ -177,7 +177,7 @@ Khi có phiên bản mới, đầu trang chủ sẽ hiện "Có phiên bản m�
 
 ### Q: Bản Android và bản máy tính khác nhau thế nào?
 
-Bản Android hiện hỗ trợ Hằng ngày, Huấn luyện hằng ngày, Tiêu thể lực và mã đổi quà, mỗi lần cần tự bấm bắt đầu. Bản máy tính đầy đủ hơn: làm được Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ, càn quét bản đồ, Treasures Lightward…, còn hỗ trợ tự chạy theo lịch hẹn giờ và gửi thông báo. Có thể dùng kết hợp cả hai, tải bản máy tính xem [trang chính thức](https://m7a.top/#download).
+Bản Android hiện hỗ trợ Hằng ngày, Huấn luyện hằng ngày, Tiêu thể lực và mã đổi quà, mỗi lần cần tự bấm bắt đầu. Bản máy tính đầy đủ hơn: làm được Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, càn quét bản đồ, Treasures Lightward…, còn hỗ trợ tự chạy theo lịch hẹn giờ và gửi thông báo. Có thể dùng kết hợp cả hai, tải bản máy tính xem [trang chính thức](https://m7a.top/#download).
 
 ### Q: Có nhất thiết phải dùng máy tính không?
 

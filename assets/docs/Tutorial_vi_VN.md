@@ -89,7 +89,7 @@ Muốn dừng giữa chừng, nhấn `F10`. Muốn tạm dừng một chút, nh�
 
 Khi không muốn làm hết một lượt, có hai cách:
 
-- **Khởi động nhanh**: trang Tổng quan mặc định có hai nút "Hằng ngày", "Tiêu thể lực" và hai menu "Chiến Tranh Tiền Tệ", "Vũ Trụ Phân Kỳ", bấm một cái là bắt đầu. Bấm "Sửa" để thêm các thao tác hay dùng của bạn.
+- **Khởi động nhanh**: trang Tổng quan mặc định có hai nút "Hằng ngày", "Tiêu thể lực" và hai menu "Chiến Tranh Tiền Tệ", "Vũ Trụ Sai Phân", bấm một cái là bắt đầu. Bấm "Sửa" để thêm các thao tác hay dùng của bạn.
 - **Chạy một mục**: bấm "Chạy một mục" ở trang Tổng quan, chọn một nhiệm vụ trong danh sách để chạy riêng.
 
 "Hằng ngày" chỉ làm nhóm việc mỗi ngày: mã đổi quà, sự kiện, Dư Âm Chiến Đấu, Tiêu thể lực, Huấn luyện hằng ngày, cuối cùng nhận phần thưởng. Khác với Chạy toàn bộ, nó không xét hôm nay đã làm chưa, mục nào đã bật đều sẽ làm lại một lần.
@@ -135,12 +135,12 @@ Muốn hoàn toàn không phải đụng vào máy tính, bạn còn cần tự 
 Nội dung hằng tuần mặc định không bật hết. Muốn Chạy toàn bộ làm luôn, hãy bật nó ở trang nhiệm vụ tương ứng:
 
 - **Chiến Tranh Tiền Tệ**: sau khi bật "Nhiệm vụ → Chiến Tranh Tiền Tệ → Đưa vào Chạy toàn bộ", Chạy toàn bộ sẽ tự đi đánh khi phần thưởng điểm tuần này chưa nhận đủ. Mặc định dùng Ván cờ ép xung và cấp bậc thấp nhất, Ván cờ ép xung phải mở khóa trong game trước. Muốn cày điểm thăng cấp hoặc leo cấp bậc, chọn trong "Cấu hình nhanh" cùng trang. Chỉ hỗ trợ client PC Tiếng Trung giản thể.
-- **Vũ Trụ Phân Kỳ**: sau khi bật "Nhiệm vụ → Vũ Trụ Phân Kỳ → Đưa vào Chạy toàn bộ", mỗi tuần tự nhận phần thưởng điểm.
-- **Treasures Lightward**: trong "Nhiệm vụ → Treasures Lightward" bật riêng Hồi Ức Hỗn Độn, Truyện Hư Cấu và Ảo Ảnh Tận Thế, rồi sắp xếp đội hình cần dùng. Nên xếp đội hình trước rồi mới giao cho Chạy toàn bộ.
+- **Vũ Trụ Sai Phân**: sau khi bật "Nhiệm vụ → Vũ Trụ Sai Phân → Đưa vào Chạy toàn bộ", mỗi tuần tự nhận phần thưởng điểm.
+- **Treasures Lightward**: trong "Nhiệm vụ → Treasures Lightward" bật riêng Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu và Ảo Ảnh Tận Thế, rồi sắp xếp đội hình cần dùng. Nên xếp đội hình trước rồi mới giao cho Chạy toàn bộ.
 - **Dư Âm Chiến Đấu**: sau khi bật "Nhiệm vụ → Dư Âm Chiến Đấu", ba lượt Dư Âm Chiến Đấu mỗi tuần sẽ được ưu tiên dùng Sức Mạnh Khai Phá để hoàn thành. Có thể chọn đánh boss nào, bắt đầu đánh từ thứ mấy.
 - **Càn quét bản đồ**: bật ở "Nhiệm vụ → Càn quét bản đồ". Trước khi dùng hãy mở hết các điểm neo cần thiết, hoàn thành các nhiệm vụ gây cản trở dịch chuyển và tìm đường, và đặt FPS game là 60.
 
-> "Vũ Trụ Mô Phỏng" trong cùng trang đã ngừng bảo trì, gặp vấn đề hãy chuyển sang dùng Vũ Trụ Phân Kỳ.
+> "Vũ Trụ Mô Phỏng" trong cùng trang đã ngừng bảo trì, gặp vấn đề hãy chuyển sang dùng Vũ Trụ Sai Phân.
 
 Toàn bộ tùy chọn của từng nhiệm vụ, xem mục "Nhiệm vụ" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#nhiệm-vụ).
 

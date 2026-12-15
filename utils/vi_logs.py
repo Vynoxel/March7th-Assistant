@@ -410,21 +410,21 @@ _TABLE = {
     '任务卡片：{a}，每日实训领奖未开启':
         'Thẻ nhiệm vụ: {a}, chưa bật nhận thưởng Huấn luyện hằng ngày',
     '饰品提取资源不足，结束本副本项':
-        'Chiết Xuất Trang Sức không đủ tài nguyên, kết thúc phó bản này',
+        'Chiết Xuất Phụ Kiện Vị Diện không đủ tài nguyên, kết thúc phó bản này',
     '饰品提取已结算 {a} 次':
-        'Chiết Xuất Trang Sức đã kết toán {a} lần',
+        'Chiết Xuất Phụ Kiện Vị Diện đã kết toán {a} lần',
     '饰品提取 · {a}，挑战 {b} 次，使用沉浸器 {c} 个和开拓力 {d} 点':
-        'Chiết Xuất Trang Sức · {a}, đánh {b} lần, dùng {c} Thiết Bị Kết Nối và {d} Sức Mạnh Khai Phá',
+        'Chiết Xuất Phụ Kiện Vị Diện · {a}, đánh {b} lần, dùng {c} Thiết Bị Kết Nối và {d} Sức Mạnh Khai Phá',
     '饰品提取查找{a}失败：{b}，检查当前编队':
-        'Chiết Xuất Trang Sức không tìm được {a}: {b}, kiểm tra đội hình hiện tại',
+        'Chiết Xuất Phụ Kiện Vị Diện không tìm được {a}: {b}, kiểm tra đội hình hiện tại',
     '已确认饰品提取战败，重试 {a}/{b}':
-        'Đã xác nhận thua Chiết Xuất Trang Sức, thử lại {a}/{b}',
+        'Đã xác nhận thua Chiết Xuất Phụ Kiện Vị Diện, thử lại {a}/{b}',
     '未能确认饰品提取预设编队列表已到顶部，按已到顶继续选择第一队':
-        'Chưa xác nhận danh sách đội có sẵn của Chiết Xuất Trang Sức đã lên đầu, coi như đã lên đầu và chọn đội 1',
+        'Chưa xác nhận danh sách đội có sẵn của Chiết Xuất Phụ Kiện Vị Diện đã lên đầu, coi như đã lên đầu và chọn đội 1',
     '饰品提取角色槽全空，尝试队伍 1':
-        'Ô nhân vật Chiết Xuất Trang Sức trống hết, thử đội 1',
+        'Ô nhân vật Chiết Xuất Phụ Kiện Vị Diện trống hết, thử đội 1',
     '饰品提取未配置出战队伍，尝试队伍 1':
-        'Chiết Xuất Trang Sức chưa đặt đội xuất trận, thử đội 1',
+        'Chiết Xuất Phụ Kiện Vị Diện chưa đặt đội xuất trận, thử đội 1',
     '已确认副本选中队伍 {a}':
         'Đã xác nhận phó bản chọn đội {a}',
     '已确认本场历战余响无挑战奖励':
@@ -580,7 +580,7 @@ _TABLE = {
     "未找到与 '{a}' 匹配的副本信息":
         "Không tìm thấy phó bản khớp với '{a}'",
     '培养目标仅识别到侵蚀隧洞/饰品提取，按配置回退至自定义副本':
-        'Mục tiêu bồi dưỡng chỉ nhận ra Hang Động Xâm Thực/Chiết Xuất Trang Sức, quay về phó bản tùy chỉnh theo cấu hình',
+        'Mục tiêu bồi dưỡng chỉ nhận ra Hang Động Xâm Thực/Chiết Xuất Phụ Kiện Vị Diện, quay về phó bản tùy chỉnh theo cấu hình',
     '未能识别培养目标入口':
         'Không nhận ra lối vào mục tiêu bồi dưỡng',
     '未检测到任何可进入的培养目标副本':
@@ -654,21 +654,21 @@ _TABLE = {
     '正在寻找传送锚点':
         'Đang tìm điểm neo dịch chuyển',
     '饰品提取角色槽全空，尝试固定位置选择第一队':
-        'Ô nhân vật Chiết Xuất Trang Sức trống hết, thử chọn đội 1 theo vị trí cố định',
+        'Ô nhân vật Chiết Xuất Phụ Kiện Vị Diện trống hết, thử chọn đội 1 theo vị trí cố định',
     '当前地图未找到传送锚点，传送至模拟宇宙再试':
         'Bản đồ hiện tại không có điểm neo, dịch chuyển sang Vũ Trụ Mô Phỏng rồi thử lại',
     '未找到可传送的恢复锚点，继续准备副本':
         'Không tìm thấy điểm neo để khôi phục, tiếp tục chuẩn bị phó bản',
     '饰品提取查找队伍 {a} 失败：{b}，返回挑战页检查当前编队':
-        'Chiết Xuất Trang Sức không tìm được đội {a}: {b}, quay lại trang khiêu chiến để kiểm tra đội hình',
+        'Chiết Xuất Phụ Kiện Vị Diện không tìm được đội {a}: {b}, quay lại trang khiêu chiến để kiểm tra đội hình',
     '未选中饰品提取预设队伍 {a}，检查当前编队':
-        'Chưa chọn được đội có sẵn {a} của Chiết Xuất Trang Sức, kiểm tra đội hình hiện tại',
+        'Chưa chọn được đội có sẵn {a} của Chiết Xuất Phụ Kiện Vị Diện, kiểm tra đội hình hiện tại',
     '饰品提取当前编队已有角色，继续挑战':
-        'Đội hình Chiết Xuất Trang Sức đã có nhân vật, tiếp tục đánh',
+        'Đội hình Chiết Xuất Phụ Kiện Vị Diện đã có nhân vật, tiếp tục đánh',
     '已确认饰品提取第一队下载角色，继续挑战':
-        'Đã xác nhận đội 1 Chiết Xuất Trang Sức đã tải nhân vật, tiếp tục đánh',
+        'Đã xác nhận đội 1 Chiết Xuất Phụ Kiện Vị Diện đã tải nhân vật, tiếp tục đánh',
     '饰品提取第一队尚未确认下载角色，重新核对并尝试一次':
-        'Đội 1 Chiết Xuất Trang Sức chưa xác nhận tải nhân vật, kiểm tra lại và thử một lần',
+        'Đội 1 Chiết Xuất Phụ Kiện Vị Diện chưa xác nhận tải nhân vật, kiểm tra lại và thử một lần',
     '战斗中检测到游戏连接中断，尝试重连（{a}/{b}）':
         'Trong trận phát hiện game mất kết nối, thử kết nối lại ({a}/{b})',
     '进入战斗':
@@ -678,7 +678,7 @@ _TABLE = {
     '暂时无法识别战斗倍速控件：{a}':
         'Tạm thời chưa nhận ra nút tốc độ trận: {a}',
     '饰品提取预设编队列表已回到顶部，按固定位置选择第一队':
-        'Danh sách đội có sẵn của Chiết Xuất Trang Sức đã lên đầu, chọn đội 1 theo vị trí cố định',
+        'Danh sách đội có sẵn của Chiết Xuất Phụ Kiện Vị Diện đã lên đầu, chọn đội 1 theo vị trí cố định',
     '未确认打开支援列表，本次跳过借用支援':
         'Chưa xác nhận mở danh sách hỗ trợ, lần này bỏ qua mượn',
     '找不到支援按钮，本次跳过借用支援':
@@ -1119,7 +1119,7 @@ _TABLE = {
     '增益效果装配失败': 'Lắp hiệu ứng tăng cường thất bại',
 
     # tasks/challenge/purefiction.py
-    '结算后返回虚构叙事失败': 'Sau khi tổng kết không quay về được Truyện Hư Cấu',
+    '结算后返回虚构叙事失败': 'Sau khi tổng kết không quay về được Kể Chuyện Hư Cấu',
 
     # tasks/challenge/stellar.py
     '已点击{a}': 'Đã bấm {a}',
@@ -1145,12 +1145,12 @@ _TABLE = {
 
     # tasks/daily/daily.py
     '当前环境不支持{a}，本轮跳过': 'Môi trường hiện tại không hỗ trợ {a}, lượt này bỏ qua',
-    '差分宇宙固定次数为 0，跳过执行并记录本轮时间': 'Số lần cố định của Vũ Trụ Phân Kỳ là 0, bỏ qua và ghi thời gian lượt này',
-    '差分宇宙固定次数（{a}）已完成 {b}/{c}，跳过执行': 'Số lần cố định của Vũ Trụ Phân Kỳ ({a}) đã xong {b}/{c}, bỏ qua',
-    '差分宇宙固定次数进度（{a}）：{b}/{c}，继续运行剩余 {d} 次': 'Tiến độ số lần cố định của Vũ Trụ Phân Kỳ ({a}): {b}/{c}, chạy tiếp {d} lần còn lại',
-    '差分宇宙本轮未完成，不计入固定次数，下次将从 {a} {b}/{c} 继续': 'Lượt này Vũ Trụ Phân Kỳ chưa xong, không tính vào số lần cố định, lần sau sẽ tiếp từ {a} {b}/{c}',
-    '差分宇宙固定次数（{a}）已完成 {b}/{c}': 'Số lần cố định của Vũ Trụ Phân Kỳ ({a}) đã xong {b}/{c}',
-    '差分宇宙固定次数已全部完成，记录本轮执行时间': 'Đã xong toàn bộ số lần cố định của Vũ Trụ Phân Kỳ, ghi thời gian chạy lượt này',
+    '差分宇宙固定次数为 0，跳过执行并记录本轮时间': 'Số lần cố định của Vũ Trụ Sai Phân là 0, bỏ qua và ghi thời gian lượt này',
+    '差分宇宙固定次数（{a}）已完成 {b}/{c}，跳过执行': 'Số lần cố định của Vũ Trụ Sai Phân ({a}) đã xong {b}/{c}, bỏ qua',
+    '差分宇宙固定次数进度（{a}）：{b}/{c}，继续运行剩余 {d} 次': 'Tiến độ số lần cố định của Vũ Trụ Sai Phân ({a}): {b}/{c}, chạy tiếp {d} lần còn lại',
+    '差分宇宙本轮未完成，不计入固定次数，下次将从 {a} {b}/{c} 继续': 'Lượt này Vũ Trụ Sai Phân chưa xong, không tính vào số lần cố định, lần sau sẽ tiếp từ {a} {b}/{c}',
+    '差分宇宙固定次数（{a}）已完成 {b}/{c}': 'Số lần cố định của Vũ Trụ Sai Phân ({a}) đã xong {b}/{c}',
+    '差分宇宙固定次数已全部完成，记录本轮执行时间': 'Đã xong toàn bộ số lần cố định của Vũ Trụ Sai Phân, ghi thời gian chạy lượt này',
     '收尾领奖': 'Nhận thưởng cuối',
     '今天的实训活跃度已满，不用再领': 'Điểm hoạt động Huấn luyện hôm nay đã đầy, không cần nhận nữa',
 
@@ -1505,25 +1505,25 @@ _TABLE = {
     '货币战争第 {a} 局': 'Chiến Tranh Tiền Tệ ván {a}',
     '已离开对局，整局胜负仍待核对': 'Đã rời ván, thắng/thua cả ván vẫn chờ kiểm tra',
     '对局已结算但周积分未增加': 'Ván đã tổng kết nhưng điểm tuần không tăng',
-    '货币战争已结算，饰品快速提取未完成：{a}': 'Chiến Tranh Tiền Tệ đã tổng kết, Chiết Xuất Phụ Kiện nhanh chưa xong: {a}',
+    '货币战争已结算，饰品快速提取未完成：{a}': 'Chiến Tranh Tiền Tệ đã tổng kết, Chiết Xuất Phụ Kiện Vị Diện nhanh chưa xong: {a}',
     '货币战争本次运行结束：{a}': 'Chiến Tranh Tiền Tệ kết thúc lần chạy này: {a}',
     '货币战争暂未完成：{a}': 'Chiến Tranh Tiền Tệ tạm chưa xong: {a}',
     '货币战争已尝试 {a} 局，耗时 {b} 秒': 'Chiến Tranh Tiền Tệ đã thử {a} ván, mất {b} giây',
     '货币战争错误截图无法写入：{a}': 'Không ghi được ảnh chụp lỗi Chiến Tranh Tiền Tệ: {a}',
     '使用培养目标副本: {a}': 'Dùng phó bản của mục tiêu bồi dưỡng: {a}',
     '开始位面饰品快速提取 - {a}': 'Bắt đầu Chiết Xuất Phụ Kiện Vị Diện nhanh - {a}',
-    '前往饰品提取失败，结束任务': 'Đi tới Chiết Xuất Phụ Kiện thất bại, kết thúc nhiệm vụ',
+    '前往饰品提取失败，结束任务': 'Đi tới Chiết Xuất Phụ Kiện Vị Diện thất bại, kết thúc nhiệm vụ',
     '未找到指定副本，结束任务': 'Không tìm thấy phó bản chỉ định, kết thúc nhiệm vụ',
-    '饰品提取完成，返回主界面': 'Chiết Xuất Phụ Kiện xong, quay về màn hình chính',
-    '饰品提取失败，返回主界面': 'Chiết Xuất Phụ Kiện thất bại, quay về màn hình chính',
+    '饰品提取完成，返回主界面': 'Chiết Xuất Phụ Kiện Vị Diện xong, quay về màn hình chính',
+    '饰品提取失败，返回主界面': 'Chiết Xuất Phụ Kiện Vị Diện thất bại, quay về màn hình chính',
 
     # tasks/weekly/divergent_universe.py
     '检测到积分奖励已由邮件发放，跳过积分检查': 'Phát hiện thưởng điểm đã được gửi qua thư, bỏ qua kiểm tra điểm',
-    '未识别到差分宇宙积分': 'Không nhận ra điểm Vũ Trụ Phân Kỳ',
-    '差分宇宙积分：{a} / {b}': 'Điểm Vũ Trụ Phân Kỳ: {a} / {b}',
+    '未识别到差分宇宙积分': 'Không nhận ra điểm Vũ Trụ Sai Phân',
+    '差分宇宙积分：{a} / {b}': 'Điểm Vũ Trụ Sai Phân: {a} / {b}',
     '已达到最高积分 {a}，记录时间': 'Đã đạt điểm tối đa {a}, ghi thời gian',
-    '无法解析差分宇宙积分: {a}': 'Không phân tích được điểm Vũ Trụ Phân Kỳ: {a}',
-    '开始「差分宇宙」': 'Bắt đầu «Vũ Trụ Phân Kỳ»',
+    '无法解析差分宇宙积分: {a}': 'Không phân tích được điểm Vũ Trụ Sai Phân: {a}',
+    '开始「差分宇宙」': 'Bắt đầu «Vũ Trụ Sai Phân»',
     '检测到未结算的对局，放弃并结算中': 'Phát hiện ván chưa tổng kết, đang bỏ và tổng kết',
     '选择常规演算': 'Chọn Suy diễn thường',
     '选择周期演算': 'Chọn Suy diễn chu kỳ',
@@ -1534,10 +1534,10 @@ _TABLE = {
     '选择关卡': 'Chọn màn',
     '周期演算不开启阈值协议，难度 6 视为难度 5': 'Suy diễn chu kỳ không bật giao thức ngưỡng, độ khó 6 coi như độ khó 5',
     '已选择难度 {a} 的关卡': 'Đã chọn màn độ khó {a}',
-    '差分宇宙主循环超时（120分钟），强制退出': 'Vòng lặp chính Vũ Trụ Phân Kỳ quá thời gian (120 phút), buộc thoát',
-    '本次差分宇宙用时：{a} 分钟 {b} 秒': 'Lần này Vũ Trụ Phân Kỳ mất: {a} phút {b} giây',
-    '已返回差分宇宙首页': 'Đã quay về trang đầu Vũ Trụ Phân Kỳ',
-    '已记录差分宇宙次数：今日 {a} 次，本周 {b} 次': 'Đã ghi số lần Vũ Trụ Phân Kỳ: hôm nay {a} lần, tuần này {b} lần',
+    '差分宇宙主循环超时（120分钟），强制退出': 'Vòng lặp chính Vũ Trụ Sai Phân quá thời gian (120 phút), buộc thoát',
+    '本次差分宇宙用时：{a} 分钟 {b} 秒': 'Lần này Vũ Trụ Sai Phân mất: {a} phút {b} giây',
+    '已返回差分宇宙首页': 'Đã quay về trang đầu Vũ Trụ Sai Phân',
+    '已记录差分宇宙次数：今日 {a} 次，本周 {b} 次': 'Đã ghi số lần Vũ Trụ Sai Phân: hôm nay {a} lần, tuần này {b} lần',
     '当前阶段 {a}/{b}，第{c}位面，区域：{d}': 'Giai đoạn hiện tại {a}/{b}, vị diện thứ {c}, khu vực: {d}',
     '检测到暂不支持的区域类型': 'Phát hiện loại khu vực chưa hỗ trợ',
     '检测到冒险区域且存在教学弹窗，尝试关闭': 'Phát hiện khu vực phiêu lưu có cửa sổ hướng dẫn, thử đóng',
@@ -1589,7 +1589,7 @@ _TABLE = {
     '未出现更改存档名窗口': 'Không hiện cửa sổ đổi tên bản lưu',
     '未找到存档确认按钮': 'Không tìm thấy nút xác nhận lưu',
     '点击确认后，未能确认存档完成': 'Sau khi bấm xác nhận, không xác nhận được đã lưu xong',
-    '本轮差分宇宙已存档': 'Đã lưu lượt Vũ Trụ Phân Kỳ này',
+    '本轮差分宇宙已存档': 'Đã lưu lượt Vũ Trụ Sai Phân này',
     '未找到“记录本次存档”按钮': 'Không tìm thấy nút "Ghi lại bản lưu này"',
     '点击记录存档后，未进入存档管理': 'Sau khi bấm ghi bản lưu, không vào được quản lý bản lưu',
     '无法确认当前界面，停止自动关闭存档管理': 'Không xác nhận được màn hình hiện tại, dừng tự đóng quản lý bản lưu',
@@ -1819,6 +1819,403 @@ _TABLE = {
     '无法读取图片：{a}': 'Không đọc được ảnh: {a}',
     '无法读取图标：{a}': 'Không đọc được biểu tượng: {a}',
     '更新记录区间无效': 'Khoảng lịch sử cập nhật không hợp lệ',
+    # 3rdparty/Auto_Simulated_Universe/abyss.py
+    '等待游戏窗口': 'Đang chờ cửa sổ game',
+    '未知界面': 'Màn hình không xác định',
+
+    # 3rdparty/Auto_Simulated_Universe/align_angle.py
+    '开始校准': 'Bắt đầu hiệu chỉnh',
+    '校准完成': 'Hiệu chỉnh xong',
+
+    # 3rdparty/Auto_Simulated_Universe/diver.py
+    '等待游戏窗口，当前窗口：{a}': 'Đang chờ cửa sổ game, cửa sổ hiện tại: {a}',
+    '停止运行': 'Dừng chạy',
+    '点击 {a}:{b}': 'Bấm {a}:{b}',
+    '点击 {a}': 'Bấm {a}',
+    '开始分析屏幕截图': 'Bắt đầu phân tích ảnh chụp màn hình',
+    '触发 {a}:{b}': 'Kích hoạt {a}:{b}',
+    '未找到任何数据': 'Không tìm thấy dữ liệu nào',
+    '谁在触发退出：\n{p1}': 'Ai đang kích hoạt thoát:\n{p1}',
+    '识别时间:{a}ms': 'Thời gian nhận diện: {a}ms',
+    '------本房间可能有事件未处理, 重新看一下事件------': '------Phòng này có thể còn sự kiện chưa xử lý, xem lại sự kiện------',
+    '对齐中...': 'Đang căn chỉnh...',
+    '对齐完成, event_num: {a}': 'Căn chỉnh xong, event_num: {a}',
+    '找不到任何东西, 退出重试!!!(不打冒险)': 'Không tìm thấy gì cả, thoát rồi thử lại!!! (không đánh phiêu lưu)',
+    '已完成上限，准备停止运行': 'Đã đạt giới hạn hoàn thành, chuẩn bị dừng chạy',
+    '尝试停止运行': 'Thử dừng chạy',
+    'F8 已被按下，尝试停止运行': 'Đã nhấn F8, thử dừng chạy',
+    '用户终止进程': 'Người dùng kết thúc tiến trình',
+    '发生错误，尝试停止运行': 'Có lỗi, thử dừng chạy',
+
+    # 3rdparty/Auto_Simulated_Universe/simul.py
+    '欢迎加入模拟宇宙小群，群号：921407322 密码：xyzzyx': 'Mời vào nhóm nhỏ Vũ Trụ Mô Phỏng, số nhóm: 921407322 mật khẩu: xyzzyx',
+    '加载地图': 'Đang tải bản đồ',
+    '匹配不到任何图标': 'Không khớp được biểu tượng nào',
+    '识别到传送点': 'Đã nhận ra điểm dịch chuyển',
+    '地图编号：{a}  相似度：{b}': 'Mã bản đồ: {a}  độ giống: {b}',
+    '地图文件：': 'File bản đồ:',
+    '通关！当前层数:{a}': 'Qua màn! Tầng hiện tại: {a}',
+    '地图{a}出现问题,退出程序': 'Bản đồ {a} có vấn đề, thoát chương trình',
+    '地图错误': 'Lỗi bản đồ',
+    '地图{a}未发现目标,相似度{b}，尝试暂离': 'Bản đồ {a} không thấy mục tiêu, độ giống {b}, thử tạm rời',
+    '地图{a}未发现目标,相似度{b}，尝试退出重进': 'Bản đồ {a} không thấy mục tiêu, độ giống {b}, thử thoát rồi vào lại',
+    '地图{a}未发现目标,相似度{b}，尝试暂离 DEBUG': 'Bản đồ {a} không thấy mục tiêu, độ giống {b}, thử tạm rời DEBUG',
+    '已退出模拟宇宙，自动化结束': 'Đã thoát Vũ Trụ Mô Phỏng, kết thúc tự động',
+    '未找到 {a} 命途，尝试翻页': 'Không tìm thấy Vận Mệnh {a}, thử lật trang',
+    '未安装依赖库或环境变量未正确设置': 'Chưa cài thư viện phụ thuộc hoặc biến môi trường chưa đặt đúng',
+
+    # 3rdparty/Auto_Simulated_Universe/utils/diver/config.py
+    '秘技列表:{a}': 'Danh sách Bí kỹ: {a}',
+
+    # 3rdparty/Auto_Simulated_Universe/utils/diver/ocr.py
+    '识别到文本：': 'Chữ nhận ra được:',
+
+    # 3rdparty/Auto_Simulated_Universe/utils/diver/utils.py
+    'DPI获取失败': 'Lấy DPI thất bại',
+    '分辨率错误 {a} {b} 请设为1920*1080': 'Sai độ phân giải {a} {b}, hãy đặt 1920*1080',
+    '点击new: {a}, sub: {b}': 'Bấm new: {a}, sub: {b}',
+    '当前层数：{a}': 'Tầng hiện tại: {a}',
+    '交互点相似度{a}，位置{b},{c}': 'Độ giống điểm tương tác {a}, vị trí {b},{c}',
+    '黑塔相似度{a}，位置{b},{c}': 'Độ giống Herta {a}, vị trí {b},{c}',
+    '地图{a}已完成,相似度{b},进入{c}层': 'Bản đồ {a} đã xong, độ giống {b}, vào tầng {c}',
+    '大图识别到传送点!': 'Bản đồ lớn nhận ra điểm dịch chuyển!',
+    '进入新地图或者进入战斗 {a}': 'Vào bản đồ mới hoặc vào chiến đấu {a}',
+    '大图识别到传送点': 'Bản đồ lớn nhận ra điểm dịch chuyển',
+    '相似度：{a}': 'Độ giống: {a}',
+    '发现事件交互': 'Phát hiện tương tác sự kiện',
+
+    # 3rdparty/Auto_Simulated_Universe/utils/gui/choose.py
+    'E: 运行函数时出现错误': 'E: có lỗi khi chạy hàm',
+
+    # 3rdparty/Auto_Simulated_Universe/utils/screenshot.py
+    '截图失败！': 'Chụp màn hình thất bại!',
+
+    # 3rdparty/Auto_Simulated_Universe/utils/simul/ocr.py
+    '识别结果：': 'Kết quả nhận diện:',
+
+    # 3rdparty/Auto_Simulated_Universe/utils/simul/utils.py
+    '分辨率错误': 'Sai độ phân giải',
+
+    # 3rdparty/Fhoe-Rail/fhoe.py
+    '当前版本：{a}': 'Phiên bản hiện tại: {a}',
+    '版本文件读取错误: {a}': 'Lỗi đọc file phiên bản: {a}',
+    '开始运行': 'Bắt đầu chạy',
+    '结束运行': 'Kết thúc chạy',
+    '区间运行（--range）需要两个参数：起点地图ID 和 终点地图ID，例如 --range 3-5_1 3-5_2': 'Chạy theo khoảng (--range) cần hai tham số: mã bản đồ bắt đầu và mã bản đồ kết thúc, ví dụ --range 3-5_1 3-5_2',
+    '单图运行（--map）与区间运行（--range）不能同时使用，请只选一种': 'Chạy một bản đồ (--map) và chạy theo khoảng (--range) không dùng cùng lúc được, hãy chọn một',
+    '[单次运行] 临时切换地图版本: {a}': '[Chạy một lần] Tạm đổi phiên bản bản đồ: {a}',
+    '检测到 --range，忽略启动模式 {a}，按区间运行处理': 'Phát hiện --range, bỏ qua chế độ khởi động {a}, xử lý theo chạy theo khoảng',
+    '[单次运行] 恢复地图版本: {a}': '[Chạy một lần] Khôi phục phiên bản bản đồ: {a}',
+    '前面的区域，以后再来探索吧': 'Khu vực phía trước, để sau hãy tới khám phá nhé',
+    "下班喽！I'm free!": "Tan ca rồi! I'm free!",
+    '10秒后注销': 'Đăng xuất sau 10 giây',
+    '关闭指定进程': 'Đóng tiến trình chỉ định',
+    'shutdown_type参数不正确': 'Tham số shutdown_type không đúng',
+    '开始执行跨日连锄': 'Bắt đầu càn quét liên tục qua ngày',
+    '检测到换日，即将从头开锄': 'Phát hiện đã sang ngày mới, sắp càn quét lại từ đầu',
+    '等待时间过久，结束跨日连锄，等待时间需要 < 4小时': 'Chờ quá lâu, kết thúc càn quét liên tục qua ngày, thời gian chờ phải < 4 giờ',
+    '等待 {a} 秒后游戏换日重锄': 'Chờ {a} giây cho game sang ngày rồi càn quét lại',
+    '切换至游戏窗口，请确保1号位角色普攻为远程，黄泉地图1号位为黄泉，银狼LV.999地图1号位为银狼LV.999': 'Chuyển sang cửa sổ game, hãy chắc nhân vật vị trí 1 đánh thường tầm xa; bản đồ Acheron thì vị trí 1 là Acheron, bản đồ Silver Wolf LV.999 thì vị trí 1 là Silver Wolf LV.999',
+    '开始运行，请勿移动鼠标和键盘.向着星...呃串台了': 'Bắt đầu chạy, đừng di chuyển chuột và bàn phím. Hướng về các vì sao... ơ nhầm kênh rồi',
+    '黑塔：7128；雅利洛：19440；罗浮：42596；匹诺康尼：30996': 'Herta: 7128; Jarilo-VI: 19440; Xianzhou Luofu: 42596; Penacony: 30996',
+    '2.0版本单角色锄满100160经验（fhoe当前做不到）': 'Bản 2.0 một nhân vật càn quét đầy được 100160 kinh nghiệm (fhoe hiện chưa làm được)',
+    '免费软件，倒卖的曱甴冚家铲，请尊重他人的劳动成果': 'Phần mềm miễn phí, ai bán lại là đồ đáng ghét, hãy tôn trọng công sức của người khác',
+    '结束通知发送失败: {a}': 'Gửi thông báo kết thúc thất bại: {a}',
+    '请重新运行': 'Hãy chạy lại',
+
+    # 3rdparty/Fhoe-Rail/get_width.py
+    '请调整分辨率为1920 x 1080': 'Hãy chỉnh độ phân giải thành 1920 x 1080',
+    '错误的分辨率: {a} x {b}': 'Sai độ phân giải: {a} x {b}',
+    '您当前使用{a}块屏幕，且缩放比例不一致，请确保游戏运行在主屏幕上': 'Bạn đang dùng {a} màn hình và tỷ lệ thu phóng không giống nhau, hãy đảm bảo game chạy trên màn hình chính',
+
+    # 3rdparty/Fhoe-Rail/utils/config/config.py
+    '配置文件不存在，正在初始化': 'File cấu hình không tồn tại, đang khởi tạo',
+    '配置文件已存在，路径：{a}': 'File cấu hình đã có, đường dẫn: {a}',
+    '初始化配置文件时出现错误: {a}': 'Có lỗi khi khởi tạo file cấu hình: {a}',
+    '配置文件格式有误，请检查 JSON 格式是否正确: {a}': 'File cấu hình sai định dạng, hãy kiểm tra JSON có đúng không: {a}',
+    '读取配置文件时出现未知错误: {a}': 'Lỗi không rõ khi đọc file cấu hình: {a}',
+    '配置文件不完整，正在写入默认配置': 'File cấu hình chưa đầy đủ, đang ghi cấu hình mặc định',
+
+    # 3rdparty/Fhoe-Rail/utils/core/log.py
+    'Webhook发送失败: {a}': 'Gửi Webhook thất bại: {a}',
+
+    # 3rdparty/Fhoe-Rail/utils/core/map_info.py
+    '初始化地图版本：{a}': 'Khởi tạo phiên bản bản đồ: {a}',
+    '地图版本更新为：{a}': 'Phiên bản bản đồ đã cập nhật thành: {a}',
+    '地图文件目录不存在：{a}': 'Thư mục file bản đồ không tồn tại: {a}',
+    '读取地图文件失败：{a}': 'Đọc file bản đồ thất bại: {a}',
+    '处理地图文件失败：{a}': 'Xử lý file bản đồ thất bại: {a}',
+    '地图校验：{a}': 'Kiểm tra bản đồ: {a}',
+
+    # 3rdparty/Fhoe-Rail/utils/core/notify.py
+    'notify_params JSON 解析失败，已忽略: {a}': 'Phân tích JSON notify_params thất bại, đã bỏ qua: {a}',
+    'Webhook 通知发送失败: {a}': 'Gửi thông báo Webhook thất bại: {a}',
+    'Windows 桌面通知发送失败: {a}': 'Gửi thông báo trên màn hình Windows thất bại: {a}',
+    'webhook 渠道需要配置 webhook_url': 'Kênh webhook cần cấu hình webhook_url',
+    '通知发送失败（{a}）: {b}': 'Gửi thông báo thất bại ({a}): {b}',
+    '通知发送成功（{a}）: {b}': 'Gửi thông báo thành công ({a}): {b}',
+
+    # 3rdparty/Fhoe-Rail/utils/core/time_utils.py
+    '将在 {a}': 'Sẽ vào lúc {a}',
+    '需要等待 {a} 秒': 'Cần chờ {a} giây',
+
+    # 3rdparty/Fhoe-Rail/utils/drivers/mouse_event.py
+    'DPI获取失败，使用默认比例scale:{a}': 'Lấy DPI thất bại, dùng tỷ lệ mặc định scale: {a}',
+    '点击坐标{a}': 'Bấm tọa độ {a}',
+    '点击坐标{a}，坐标来源图片匹配度{b}': 'Bấm tọa độ {a}, độ khớp của ảnh nguồn tọa độ {b}',
+    '将点击 {a} 次': 'Sẽ bấm {a} lần',
+
+    # 3rdparty/Fhoe-Rail/utils/drivers/screen.py
+    '截图区域无效，偏移值错误({a},{b},{c},{d})，将使用窗口截图': 'Vùng chụp không hợp lệ, độ lệch sai ({a},{b},{c},{d}), sẽ chụp theo cửa sổ',
+    '截图失败，原因: {a}，等待 {b} 秒后重试': 'Chụp màn hình thất bại, lý do: {a}, chờ {b} giây rồi thử lại',
+
+    # 3rdparty/Fhoe-Rail/utils/drivers/window.py
+    '窗口标题: {a}': 'Tiêu đề cửa sổ: {a}',
+    '窗口句柄: {a}': 'Handle cửa sổ: {a}',
+    '客户端类型: {a}': 'Loại client: {a}',
+    '初始化失败，重试中... 错误: {a}': 'Khởi tạo thất bại, đang thử lại... Lỗi: {a}',
+    '强激活成功，使用方法: {a}': 'Kích hoạt mạnh thành công, cách dùng: {a}',
+    '强激活窗口失败(hwnd={a})，当前前台窗口是 {b}。WebUI 启动时这通常意味着 WebUI 不是管理员，或前台锁没放开': 'Kích hoạt mạnh cửa sổ thất bại (hwnd={a}), cửa sổ phía trước hiện là {b}. Khi chạy từ WebUI, thường là do WebUI không chạy với quyền quản trị, hoặc khóa cửa sổ phía trước chưa được nhả',
+    '找到目标窗口: {a}': 'Đã tìm thấy cửa sổ đích: {a}',
+    '查找窗口失败，{a}': 'Tìm cửa sổ thất bại, {a}',
+    '尝试次数过多，程序退出。': 'Thử quá nhiều lần, chương trình thoát.',
+    '窗口不可见或窗口句柄无效，窗口句柄为：{a}，尝试重新查找窗口 {b} 次': 'Cửa sổ không nhìn thấy hoặc handle không hợp lệ, handle: {a}, thử tìm lại cửa sổ {b} lần',
+    '未找到星铁窗口，请打开星铁并进入游戏界面，5 秒后自动重试（最长 60 秒）...': 'Không tìm thấy cửa sổ Star Rail, hãy mở Star Rail và vào màn hình game, tự thử lại sau 5 giây (tối đa 60 giây)...',
+    '等待窗口超时（60 秒），返回失败': 'Chờ cửa sổ quá thời gian (60 giây), trả về thất bại',
+    '激活窗口: {a}': 'Kích hoạt cửa sổ: {a}',
+    '窗口强激活失败，尝试下一个: {a}': 'Kích hoạt mạnh cửa sổ thất bại, thử cách tiếp theo: {a}',
+    '窗口位置和尺寸: {a}, {b}, {c}, {d}': 'Vị trí và kích thước cửa sổ: {a}, {b}, {c}, {d}',
+    '移动鼠标到窗口中心: {a}, {b}': 'Di chuột tới giữa cửa sổ: {a}, {b}',
+    '窗口激活失败: {a}': 'Kích hoạt cửa sổ thất bại: {a}',
+    '程序启动成功！': 'Chương trình khởi động thành công!',
+    '未找到游戏窗口，3 秒后自动重试（最长等待 300 秒）...': 'Không tìm thấy cửa sổ game, tự thử lại sau 3 giây (chờ tối đa 300 giây)...',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/calculated.py
+    '检测到地图加载map_load，匹配度{a}': 'Phát hiện đang tải bản đồ map_load, độ khớp {a}',
+    '连续检测到主界面，地图加载标记为结束': 'Liên tục phát hiện màn hình chính, đánh dấu tải bản đồ đã xong',
+    '连续检测到模拟宇宙积分奖励界面，地图加载标记为结束': 'Liên tục phát hiện màn hình thưởng điểm Vũ Trụ Mô Phỏng, đánh dấu tải bản đồ đã xong',
+    '未查询到地图加载状态{a}次，加载图片匹配值{b}': 'Không thấy trạng thái tải bản đồ {a} lần, giá trị khớp của ảnh tải {b}',
+    '加载地图超时，已重试{a}次，强制执行下一步': 'Tải bản đồ quá thời gian, đã thử lại {a} lần, buộc chạy bước tiếp theo',
+    '地图载毕，用时 {a} 秒': 'Tải bản đồ xong, mất {a} giây',
+    '移动模块加载超时，用时 {a} 秒，识别图片匹配值{b}': 'Tải mô-đun di chuyển quá thời gian, mất {a} giây, giá trị khớp ảnh nhận diện {b}',
+    '移动模块成功，用时 {a} 秒': 'Mô-đun di chuyển thành công, mất {a} giây',
+    '锄地结束！': 'Càn quét xong!',
+    '开始判断1号位': 'Bắt đầu kiểm tra vị trí 1',
+    '设置1号位为跑图角色': 'Đặt vị trí 1 làm nhân vật chạy bản đồ',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/combat.py
+    '地图最后一个fighting:1，改为使用e': 'fighting:1 cuối cùng của bản đồ, đổi sang dùng E',
+    '下滑查找零食': 'Cuộn xuống tìm đồ ăn vặt',
+    '补E': 'Dùng thêm E',
+    '补E结束': 'Dùng thêm E xong',
+    '未战斗识别，匹配度{a}，需要{b}': 'Nhận diện không chiến đấu, độ khớp {a}, cần {b}',
+    '不在战斗中': 'Không ở trong chiến đấu',
+    '开始识别是否进入战斗': 'Bắt đầu nhận diện có vào chiến đấu không',
+    '结束识别，识别时长{a}秒，此处可能无敌人': 'Kết thúc nhận diện, mất {a} giây, chỗ này có thể không có kẻ địch',
+    '识别到警告，等待怪物开战': 'Nhận ra cảnh báo, chờ quái giao chiến',
+    '识别到疑问，等待怪物开战': 'Nhận ra dấu hỏi, chờ quái giao chiến',
+    '战斗开始': 'Bắt đầu chiến đấu',
+    '识别点位{a}': 'Nhận diện điểm {a}',
+    '开启自动战斗': 'Bật tự động chiến đấu',
+    '开启自动战斗（通过行动条识别）': 'Bật tự động chiến đấu (nhận diện qua thanh hành động)',
+    "开启自动战斗，识别'C'，匹配值：{a}": "Bật tự động chiến đấu, nhận ra 'C', giá trị khớp: {a}",
+    '战斗超时': 'Chiến đấu quá thời gian',
+    '未进入战斗': 'Không vào chiến đấu',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/handle.py
+    "按下'F'，等待{a}秒": "Nhấn 'F', chờ {a} giây",
+    "按下'F'，等待主界面检测": "Nhấn 'F', chờ kiểm tra màn hình chính",
+    "检测到非正常'F'情况，不执行并跳过'F'": "Phát hiện 'F' bất thường, không chạy và bỏ qua 'F'",
+    "检测到非正常'F'情况，继续执行": "Phát hiện 'F' bất thường, tiếp tục chạy",
+    "扫描'F'图标": "Quét biểu tượng 'F'",
+    "扫描'F'：{a}，匹配度：{b}": "Quét 'F': {a}, độ khớp: {b}",
+    '扫描到 梦泡充能': 'Quét thấy Nạp Năng Lượng Bong Bóng Mơ',
+    '扫描到 入画': 'Quét thấy Nhập Họa',
+    '扫描到 界域定锚': 'Quét thấy Điểm Neo Không Gian',
+    '扫描到 筑梦模块': 'Quét thấy Mô-đun Dựng Mơ',
+    '扫描到 旁听': 'Quét thấy Dự Thính',
+    '扫描到 梦境空间': 'Quét thấy Không Gian Mộng Cảnh',
+    '扫描到 前往': 'Quét thấy Đi Tới',
+    "扫描到 'F'": "Quét thấy 'F'",
+    '扫描失败！': 'Quét thất bại!',
+    '今天{a}，尝试购买': 'Hôm nay {a}, thử mua',
+    '今天{a}，跳过': 'Hôm nay {a}, bỏ qua',
+    '开始设置自动使用秘技消耗品': 'Bắt đầu cài tự dùng vật phẩm Bí kỹ',
+    '未找到设置图标': 'Không tìm thấy biểu tượng cài đặt',
+    '未找到其他设置选项': 'Không tìm thấy mục cài đặt khác',
+    '未找到自动使用消耗品选项': 'Không tìm thấy mục tự dùng vật phẩm tiêu hao',
+    '未找到确认按钮': 'Không tìm thấy nút xác nhận',
+    '自动使用秘技消耗品设置成功': 'Cài tự dùng vật phẩm Bí kỹ thành công',
+    '设置自动使用秘技消耗品失败: {a}': 'Cài tự dùng vật phẩm Bí kỹ thất bại: {a}',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/map.py
+    '尝试打开地图 (尝试次数: {a}/{b})': 'Thử mở bản đồ (lần thử: {a}/{b})',
+    '传送点已找到，匹配度：{a}': 'Đã tìm thấy điểm dịch chuyển, độ khớp: {a}',
+    '传送点查找失败：超时或未达到最低阈值': 'Tìm điểm dịch chuyển thất bại: quá thời gian hoặc chưa đạt ngưỡng tối thiểu',
+    '尝试 {a} ，当前阈值：{b}': 'Thử {a}, ngưỡng hiện tại: {b}',
+    '开始按照设置相对移动地图': 'Bắt đầu di chuyển bản đồ tương đối theo cài đặt',
+    '地图左移': 'Bản đồ sang trái',
+    '地图上移': 'Bản đồ lên trên',
+    '地图右移': 'Bản đồ sang phải',
+    '地图下移': 'Bản đồ xuống dưới',
+    '开始按照设置精确移动地图，先定位到地图左上角后移动到目标位置': 'Bắt đầu di chuyển bản đồ chính xác theo cài đặt, định vị góc trên trái rồi đi tới vị trí đích',
+    '地图左上移': 'Bản đồ lên trên bên trái',
+    '开始移动右侧场景，{a}，当前所需匹配值{b}': 'Bắt đầu di chuyển cảnh bên phải, {a}, giá trị khớp cần hiện tại {b}',
+    '地图 {a} 不在白名单中，将跳过此地图。': 'Bản đồ {a} không có trong danh sách cho phép, sẽ bỏ qua bản đồ này.',
+    "配置错误：'forbid_map' 应只包含字符串。": "Lỗi cấu hình: 'forbid_map' chỉ được chứa chuỗi.",
+    '地图 {a} 在禁止列表中，将跳过此地图。': 'Bản đồ {a} nằm trong danh sách cấm, sẽ bỏ qua bản đồ này.',
+    '星球相同，跳过选择星球 {a}': 'Cùng hành tinh, bỏ qua chọn hành tinh {a}',
+    '检测到未成功点击星球，尝试重试点击星球，鼠标点击间隔时间 {a}': 'Phát hiện chưa bấm được hành tinh, thử bấm lại, khoảng cách giữa các lần bấm {a}',
+    '已在对应楼层，跳过选择楼层': 'Đã ở đúng tầng, bỏ qua chọn tầng',
+    "检测到星轨航图，不进行点击'返回'": "Phát hiện Bản Đồ Tinh Quỹ, không bấm 'Quay lại'",
+    '找到返回键': 'Đã tìm thấy nút quay lại',
+    '按下s打断技能': 'Nhấn s để ngắt kỹ năng',
+    '识别点位{a}，匹配度{b}': 'Nhận diện điểm {a}, độ khớp {b}',
+    '地图最小化，识别图片匹配度{a}': 'Bản đồ thu nhỏ, độ khớp ảnh nhận diện {a}',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/map_operations.py
+    '等待窗口 {a} 初始化完成': 'Chờ cửa sổ {a} khởi tạo xong',
+    '自动使用秘技消耗品设置失败，继续执行地图流程': 'Cài tự dùng vật phẩm Bí kỹ thất bại, tiếp tục quy trình bản đồ',
+    '区间运行：{a} → {b}，共 {c} 张地图': 'Chạy theo khoảng: {a} → {b}, tổng {c} bản đồ',
+    '地图编号 {a} 不存在，请尝试检查地图文件': 'Mã bản đồ {a} không tồn tại, hãy kiểm tra file bản đồ',
+    '{a}用时『{b}』,总计:『{c}』': '{a} mất『{b}』, tổng:『{c}』',
+    '路线领航员：{a} 感谢她(们)的无私奉献，准备开始路线：{b}': 'Người dẫn đường: {a} cảm ơn sự đóng góp vô tư của cô ấy (họ), chuẩn bị bắt đầu lộ trình: {b}',
+    ' config.json 中的 allow_map_buy 为 False ，跳过该图{a}，如果需要开启购买请改为 True 并且【自行确保】能够正常购买对应物品': ' allow_map_buy trong config.json là False, bỏ qua bản đồ {a}, nếu cần bật mua hãy đổi thành True và [tự đảm bảo] mua được vật phẩm tương ứng',
+    ' config.json 中的 allow_snack_buy 为 False ，跳过该图{a}，如果需要开启购买请改为 True 并且【自行确保】能够正常购买对应物品': ' allow_snack_buy trong config.json là False, bỏ qua bản đồ {a}, nếu cần bật mua hãy đổi thành True và [tự đảm bảo] mua được vật phẩm tương ứng',
+    ' config.json 中的 allow_memory_token 为 False ，跳过该图{a}，如果需要开启请改为 True 并且【自行确保】能够正常获得对应物品': ' allow_memory_token trong config.json là False, bỏ qua bản đồ {a}, nếu cần bật hãy đổi thành True và [tự đảm bảo] nhận được vật phẩm tương ứng',
+    'floor目标值{a}在数组{b}中的下标为{c}': 'Giá trị đích của floor {a} có chỉ số {c} trong mảng {b}',
+    'floor处理异常: {a}': 'Lỗi xử lý floor: {a}',
+    '传送点击（{a}）': 'Bấm dịch chuyển ({a})',
+    'F键错误，跳过当前地图': 'Lỗi phím F, bỏ qua bản đồ hiện tại',
+    '地图加载前的传送点为 {a}': 'Điểm dịch chuyển trước khi tải bản đồ là {a}',
+    '筑梦机关检查通过': 'Kiểm tra cơ quan Dựng Mơ đạt',
+    '筑梦机关检查不通过，请将机关调整到正确的位置上': 'Kiểm tra cơ quan Dựng Mơ không đạt, hãy chỉnh cơ quan về đúng vị trí',
+    '执行alt': 'Chạy alt',
+    'wait={a}s：等待画面静止（兜底 {b}s）': 'wait={a}s: chờ màn hình đứng yên (dự phòng {b}s)',
+    '画面已静止 {a}s（帧差均值 {b}），继续': 'Màn hình đã đứng yên {a}s (chênh lệch khung trung bình {b}), tiếp tục',
+    'wait 兜底超时（{a}s），按原节奏继续': 'wait dự phòng quá thời gian ({a}s), tiếp tục theo nhịp cũ',
+    'wait 截图失败，本样本作废：{a}': 'wait chụp màn hình thất bại, bỏ mẫu này: {a}',
+    '返回主界面，准备执行地图步骤': 'Quay về màn hình chính, chuẩn bị chạy các bước bản đồ',
+    '执行{a}文件:{b}': 'Chạy file {a}: {b}',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/monthly_pass.py
+    '等待至{a}:{b}后识别月卡': 'Chờ tới {a}:{b} rồi nhận diện thẻ tháng',
+    '当前时间：{a}': 'Thời gian hiện tại: {a}',
+    '目标时间：{a}': 'Thời gian đích: {a}',
+    '等待{a}秒后尝试识别点击月卡': 'Chờ {a} giây rồi thử nhận diện và bấm thẻ tháng',
+    '月卡检查时间更新至：{a}': 'Thời gian kiểm tra thẻ tháng cập nhật thành: {a}',
+    '判断是否存在月卡': 'Kiểm tra có thẻ tháng không',
+    '识别到主界面，无月卡，图片匹配度: {a} ({b}, {c})': 'Nhận ra màn hình chính, không có thẻ tháng, độ khớp ảnh: {a} ({b}, {c})',
+    '准备点击月卡': 'Chuẩn bị bấm thẻ tháng',
+    '月卡识别图缺失或损坏：{a}': 'Ảnh nhận diện thẻ tháng bị thiếu hoặc hỏng: {a}',
+    '未识别到月卡图片（{a}），图片匹配度：{b} 需要 > {c}': 'Không nhận ra ảnh thẻ tháng ({a}), độ khớp ảnh: {b} cần > {c}',
+    '识别到月卡领取界面（{a}），图片匹配度: {b} {c}': 'Nhận ra màn hình nhận thẻ tháng ({a}), độ khớp ảnh: {b} {c}',
+    '找到月卡奖励图标，图片匹配度：{a}': 'Đã tìm thấy biểu tượng thưởng thẻ tháng, độ khớp ảnh: {a}',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/movement.py
+    '强制关闭疾跑normal_run:{a}': 'Buộc tắt chạy nhanh normal_run: {a}',
+    '进入战斗': 'Vào chiến đấu',
+    '上一次疾跑状态: {a}': 'Trạng thái chạy nhanh lần trước: {a}',
+    '警告，此处出现系统卡顿，实际多移动{a}秒，可能造成路线错误': 'Cảnh báo, chỗ này hệ thống bị giật, thực tế di chuyển thêm {a} giây, có thể làm sai lộ trình',
+    '强制断开疾跑': 'Buộc ngắt chạy nhanh',
+    '当前已{a}疾跑': 'Hiện đã {a} chạy nhanh',
+    '检测疾跑任务已在运行，跳过启动': 'Phát hiện tác vụ chạy nhanh đang chạy, bỏ qua khởi động',
+    '检测任务已停止': 'Tác vụ kiểm tra đã dừng',
+    '调用enable_run': 'Gọi enable_run',
+    '开启疾跑': 'Bật chạy nhanh',
+    '疾跑匹配度: {a}': 'Độ khớp chạy nhanh: {a}',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/orientation.py
+    '{a}，计算角度ang:{b}，旋转角度sub:{c}': '{a}, góc tính được ang: {b}, góc xoay sub: {c}',
+    '疑似校准错误': 'Có vẻ hiệu chỉnh sai',
+    '校准完成，angle: {a}': 'Hiệu chỉnh xong, angle: {a}',
+    '校准失败': 'Hiệu chỉnh thất bại',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/puzzle_exit.py
+    '检测到“是否放弃游玩？”，确认退出解谜并等待主界面': 'Phát hiện "Có muốn bỏ chơi không?", xác nhận thoát giải đố và chờ màn hình chính',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/report.py
+    '结束该阶段的锄地，总计用时 {a}，总计战斗用时 {b}': 'Kết thúc giai đoạn càn quét này, tổng thời gian {a}, tổng thời gian chiến đấu {b}',
+    '疾跑节约的时间为 {a}': 'Thời gian tiết kiệm nhờ chạy nhanh là {a}',
+    '开始地图：{a}，结束地图：{b}': 'Bản đồ bắt đầu: {a}, bản đồ kết thúc: {b}',
+    '战斗次数：{a}': 'Số lần chiến đấu: {a}',
+    '未战斗次数：{a}': 'Số lần không chiến đấu: {a}',
+    '未战斗次数在非黄泉地图首次锄地参考值：70-80，不作为漏怪标准，漏怪具体请在背包中对材料进行溯源查找': 'Số lần không chiến đấu ở bản đồ không phải Acheron khi càn quét lần đầu tham khảo: 70-80, không dùng làm chuẩn bỏ sót quái, bỏ sót cụ thể hãy truy nguồn nguyên liệu trong túi đồ',
+    '奇巧零食使用次数：{a}': 'Số lần dùng Đồ Ăn Vặt Tinh Xảo: {a}',
+    '异常战斗识别（战斗时间 < {a} 秒）次数：{b}': 'Số lần nhận diện chiến đấu bất thường (thời gian chiến đấu < {a} giây): {b}',
+    '系统卡顿次数：{a}': 'Số lần hệ thống bị giật: {a}',
+    '黄泉模式，异常进入战斗：{a}': 'Chế độ Acheron, vào chiến đấu bất thường: {a}',
+    '异常 F 键地图：{a}': 'Bản đồ có phím F bất thường: {a}',
+
+    # 3rdparty/Fhoe-Rail/utils/flows/roles/first_role.py
+    '1号位角色校验通过：{a}，匹配度{b}': 'Kiểm tra nhân vật vị trí 1 đạt: {a}, độ khớp {b}',
+
+    # 3rdparty/Fhoe-Rail/utils/ui/map_selector.py
+    "main_map '{a}' 在地图版本 '{b}' 不可用，本次运行回退为 '{c}'（不修改配置）。": "main_map '{a}' không dùng được ở phiên bản bản đồ '{b}', lần chạy này quay về '{c}' (không sửa cấu hình).",
+    '设置完成': 'Cài đặt xong',
+    '请配置allowlist_map的值，当前allowlist_map:{a}': 'Hãy cấu hình giá trị allowlist_map, allowlist_map hiện tại: {a}',
+
+    # 3rdparty/Fhoe-Rail/utils/ui/pause.py
+    "检测到按下'F7'，即将继续": "Phát hiện nhấn 'F7', sắp tiếp tục",
+    "检测到按下'F8'，当前已在暂停，无操作": "Phát hiện nhấn 'F8', hiện đang tạm dừng, không làm gì",
+    "检测到按下'F8'暂停，将在下一个检测点自动暂停。按下'F7'继续 或 选中传送点后按下'F9'重新传送至地图": "Phát hiện nhấn 'F8' để tạm dừng, sẽ tự dừng ở điểm kiểm tra tiếp theo. Nhấn 'F7' để tiếp tục hoặc chọn điểm dịch chuyển rồi nhấn 'F9' để dịch chuyển lại tới bản đồ",
+    "检测到按下'F9'，即将重新传送至地图": "Phát hiện nhấn 'F9', sắp dịch chuyển lại tới bản đồ",
+    "检测到按下'F10'，即将重跑map": "Phát hiện nhấn 'F10', sắp chạy lại map",
+    '展示图片：{a}': 'Hiện ảnh: {a}',
+
+    # 3rdparty/Fhoe-Rail/utils/ui/record.py
+    '3s后开启录制,F9终止保存': 'Bật ghi sau 3s, F9 để dừng và lưu',
+    '中心点坐标': 'Tọa độ điểm giữa',
+    '捕捉按键按下:': 'Bắt phím nhấn:',
+    '捕捉: space': 'Bắt: space',
+    '捕捉: esc': 'Bắt: esc',
+    '捕捉: caps': 'Bắt: caps',
+    '捕捉X进入战斗': 'Bắt X để vào chiến đấu',
+    '捕捉M:': 'Bắt M:',
+    '保存': 'Lưu',
+    '捕捉:': 'Bắt:',
+    '视角相对距离计算完成:': 'Tính xong khoảng cách tương đối của góc nhìn:',
+    '校验错误: {a}: {b}': 'Lỗi kiểm tra: {a}: {b}',
+    '产物校验通过': 'Kiểm tra sản phẩm đạt',
+
+    # 3rdparty/Fhoe-Rail/utils/ui/setting.py
+    '错误的set_config参数: {a}': 'Tham số set_config sai: {a}',
+    '地图数据加载失败: {a}': 'Tải dữ liệu bản đồ thất bại: {a}',
+    '未找到 {a} 号星球的地图数据': 'Không tìm thấy dữ liệu bản đồ của hành tinh số {a}',
+    '已添加子地图 {a} 到列表': 'Đã thêm bản đồ con {a} vào danh sách',
+
+    # 3rdparty/Fhoe-Rail/utils/ui/text_window.py
+    '当前环境没有 tkinter，调试窗口 {a} 不可用（已降级）': 'Môi trường hiện tại không có tkinter, cửa sổ gỡ lỗi {a} không dùng được (đã hạ cấp)',
+
+    # 3rdparty/Fhoe-Rail/utils/vision/blackscreen.py
+    '当前黑屏，值为{a} < {b}': 'Màn hình đang đen, giá trị {a} < {b}',
+    '匹配到{a}，匹配度{b}': 'Khớp được {a}, độ khớp {b}',
+
+    # 3rdparty/Fhoe-Rail/utils/vision/images.py
+    '加载图片时发生错误: 路径不存在或文件损坏: {a}': 'Có lỗi khi tải ảnh: đường dẫn không tồn tại hoặc file hỏng: {a}',
+    '加载图片时发生错误: {a}': 'Có lỗi khi tải ảnh: {a}',
+    '警告: 图片 {a} 加载失败，路径为 {b}': 'Cảnh báo: tải ảnh {a} thất bại, đường dẫn là {b}',
+
+    # 3rdparty/Fhoe-Rail/utils/vision/matcher.py
+    '找到图片，匹配值：{a}': 'Đã tìm thấy ảnh, giá trị khớp: {a}',
+    '检测到{a}，耗时 {b} 秒': 'Phát hiện {a}, mất {b} giây',
+    '检测图片序号为{a}，匹配度{b}，匹配位置为{c}': 'Số thứ tự ảnh phát hiện là {a}, độ khớp {b}, vị trí khớp {c}',
+    '在 {a} 秒 的时间内未检测到{b}，相似图片最高匹配值{c}': 'Trong {a} giây không phát hiện {b}, giá trị khớp cao nhất của ảnh gần giống {c}',
+    '颜色反转后的匹配值：{a}，反转前匹配值：{b}': 'Giá trị khớp sau khi đảo màu: {a}, trước khi đảo: {b}',
+    '超过重试次数，强制认为原图正确': 'Vượt số lần thử lại, buộc coi ảnh gốc là đúng',
+    '图片不存在: {a}': 'Ảnh không tồn tại: {a}',
+    '阴阳变转': 'Âm dương đảo chuyển',
+    '查找图片超时 {a} ，识别模式 {b}，最相似图片匹配值 {c}，所需匹配值 {d}': 'Tìm ảnh quá thời gian {a}, chế độ nhận diện {b}, giá trị khớp của ảnh giống nhất {c}, giá trị khớp cần {d}',
+
+    # 3rdparty/Fhoe-Rail/utils/vision/samples.py
+    '图片样本收集已开启（模式：{a}），产物目录：{b}': 'Đã bật thu thập mẫu ảnh (chế độ: {a}), thư mục sản phẩm: {b}',
+    '记录图片使用情况失败（不影响跑图）：{a}': 'Ghi tình hình dùng ảnh thất bại (không ảnh hưởng chạy bản đồ): {a}',
+    '记录图片样本失败（不影响跑图）：{a}': 'Ghi mẫu ảnh thất bại (không ảnh hưởng chạy bản đồ): {a}',
+    '写图片样本报告失败（不影响跑图）：{a}': 'Ghi báo cáo mẫu ảnh thất bại (không ảnh hưởng chạy bản đồ): {a}',
+    '样本清单读不出来（{a}），本次从零开始累计：{b}': 'Không đọc được danh sách mẫu ({a}), lần này cộng dồn lại từ đầu: {b}',
+    '{a} 被别的程序占着（多半是你正开着它），这次没更新成；{b} 秒内不再重试，关掉它就会自己跟上': '{a} đang bị chương trình khác chiếm (thường là bạn đang mở nó), lần này chưa cập nhật được; trong {b} giây sẽ không thử lại, đóng nó lại là tự cập nhật theo',
+    '图片样本已存：{a}': 'Đã lưu mẫu ảnh: {a}',
+    '存图片样本失败（{a}）：{b}': 'Lưu mẫu ảnh thất bại ({a}): {b}',
 }
 
 _FIELD = re.compile(r"\{(\w+)\}")
@@ -1834,6 +2231,11 @@ def _compile(zh, vi):
 _RULES = [_compile(zh, vi) for zh, vi in sorted(_TABLE.items(), key=lambda kv: -len(_FIELD.sub("", kv[0])))]
 
 
+# Auto_Simulated_Universe: "INFO [2026-12-15 10:00:00,123] [simul.py:12] msg"
+# Fhoe-Rail: "10:00:00.123 - module.func:12 - VER - msg"
+_PREFIX = re.compile(r"((?:DEBUG|INFO|WARNING|ERROR|CRITICAL) \[[^\]]*\] \[[^\]]*\] |\d\d:\d\d:\d\d\.\d+ - \S+ - .*? - )(.*)\Z", re.S)
+
+
 def translate(message, field=None):
     """Trả về bản tiếng Việt nếu dòng khớp một mẫu, không thì trả lại nguyên văn.
 
@@ -1844,6 +2246,12 @@ def translate(message, field=None):
         if match:
             fill = field or (lambda value: value)
             return _FIELD.sub(lambda m: fill(match.group(m.group(1))), vi)
+    # Lines printed by the bundled tools keep their own prefix (time, level, source); translate the rest.
+    prefixed = _PREFIX.match(message)
+    if prefixed:
+        rest = translate(prefixed.group(2), field)
+        if rest != prefixed.group(2):
+            return prefixed.group(1) + rest
     return message
 
 
@@ -1856,7 +2264,10 @@ if __name__ == "__main__":  # tự kiểm tra: python -m utils.vi_logs
     assert translate("ADB 已点按标题进入") == "ADB đã bấm vào màn hình tiêu đề"
     assert translate("强制使用 ONNXRuntime(CPU) 初始化 OCR") == "Bắt buộc khởi tạo OCR bằng ONNXRuntime(CPU)"
     assert translate("饰品提取查找队伍失败：x，检查当前编队") == \
-        "Chiết Xuất Trang Sức không tìm được 队伍: x, kiểm tra đội hình hiện tại"
+        "Chiết Xuất Phụ Kiện Vị Diện không tìm được 队伍: x, kiểm tra đội hình hiện tại"
     for zh, vi in _TABLE.items():
         assert set(_FIELD.findall(zh)) == set(_FIELD.findall(vi)), zh
+    assert translate("INFO [2026-12-15 10:00:00,123] [simul.py:12] 当前层数：3") == \
+        "INFO [2026-12-15 10:00:00,123] [simul.py:12] Tầng hiện tại: 3"
+    assert translate("10:00:00.123 - fhoe.main:12 - v3 - 开始运行") == "10:00:00.123 - fhoe.main:12 - v3 - Bắt đầu chạy"
     print("ok", len(_RULES))

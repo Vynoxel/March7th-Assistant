@@ -56,7 +56,7 @@ Nếu trong nhật ký có thông báo kiểu `检测到疑似监控悬浮窗文
 
 Bạn cũng có thể mở `Hộp công cụ → Ảnh chụp game` của trợ lý để kiểm tra hình ảnh chương trình thực sự nhận được có sạch không, có bị cửa sổ nổi che không.
 
-### Q: Sao Vũ Trụ Phân Kỳ / Vũ Trụ Mô Phỏng / Chiết Xuất Trang Sức không chọn nhân vật / tự chọn nhân vật XXX, làm sao đổi nhân vật?
+### Q: Sao Vũ Trụ Sai Phân / Vũ Trụ Mô Phỏng / Chiết Xuất Phụ Kiện Vị Diện không chọn nhân vật / tự chọn nhân vật XXX, làm sao đổi nhân vật?
 
 A: Các tính năng trên dùng đội hình mà game tự ghi nhớ, nếu phát hiện thiếu nhân vật sẽ tự thử chọn "Đội 1".
 
@@ -77,7 +77,7 @@ A: Phần lớn vấn đề này do `cài đặt phím không khớp với mặc
 A: Game cục bộ mặc định dùng chế độ cửa sổ chính, trong lúc chạy đừng thao tác bàn phím, chuột. Nếu muốn vừa dùng máy tính vừa chạy, có thể chọn:
 
 - **Chế độ nền Windows (khuyên dùng)**: chọn "Nền" ở `Cài đặt → Cách chạy → Chế độ thao tác cục bộ`, xác nhận lời giải thích, sẽ có hiệu lực từ lần khởi động nhiệm vụ tiếp theo (tự động hội thoại cần tắt bật lại một lần). Cửa sổ game có thể nằm sau các cửa sổ khác nhưng không được thu nhỏ, trong lúc chạy phải giữ hệ thống không khóa; bấm và kéo sẽ tạm mượn chuột trong chốc lát, khi bạn đang di chuột thì nhiệm vụ sẽ chờ, các nhiệm vụ có sẵn lật trang bằng cách kéo, không cần tạm chuyển lên trước.
-- **Cloud Star Rail**: các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ hỗ trợ chạy nền; càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn cần toàn màn hình ở cửa sổ chính.
+- **Cloud Star Rail**: các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân hỗ trợ chạy nền; càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn cần toàn màn hình ở cửa sổ chính.
 - **Phân thân màn hình (thử nghiệm)**: bấm "Mở" ở `Hộp công cụ → Phân thân màn hình`, game và trợ lý chạy trong một desktop Windows độc lập, hoàn toàn không chiếm bàn phím, chuột của desktop hiện tại, cửa sổ phân thân có thể ẩn hoặc thu nhỏ; cần Windows 10/11 bản Pro hoặc Enterprise, tài khoản phải đặt mật khẩu đăng nhập, chi tiết xem [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md).
 - **Desktop nhiều người dùng cục bộ qua Remote (không khuyên dùng)**: chạy trong một phiên người dùng Windows khác, cần vá hệ thống, có Phân thân màn hình rồi thì thường không cần nữa.
 
@@ -127,9 +127,9 @@ A: Sau khi nâng cấp, lần đầu mở danh sách ở trang tài khoản Wind
 
 A: `Chạy toàn bộ` sẽ dựa trên các công tắc và trạng thái làm mới hiện tại để tự xử lý các nội dung đã bật, thường gồm:
 
-mã đổi quà, Huấn luyện hằng ngày, sự kiện, Dư Âm Chiến Đấu, Tiêu thể lực, phần thưởng điểm Chiến Tranh Tiền Tệ, phần thưởng điểm Vũ Trụ Phân Kỳ,
+mã đổi quà, Huấn luyện hằng ngày, sự kiện, Dư Âm Chiến Đấu, Tiêu thể lực, phần thưởng điểm Chiến Tranh Tiền Tệ, phần thưởng điểm Vũ Trụ Sai Phân,
 
-càn quét bản đồ, Vũ Trụ Mô Phỏng / Vũ Trụ Phân Kỳ, Hồi Ức Hỗn Độn, Truyện Hư Cấu, Ảo Ảnh Tận Thế, và cuối cùng là nhận phần thưởng.
+càn quét bản đồ, Vũ Trụ Mô Phỏng / Vũ Trụ Sai Phân, Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế, và cuối cùng là nhận phần thưởng.
 
 Nội dung đã hoàn thành hoặc chưa làm mới sẽ tự bỏ qua. Mặc định nội dung hằng ngày làm mới lúc 4 giờ sáng mỗi ngày, nội dung hằng tuần thường làm mới lúc 4 giờ sáng thứ Hai.
 
@@ -141,7 +141,7 @@ A: Hãy kiểm tra xem đã đặt ngôn ngữ trong game là Tiếng Trung gi�
 
 A: Trước tiên hãy đảm bảo đang dùng bản mới nhất, nếu vẫn thiếu phó bản, sửa tệp `assets\config\instance_names.json` để tự thêm.
 
-Nếu `Hồi Ức Hỗn Độn / Truyện Hư Cấu / Ảo Ảnh Tận Thế / Hỗ trợ` thiếu nhân vật mới,
+Nếu `Hồi Ức Hỗn Độn / Kể Chuyện Hư Cấu / Ảo Ảnh Tận Thế / Hỗ trợ` thiếu nhân vật mới,
 
 có thể ở giao diện tương ứng dùng nút `Chụp cửa sổ game` trong `Ảnh chụp game` của Hộp công cụ, đánh dấu ảnh đại diện nhân vật, bấm `保存所选截图` (Lưu ảnh chụp đã chọn),
 

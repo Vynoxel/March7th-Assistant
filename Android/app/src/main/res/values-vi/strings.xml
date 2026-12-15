@@ -217,7 +217,7 @@
     <string name="tasks_settings">Cài đặt</string>
     <string name="tasks_settings_shared">Dùng chung cho Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, chỉnh một lần là đủ</string>
     <string name="tasks_order_note">«Hằng ngày» chạy theo thứ tự: Mã đổi quà, Đọc mục tiêu bồi dưỡng, Dư Âm Chiến Đấu, Tiêu thể lực, Nhận thưởng, Huấn luyện hằng ngày. Một bước chưa xong thì các bước sau vẫn tiếp tục bình thường.</string>
-    <string name="tasks_scope_note">Các nhiệm vụ khác như Chiến Tranh Tiền Tệ và Vũ Trụ Phân Kỳ chưa được hỗ trợ, vui lòng dùng bản máy tính.</string>
+    <string name="tasks_scope_note">Các nhiệm vụ khác như Chiến Tranh Tiền Tệ và Vũ Trụ Sai Phân chưa được hỗ trợ, vui lòng dùng bản máy tính.</string>
     <string name="task_expand">Mở rộng tùy chọn</string>
     <string name="task_collapse">Thu gọn tùy chọn</string>
     <string name="state_expanded">Đã mở rộng</string>
@@ -242,9 +242,9 @@
     <string name="build_target_scheme_drop">Nhận dạng vật phẩm rơi</string>
     <string name="build_target_scheme_drop_detail">Khớp phó bản theo vật phẩm rơi trong danh sách</string>
     <string name="option_target_fallback">Khi chỉ còn phó bản Di Vật thì cày phó bản đã chọn</string>
-    <string name="option_target_fallback_summary">Khi mục tiêu bồi dưỡng chỉ còn Hang Động Xâm Thực và Chiết Xuất Trang Sức, chuyển sang cày phó bản đã chọn ở «Tên phó bản» bên dưới.</string>
-    <string name="option_ornament_days">Số ngày Chiết Xuất Trang Sức mỗi tuần</string>
-    <string name="option_ornament_days_summary">Khi mục tiêu bồi dưỡng chỉ còn Hang Động Xâm Thực và Chiết Xuất Trang Sức, mấy ngày cuối tuần cày Chiết Xuất Trang Sức, các ngày còn lại cày Hang Động Xâm Thực.</string>
+    <string name="option_target_fallback_summary">Khi mục tiêu bồi dưỡng chỉ còn Hang Động Xâm Thực và Chiết Xuất Phụ Kiện Vị Diện, chuyển sang cày phó bản đã chọn ở «Tên phó bản» bên dưới.</string>
+    <string name="option_ornament_days">Số ngày Chiết Xuất Phụ Kiện Vị Diện mỗi tuần</string>
+    <string name="option_ornament_days_summary">Khi mục tiêu bồi dưỡng chỉ còn Hang Động Xâm Thực và Chiết Xuất Phụ Kiện Vị Diện, mấy ngày cuối tuần cày Chiết Xuất Phụ Kiện Vị Diện, các ngày còn lại cày Hang Động Xâm Thực.</string>
     <string name="power_group_target">Cày theo mục tiêu bồi dưỡng, không đọc được thì cày «%1$s»</string>
     <string name="option_instance_type">Loại phó bản</string>
     <string name="option_instance">Tên phó bản</string>
@@ -253,7 +253,7 @@
     <string name="instance_stagnant_shadow">Hư Ảnh Ngưng Đọng</string>
     <string name="instance_cavern">Hang Động Xâm Thực</string>
     <string name="instance_echo">Dư Âm Chiến Đấu</string>
-    <string name="instance_ornament">Chiết Xuất Trang Sức</string>
+    <string name="instance_ornament">Chiết Xuất Phụ Kiện Vị Diện</string>
     <string name="instance_cost">Mỗi lần khiêu chiến %1$d Sức Mạnh Khai Phá</string>
     <string name="option_instance_summary">%1$s · %2$s</string>
     <string name="option_instance_note">Sức Mạnh Khai Phá sẽ luôn được dùng cho phó bản này, cho đến khi không đủ đánh thêm một lần.</string>
@@ -363,7 +363,7 @@
     <string name="plan_add">Thêm phó bản</string>
     <string name="plan_limit">Tối đa %1$d mục</string>
     <string name="plan_total">Cả kế hoạch cần khoảng %1$d Sức Mạnh Khai Phá</string>
-    <string name="plan_total_partial">Cả kế hoạch cần khoảng %1$d Sức Mạnh Khai Phá, Dư Âm Chiến Đấu và Chiết Xuất Trang Sức tính riêng</string>
+    <string name="plan_total_partial">Cả kế hoạch cần khoảng %1$d Sức Mạnh Khai Phá, Dư Âm Chiến Đấu và Chiết Xuất Phụ Kiện Vị Diện tính riêng</string>
     <string name="plan_move_up">Lên trên</string>
     <string name="plan_delete">Xóa</string>
     <string name="plan_edit">Sửa kế hoạch</string>

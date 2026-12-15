@@ -2,6 +2,8 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Dịch log của Vũ Trụ Mô Phỏng (Auto_Simulated_Universe) và càn quét bản đồ (Fhoe-Rail) trên trang «Chạy»
+- Thuật ngữ theo wiki Việt: Vũ Trụ Sai Phân, Chiết Xuất Phụ Kiện Vị Diện, Kể Chuyện Hư Cấu, Nụ Hoa Ký Ức/Aether/Quý Báu/Hủy Diệt/Bảo Hộ/Săn Bắn/Trù Phú/Tri Thức/Hòa Hợp/Hư Vô, tên trạm Vũ Trụ Sai Phân
 - Máy tính: nhật ký trang «Chạy» hiện tiếng Việt (gần 1300 mẫu câu, dùng chung bảng dịch với Android); tên trạm Vũ Trụ Phân Kỳ trong cài đặt ưu tiên
 - Máy tính: dịch hộp thoại miễn trừ trách nhiệm lúc mở lần đầu (trước chỉ có tiếng Trung)
 - Đồng bộ chạy liên tục: mỗi lượt tự mở lượt kế tiếp, không trông vào lịch của GitHub nữa

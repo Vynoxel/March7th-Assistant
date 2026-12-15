@@ -16,9 +16,9 @@ Lần đầu dùng hãy xem [Hướng dẫn sử dụng](/assets/docs/Tutorial_v
 
 **Client cục bộ** chỉ hỗ trợ Windows, bắt buộc dùng client bản PC, chạy game ở chế độ cửa sổ độ phân giải 1920×1080, không dùng được chế độ cửa sổ thì mới chọn toàn màn hình. Ngôn ngữ trong game bắt buộc là Tiếng Trung giản thể. Hãy tắt các phần mềm có thể che hoặc thay đổi hình ảnh như HUD đo FPS, MSI Afterburner, phần mềm hỗ trợ game, HDR, bộ lọc game của card NVIDIA.
 
-**Cloud Star Rail** hỗ trợ Windows, macOS, Linux và Android. Người dùng macOS, Linux có thể chạy từ mã nguồn, cũng có thể [triển khai bằng Docker](/assets/docs/Docker_vi_VN.md). Điện thoại Android khuyên dùng thẳng [bản Android](/assets/docs/Android_vi_VN.md), muốn chạy game đám mây trong Termux có thể tham khảo [Triển khai Termux trên Android](/assets/docs/Termux_vi_VN.md). Bật Cloud Star Rail rồi, các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Vũ Trụ Phân Kỳ không còn cần cửa sổ cố định, có thể chạy nền. Càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn phải giữ toàn màn hình ở cửa sổ chính.
+**Cloud Star Rail** hỗ trợ Windows, macOS, Linux và Android. Người dùng macOS, Linux có thể chạy từ mã nguồn, cũng có thể [triển khai bằng Docker](/assets/docs/Docker_vi_VN.md). Điện thoại Android khuyên dùng thẳng [bản Android](/assets/docs/Android_vi_VN.md), muốn chạy game đám mây trong Termux có thể tham khảo [Triển khai Termux trên Android](/assets/docs/Termux_vi_VN.md). Bật Cloud Star Rail rồi, các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Vũ Trụ Sai Phân không còn cần cửa sổ cố định, có thể chạy nền. Càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn phải giữ toàn màn hình ở cửa sổ chính.
 
-**Thiết bị di động** nghĩa là game chạy trên điện thoại, máy tính bảng Android, trình giả lập hoặc PlayCover trên macOS, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và nhận phần thưởng, các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ, càn quét bản đồ tạm chưa hỗ trợ. Hiện có ba cách dùng, dùng chung một quy trình di động, các nhiệm vụ hỗ trợ về cơ bản giống nhau:
+**Thiết bị di động** nghĩa là game chạy trên điện thoại, máy tính bảng Android, trình giả lập hoặc PlayCover trên macOS, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và nhận phần thưởng, các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, càn quét bản đồ tạm chưa hỗ trợ. Hiện có ba cách dùng, dùng chung một quy trình di động, các nhiệm vụ hỗ trợ về cơ bản giống nhau:
 
 - **Bản Android**: cài thẳng trên điện thoại hoặc máy tính bảng Android, nhờ Shizuku hoặc Root để chạy game ở nền, chi tiết xem [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md).
 - **"Thiết bị Android" của bản máy tính**: ở "Cài đặt → Cách chạy" của bản máy tính chọn "Thiết bị Android", kết nối điện thoại hoặc trình giả lập (như MuMu) qua ADB. Điện thoại không cần cài Shizuku, còn kết hợp được lịch hẹn giờ của bản máy tính. Cách kết nối xem mục "Thiết bị Android" bên dưới.
@@ -36,7 +36,7 @@ Tổng quan là trang đầu tiên bạn thấy khi mở trợ lý.
 - **Sức Mạnh Khai Phá**: tính từ giá trị ghi lần trước, ước tính hồi 1 điểm mỗi 6 phút, có thể lệch vài điểm so với trong game. Phải chạy Tiêu thể lực một lần mới hiển thị.
 - **Huấn luyện hằng ngày, nội dung hằng tuần tuần này và lần chạy hẹn giờ tiếp theo**: nhìn qua là biết hôm nay và tuần này còn gì.
 - **Chạy toàn bộ sẽ làm** liệt kê kế hoạch lần chạy tiếp theo theo thứ tự. "Hôm nay đã xong ↻" nghĩa là hôm nay đã làm, lần Chạy toàn bộ tiếp theo vẫn sẽ chạy. Nhiệm vụ hằng tuần "Tuần này đã xong" sẽ bị bỏ qua, cho tới lần làm mới tuần tiếp theo. Mở liên kết ở dưới để xem các mục chưa bật hoặc đã ngừng. "Sắp xếp lại" ở góc trên bên phải dùng để đổi thứ tự các mục, xem mục "Sắp xếp lại" bên dưới.
-- **Khởi động nhanh**: mặc định có hai nút khởi động một chạm "Hằng ngày", "Tiêu thể lực", và hai menu thả xuống "Chiến Tranh Tiền Tệ", "Vũ Trụ Phân Kỳ", chỉ hiện các thao tác mà cách kết nối hiện tại hỗ trợ. Bấm "Sửa" để thêm thao tác hay dùng, đổi tên, chọn biểu tượng có sẵn, đổi thứ tự, hoặc gom nhiều thao tác vào một menu, bấm "Lưu" mới có hiệu lực.
+- **Khởi động nhanh**: mặc định có hai nút khởi động một chạm "Hằng ngày", "Tiêu thể lực", và hai menu thả xuống "Chiến Tranh Tiền Tệ", "Vũ Trụ Sai Phân", chỉ hiện các thao tác mà cách kết nối hiện tại hỗ trợ. Bấm "Sửa" để thêm thao tác hay dùng, đổi tên, chọn biểu tượng có sẵn, đổi thứ tự, hoặc gom nhiều thao tác vào một menu, bấm "Lưu" mới có hiệu lực.
 - **Đề xuất kiểm tra**: nhắc các cài đặt có thể cần điều chỉnh, bấm "Đi cài đặt" là nhảy thẳng tới đó.
 
 ## Nhiệm vụ
@@ -47,7 +47,7 @@ Trang "Nhiệm vụ" liệt kê toàn bộ nhiệm vụ theo nhóm "Mỗi ngày"
 
 `Chạy toàn bộ` là lối vào được khuyên dùng nhất, hợp cho việc treo máy hằng ngày. Nó chỉ chạy các nội dung đã bật và đã làm mới, xử lý lần lượt theo thứ tự dưới đây:
 
-mã đổi quà, dọn Di Vật hằng tuần, mục tiêu bồi dưỡng, tra huấn luyện hỗ trợ, sự kiện, Dư Âm Chiến Đấu, Tiêu thể lực, hợp thành Tự Tạo Nhựa (自塑尘脂), đổi Tàn Tro, phần thưởng điểm Chiến Tranh Tiền Tệ, phần thưởng điểm Vũ Trụ Phân Kỳ, càn quét bản đồ, Vũ Trụ Mô Phỏng (hoặc Vũ Trụ Phân Kỳ số lần cố định), Hồi Ức Hỗn Độn, Truyện Hư Cấu, Ảo Ảnh Tận Thế, chồng Nón Ánh Sáng 3 sao, nhận thưởng hằng ngày, Huấn luyện hằng ngày.
+mã đổi quà, dọn Di Vật hằng tuần, mục tiêu bồi dưỡng, tra huấn luyện hỗ trợ, sự kiện, Dư Âm Chiến Đấu, Tiêu thể lực, hợp thành Tự Tạo Nhựa (自塑尘脂), đổi Tàn Tro, phần thưởng điểm Chiến Tranh Tiền Tệ, phần thưởng điểm Vũ Trụ Sai Phân, càn quét bản đồ, Vũ Trụ Mô Phỏng (hoặc Vũ Trụ Sai Phân số lần cố định), Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế, chồng Nón Ánh Sáng 3 sao, nhận thưởng hằng ngày, Huấn luyện hằng ngày.
 
 Nhiệm vụ chưa bật sẽ tự bỏ qua. Nhiệm vụ đã xác định là hoàn thành và chưa làm mới sang chu kỳ tiếp theo cũng không chạy lặp lại. Giờ làm mới mặc định là 4 giờ sáng mỗi ngày, có thể sửa ở "Cài đặt → Game và khởi động → Thời gian làm mới game". Nội dung hằng tuần thường làm mới lúc 4 giờ sáng thứ Hai.
 
@@ -60,7 +60,7 @@ Muốn làm xong nhiệm vụ hằng ngày trước rồi mới chạy nội dun
 - Các mục từ mã đổi quà tới Tiêu thể lực gọi chung là "Chuẩn bị hằng ngày", di chuyển cả nhóm: tra huấn luyện hỗ trợ sẽ xem Huấn luyện hằng ngày có cần mượn nhân vật hỗ trợ không, sự kiện, Dư Âm Chiến Đấu và Tiêu thể lực dựa vào đó để quyết định có mượn không, dọn Di Vật hằng tuần và mục tiêu bồi dưỡng cũng phải làm xong trước khi đánh.
 - Huấn luyện hằng ngày luôn nằm sau Chuẩn bị hằng ngày, vì các nhiệm vụ huấn luyện như tiêu Sức Mạnh Khai Phá, mượn nhân vật hỗ trợ phải chờ Tiêu thể lực xong.
 - Khi Huấn luyện hằng ngày hoặc nhận thưởng hằng ngày được xếp trước nhiệm vụ khác, cuối Chạy toàn bộ sẽ thêm một mục "Nhận thưởng kết thúc", nhận lại phần thưởng Huấn luyện và Vinh Dự Vô Danh mà các nhiệm vụ sau tiện tay hoàn thành.
-- Nhiệm vụ xếp trước dùng Sức Mạnh Khai Phá trước. Ví dụ khi bật "Tự chạy Chiết Xuất Trang Sức nhanh", xếp phần thưởng điểm Chiến Tranh Tiền Tệ trước Chuẩn bị hằng ngày thì Sức Mạnh Khai Phá sẽ được dùng cho Chiết Xuất Trang Sức trước.
+- Nhiệm vụ xếp trước dùng Sức Mạnh Khai Phá trước. Ví dụ khi bật "Tự chạy Chiết Xuất Phụ Kiện Vị Diện nhanh", xếp phần thưởng điểm Chiến Tranh Tiền Tệ trước Chuẩn bị hằng ngày thì Sức Mạnh Khai Phá sẽ được dùng cho Chiết Xuất Phụ Kiện Vị Diện trước.
 
 Khi cách chạy là "Thiết bị Android", "PlayCover" hoặc dùng app bản Android, thứ tự Chạy toàn bộ cố định, không điều chỉnh được.
 
@@ -83,8 +83,8 @@ Nếu phát hiện sự kiện nhân đôi như `位面分裂` (Planar Fissure),
 Chi tiết mục tiêu bồi dưỡng:
 
 - "Phương án nhận diện": nhận diện tên phó bản sẽ vào trang khiêu chiến đọc thông tin phó bản, nhận diện vật phẩm rơi thì khớp phó bản theo vật phẩm rơi trong danh sách. Nhận diện bất thường thì có thể thử cách còn lại.
-- "Số lần Chiết Xuất Trang Sức mỗi tuần": số lần chạy Chiết Xuất Trang Sức sau khi đủ tài nguyên mục tiêu, thời gian còn lại cày Hang Động Xâm Thực.
-- "Chỉ dùng phó bản tùy chỉnh khi nhận diện được Hang Động Xâm Thực/Chiết Xuất Trang Sức": khi mục tiêu bồi dưỡng chỉ gồm hai loại phó bản này, chuyển sang cày phó bản mặc định bạn đã cấu hình.
+- "Số lần Chiết Xuất Phụ Kiện Vị Diện mỗi tuần": số lần chạy Chiết Xuất Phụ Kiện Vị Diện sau khi đủ tài nguyên mục tiêu, thời gian còn lại cày Hang Động Xâm Thực.
+- "Chỉ dùng phó bản tùy chỉnh khi nhận diện được Hang Động Xâm Thực/Chiết Xuất Phụ Kiện Vị Diện": khi mục tiêu bồi dưỡng chỉ gồm hai loại phó bản này, chuyển sang cày phó bản mặc định bạn đã cấu hình.
 
 #### Khi không đủ Sức Mạnh Khai Phá
 
@@ -116,7 +116,7 @@ Trang này còn có hai cách hoàn thành bổ sung:
 Bật lên sẽ kiểm tra các sự kiện sau:
 
 - "Điểm danh hằng ngày": tự nhận "Vé Tàu Sao Đặc Biệt" hoặc "Ngọc Ánh Sao", gồm các quà đăng nhập theo sự kiện và quà lễ hội.
-- "花藏繁生" (Garden of Plenty), "异器盈界" (Realm of the Strange), "位面分裂" (Planar Fissure): khi có số lần nhân đôi, Sức Mạnh Khai Phá lần lượt được ưu tiên dùng cho Đài Hoa Nhân Tạo, Hang Động Xâm Thực và Chiết Xuất Trang Sức.
+- "花藏繁生" (Garden of Plenty), "异器盈界" (Realm of the Strange), "位面分裂" (Planar Fissure): khi có số lần nhân đôi, Sức Mạnh Khai Phá lần lượt được ưu tiên dùng cho Đài Hoa Nhân Tạo, Hang Động Xâm Thực và Chiết Xuất Phụ Kiện Vị Diện.
 - "Thông báo điểm nóng sự kiện": mỗi lần chạy gửi một thông báo kèm ảnh chụp điểm nóng sự kiện.
 
 ### Nhận phần thưởng
@@ -156,7 +156,7 @@ Cấu hình thường dùng:
 - "Cấu hình nhanh" có "Cày điểm tuần", "Cày điểm thăng cấp", "Leo cấp bậc". Cày điểm thăng cấp dùng Ván cờ ép xung A4-6, chưa mở khóa thì dùng mức cao nhất đã mở khóa.
 - "Loại": Ván cờ tiêu chuẩn hoặc Ván cờ ép xung. Mặc định dùng Ván cờ ép xung, phải mở khóa trong game trước.
 - "Độ khó cấp bậc": cấp bậc hiện tại, cấp bậc thấp nhất, cấp bậc cao nhất hoặc mức trần điểm thăng cấp, mặc định cấp bậc thấp nhất.
-- "Tự chạy Chiết Xuất Trang Sức nhanh": sau khi nhận phần thưởng điểm, tự dùng Thiết Bị Kết Nối Sâu (深度沉浸器) để Chiết Xuất Trang Sức nhanh.
+- "Tự chạy Chiết Xuất Phụ Kiện Vị Diện nhanh": sau khi nhận phần thưởng điểm, tự dùng Thiết Bị Kết Nối Sâu (深度沉浸器) để Chiết Xuất Phụ Kiện Vị Diện nhanh.
 - "Thứ tự ưu tiên lựa chọn đầu tư": thứ tự chọn môi trường đầu tư và chiến lược đầu tư.
 - "Ván chưa xong": khi gặp ván chưa đánh xong, chọn kết toán rồi bắt đầu ván mới, hoặc tiếp tục tiến độ theo chiến lược hiện tại.
 - "Bật chế độ speedrun" trong "Chiến đấu và nâng cao" chỉ xử lý trang bị ở nút boss; "Tổng thời gian giới hạn" là số phút của một lần chạy, 0 nghĩa là không giới hạn.
@@ -168,31 +168,31 @@ Cấu hình thường dùng:
 
 Các chiến lược khác của bản cũ không còn trong danh sách. Nếu cấu hình vẫn là chiến lược cũ, trang sẽ báo "Vui lòng cập nhật chiến lược Chiến Tranh Tiền Tệ", có thể đổi thẳng sang Anaxa liên kích; chạy thẳng Chiến Tranh Tiền Tệ cũng sẽ tự đổi sang Anaxa liên kích.
 
-### Vũ Trụ Phân Kỳ
+### Vũ Trụ Sai Phân
 
-Phiên bản hiện tại hỗ trợ `差分宇宙·乐园漫记` (Vũ Trụ Phân Kỳ mùa hiện tại). Trong menu "Vũ Trụ Phân Kỳ" của Khởi động nhanh ở Tổng quan, có thể chọn "Chạy một lần", "Chạy lặp" hoặc "Tiếp quản giữa chừng". Cũng có thể khởi chạy `Vũ Trụ Phân Kỳ`, `Vũ Trụ Phân Kỳ lặp` hoặc `Vũ Trụ Phân Kỳ tiếp quản giữa chừng` từ "Chạy một mục".
+Phiên bản hiện tại hỗ trợ `差分宇宙·乐园漫记` (Vũ Trụ Sai Phân mùa hiện tại). Trong menu "Vũ Trụ Sai Phân" của Khởi động nhanh ở Tổng quan, có thể chọn "Chạy một lần", "Chạy lặp" hoặc "Tiếp quản giữa chừng". Cũng có thể khởi chạy `Vũ Trụ Sai Phân`, `Vũ Trụ Sai Phân lặp` hoặc `Vũ Trụ Sai Phân tiếp quản giữa chừng` từ "Chạy một mục".
 
-Bật "Đưa vào Chạy toàn bộ" thì Chạy toàn bộ sẽ kiểm tra phần thưởng điểm theo logic hằng tuần, chưa nhận hết thì tự vào Vũ Trụ Phân Kỳ để xử lý điểm tuần này. Cấu hình của nhóm "Phần thưởng điểm":
+Bật "Đưa vào Chạy toàn bộ" thì Chạy toàn bộ sẽ kiểm tra phần thưởng điểm theo logic hằng tuần, chưa nhận hết thì tự vào Vũ Trụ Sai Phân để xử lý điểm tuần này. Cấu hình của nhóm "Phần thưởng điểm":
 
 - "Loại": Suy diễn thường hoặc Suy diễn chu kỳ, mặc định Suy diễn chu kỳ.
 - "Cấp độ khó": 1 tới 6, số càng lớn càng khó, 6 tương ứng chế độ Bậc Sao của Suy diễn thường, mặc định 5.
 - "Thứ tự ưu tiên trạm": tùy chỉnh thứ tự trạm khi "Chọn trạm tiếp theo".
-- "Tự chạy Chiết Xuất Trang Sức": sau khi nhận phần thưởng điểm tự Chiết Xuất Trang Sức, tiêu hao Thiết Bị Kết Nối.
+- "Tự chạy Chiết Xuất Phụ Kiện Vị Diện": sau khi nhận phần thưởng điểm tự Chiết Xuất Phụ Kiện Vị Diện, tiêu hao Thiết Bị Kết Nối.
 - "Bật chế độ tương thích hiệu năng thấp": chỉ nên bật trên thiết bị yếu, có thể tăng tỉ lệ thành công khi tương tác sự kiện và cửa không gian. Game đám mây bắt buộc dùng chế độ này.
-- "Tự ghi bản lưu Vũ Trụ Phân Kỳ": khám phá thành công thì lưu vào ô lưu trống đầu tiên, đầy ô lưu thì bỏ qua.
+- "Tự ghi bản lưu Vũ Trụ Sai Phân": khám phá thành công thì lưu vào ô lưu trống đầu tiên, đầy ô lưu thì bỏ qua.
 
-Nhóm "Vũ Trụ Mô Phỏng (công cụ ngoài, đã ngừng bảo trì)" thường dùng để cày lặp kinh nghiệm Di Vật và 灵之珠泪 (thay cho nguyên liệu rơi từ kẻ địch), cho tới giới hạn tuần (100 quái tinh anh). Nó dùng dự án [Auto_Simulated_Universe](https://github.com/CHNZYX/Auto_Simulated_Universe), hiện đang ngừng bảo trì, gặp vấn đề nên chuyển sang dùng Vũ Trụ Phân Kỳ. Các mục cấu hình gồm:
+Nhóm "Vũ Trụ Mô Phỏng (công cụ ngoài, đã ngừng bảo trì)" thường dùng để cày lặp kinh nghiệm Di Vật và 灵之珠泪 (thay cho nguyên liệu rơi từ kẻ địch), cho tới giới hạn tuần (100 quái tinh anh). Nó dùng dự án [Auto_Simulated_Universe](https://github.com/CHNZYX/Auto_Simulated_Universe), hiện đang ngừng bảo trì, gặp vấn đề nên chuyển sang dùng Vũ Trụ Sai Phân. Các mục cấu hình gồm:
 
 - "Chế độ chạy": tích hợp hoặc mã nguồn, chỉ có hiệu lực với Vũ Trụ Mô Phỏng. Chọn mã nguồn thì máy cần môi trường Python dùng được.
-- "Loại": Vũ Trụ Phân Kỳ hoặc Vũ Trụ Mô Phỏng; "Loại khi chọn Vũ Trụ Phân Kỳ": Suy diễn thường hoặc Suy diễn chu kỳ.
+- "Loại": Vũ Trụ Sai Phân hoặc Vũ Trụ Mô Phỏng; "Loại khi chọn Vũ Trụ Sai Phân": Suy diễn thường hoặc Suy diễn chu kỳ.
 - "Tần suất chạy": mỗi tuần hoặc mỗi ngày; "Số lần chạy": dừng giữa chừng không tính, 0 nghĩa là dùng logic gốc của Vũ Trụ Mô Phỏng.
 - "Tự nhận phần thưởng nhập vai Vũ Trụ Mô Phỏng".
 - "Vận Mệnh", "Độ khó" và "Bật tăng tốc GPU cho Vũ Trụ Mô Phỏng", đều chỉ có hiệu lực với Vũ Trụ Mô Phỏng. Tăng tốc GPU lỗi hoặc không ổn định thì hãy tắt.
-- "Thời gian chờ tối đa Vũ Trụ Mô Phỏng/Vũ Trụ Phân Kỳ": quá số giờ đặt ra thì buộc dừng.
+- "Thời gian chờ tối đa Vũ Trụ Mô Phỏng/Vũ Trụ Sai Phân": quá số giờ đặt ra thì buộc dừng.
 
 ### Treasures Lightward
 
-Treasures Lightward chia làm ba loại khiêu chiến: `Hồi Ức Hỗn Độn`, `Truyện Hư Cấu` và `Ảo Ảnh Tận Thế`. Mỗi loại đều bật riêng được, và cấu hình riêng phạm vi ải và đội hình. Chạy toàn bộ sẽ xử lý lần lượt theo công tắc và cấu hình của bạn sau khi nội dung hằng tuần làm mới. Chỉ muốn đánh riêng một loại thì chọn khiêu chiến tương ứng ở "Chạy một mục" của Tổng quan là được.
+Treasures Lightward chia làm ba loại khiêu chiến: `Hồi Ức Hỗn Độn`, `Kể Chuyện Hư Cấu` và `Ảo Ảnh Tận Thế`. Mỗi loại đều bật riêng được, và cấu hình riêng phạm vi ải và đội hình. Chạy toàn bộ sẽ xử lý lần lượt theo công tắc và cấu hình của bạn sau khi nội dung hằng tuần làm mới. Chỉ muốn đánh riêng một loại thì chọn khiêu chiến tương ứng ở "Chạy một mục" của Tổng quan là được.
 
 Nên xếp đội hình trước, rồi mới để Chạy toàn bộ tiếp quản nội dung hằng tuần.
 
@@ -349,7 +349,7 @@ Chọn rồi, trợ lý chuyển sang dùng trình duyệt điều khiển game 
 - "Tỉ lệ thu phóng hình ảnh trình duyệt (DPI)": khi màn hình không phải 1920×1080, hình ảnh game đám mây có thể không phủ kín, có thể chỉnh giá trị này.
 - "Tham số khởi động trình duyệt": thêm tham số khởi động cho trình duyệt.
 - "Chạy toàn màn hình", "Dùng thời lượng trả phí" (dùng thời lượng trả phí để khỏi xếp hàng), "Thời gian xếp hàng tối đa (phút)", "Thời gian chờ đăng nhập (phút)".
-- "Bật chế độ không cửa sổ (chạy nền)": không hỗ trợ Vũ Trụ Mô Phỏng (không gồm Vũ Trụ Phân Kỳ) và càn quét bản đồ. Muốn treo nền làm nhiệm vụ hằng ngày và Tiêu thể lực thì mục này rất quan trọng.
+- "Bật chế độ không cửa sổ (chạy nền)": không hỗ trợ Vũ Trụ Mô Phỏng (không gồm Vũ Trụ Sai Phân) và càn quét bản đồ. Muốn treo nền làm nhiệm vụ hằng ngày và Tiêu thể lực thì mục này rất quan trọng.
 - "Tự chuyển sang chế độ có cửa sổ khi chưa đăng nhập": bật lên, khi chế độ không cửa sổ phát hiện chưa đăng nhập sẽ khởi động lại trình duyệt ở chế độ có cửa sổ, tiện cho bạn đăng nhập; tắt thì sẽ thử đăng nhập bằng mã QR ở chế độ không cửa sổ.
 
 #### Thiết bị Android

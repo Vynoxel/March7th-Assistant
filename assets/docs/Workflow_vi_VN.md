@@ -9,7 +9,7 @@ Quy trình phù hợp với những việc như sau:
 - Kết hợp các thao tác như kiểm tra lặp, chuyển giao diện, nhấn phím, chờ, gửi thông báo.
 - Muốn ghép các thao tác rời rạc thành một quy trình nhỏ dùng lại được nhiều lần.
 
-Các nhiệm vụ có sẵn như Tiêu thể lực, Huấn luyện hằng ngày, Vũ Trụ Phân Kỳ có thể chạy trực tiếp bằng `Chạy một mục` ở trang Tổng quan, hoặc thêm vào `Khởi động nhanh`.
+Các nhiệm vụ có sẵn như Tiêu thể lực, Huấn luyện hằng ngày, Vũ Trụ Sai Phân có thể chạy trực tiếp bằng `Chạy một mục` ở trang Tổng quan, hoặc thêm vào `Khởi động nhanh`.
 
 Quy trình phù hợp hơn để làm "logic bổ sung tùy chỉnh".
 

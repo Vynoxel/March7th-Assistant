@@ -43,7 +43,7 @@ Gặp sự cố, hãy xem trước khi hỏi: [Câu hỏi thường gặp](../as
 ## Tính năng
 
 - **Hằng ngày**: Tiêu thể lực, Huấn luyện hằng ngày, nhận thưởng, Ủy thác, dọn bản đồ
-- **Hằng tuần**: Dư Âm Chiến Đấu, Vũ Trụ Mô Phỏng, Vũ Trụ Phân Kỳ, Chiến Tranh Tiền Tệ, Hồi Ức Hỗn Độn, Truyện Hư Cấu, Ảo Ảnh Tận Thế
+- **Hằng tuần**: Dư Âm Chiến Đấu, Vũ Trụ Mô Phỏng, Vũ Trụ Sai Phân, Chiến Tranh Tiền Tệ, Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế
 - **Cloud Star Rail**: hỗ trợ chạy nền, chạy không cửa sổ và chạy bằng [Docker](../assets/docs/Docker_vi_VN.md)
 - **Bản Android**: cài thẳng lên điện thoại, game chạy trong màn hình ảo ở nền, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và Nhận thưởng, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md)
 - **PlayCover (macOS, thử nghiệm)**: chạy bản game iOS trên Mac chip Apple Silicon, không chiếm chuột, xem [PlayCover (macOS)](../assets/docs/PlayCover_vi_VN.md)

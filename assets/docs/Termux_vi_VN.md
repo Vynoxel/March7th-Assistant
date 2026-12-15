@@ -134,7 +134,7 @@ Ví dụ thường gặp:
 | `daily` | Chỉ chạy Huấn luyện hằng ngày |
 | `power` | Chỉ chạy Tiêu thể lực |
 | `currencywars` | Chỉ chạy Chiến Tranh Tiền Tệ |
-| `divergent` | Chỉ chạy Vũ Trụ Phân Kỳ |
+| `divergent` | Chỉ chạy Vũ Trụ Sai Phân |
 | `notify` | Thử gửi thông báo |
 | `-l` | Xem danh sách nhiệm vụ đầy đủ |
 
@@ -299,7 +299,7 @@ Ví dụ thường gặp:
 | `uv run --only-group docker main.py daily` | Chỉ chạy Huấn luyện hằng ngày |
 | `uv run --only-group docker main.py power` | Chỉ chạy Tiêu thể lực |
 | `uv run --only-group docker main.py currencywars` | Chỉ chạy Chiến Tranh Tiền Tệ |
-| `uv run --only-group docker main.py divergent` | Chỉ chạy Vũ Trụ Phân Kỳ |
+| `uv run --only-group docker main.py divergent` | Chỉ chạy Vũ Trụ Sai Phân |
 | `uv run --only-group docker main.py notify` | Thử gửi thông báo |
 | `uv run --only-group docker main.py -l` | Xem danh sách nhiệm vụ đầy đủ |
 

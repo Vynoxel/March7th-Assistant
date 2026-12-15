@@ -8,7 +8,7 @@
 | Dùng nhân vật hỗ trợ và thắng trận 1 lần | +200 | ✅ |
 | Dùng "Máy Tổng Hợp Vạn Năng" 1 lần | +100 | ✅ |
 | Nâng cấp bất kỳ Di Vật nào 1 lần | +100 | ❌ |
-| Hoàn thành "Vũ Trụ Phân Kỳ" hoặc "Chiến Tranh Tiền Tệ" 1 lần | +500 | ✅ |
+| Hoàn thành "Vũ Trụ Sai Phân" hoặc "Chiến Tranh Tiền Tệ" 1 lần | +500 | ✅ |
 | Hoàn thành 1 nhiệm vụ hằng ngày | +200 | Đã gỡ bỏ |
 | Chụp ảnh 1 lần | +100 | Đã gỡ bỏ |
 | Hoàn thành "Đài Hoa Nhân Tạo (Vàng)" 1 lần | +100 | Đã gỡ bỏ |

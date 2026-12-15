@@ -1397,7 +1397,7 @@ msgstr "Hang Động Xâm Thực"
 
 #: app/setting_interface.py:225
 msgid "饰品提取"
-msgstr "Chiết Xuất Trang Sức"
+msgstr "Chiết Xuất Phụ Kiện Vị Diện"
 
 #: app/setting_interface.py:237
 msgid "副本名称"
@@ -1511,12 +1511,12 @@ msgstr "Nhận diện vật phẩm rơi"
 
 #: app/setting_interface.py:352
 msgid "每周饰品提取次数"
-msgstr "Số lần Chiết Xuất Trang Sức mỗi tuần"
+msgstr "Số lần Chiết Xuất Phụ Kiện Vị Diện mỗi tuần"
 
 #: app/setting_interface.py:353
 msgid "目标有足够资源后，执行饰品提取的次数，其余时间执行侵蚀隧洞"
 msgstr ""
-"Số lần chạy Chiết Xuất Trang Sức sau khi mục tiêu đủ tài nguyên, thời gian "
+"Số lần chạy Chiết Xuất Phụ Kiện Vị Diện sau khi mục tiêu đủ tài nguyên, thời gian "
 "còn lại chạy Hang Động Xâm Thực"
 
 #: app/setting_interface.py:357
@@ -1614,7 +1614,7 @@ msgstr "Phân Tách Vị Diện"
 
 #: app/setting_interface.py:459
 msgid "存在双倍次数时体力优先「饰品提取」"
-msgstr "Khi có lượt nhân đôi, ưu tiên dùng thể lực cho \"Chiết Xuất Trang Sức\""
+msgstr "Khi có lượt nhân đôi, ưu tiên dùng thể lực cho \"Chiết Xuất Phụ Kiện Vị Diện\""
 
 #: app/setting_interface.py:464
 msgid "活动热点通知"
@@ -1836,15 +1836,15 @@ msgstr ""
 
 #: app/setting_interface.py:635
 msgid "差分宇宙"
-msgstr "Vũ Trụ Phân Kỳ"
+msgstr "Vũ Trụ Sai Phân"
 
 #: app/setting_interface.py:638
 msgid "启用「差分宇宙」积分奖励"
-msgstr "Bật nhận thưởng điểm \"Vũ Trụ Phân Kỳ\""
+msgstr "Bật nhận thưởng điểm \"Vũ Trụ Sai Phân\""
 
 #: app/setting_interface.py:642
 msgid "上次检测到完成差分宇宙积分奖励的时间"
-msgstr "Lần cuối phát hiện đã nhận thưởng điểm Vũ Trụ Phân Kỳ"
+msgstr "Lần cuối phát hiện đã nhận thưởng điểm Vũ Trụ Sai Phân"
 
 #: app/setting_interface.py:649
 msgid "常规演算"
@@ -1868,12 +1868,12 @@ msgstr " (chế độ Bậc Sao)"
 
 #: app/setting_interface.py:660
 msgid "自动执行饰品提取"
-msgstr "Tự động Chiết Xuất Trang Sức"
+msgstr "Tự động Chiết Xuất Phụ Kiện Vị Diện"
 
 #: app/setting_interface.py:661
 msgid "在领取积分奖励后自动执行饰品提取消耗沉浸器"
 msgstr ""
-"Sau khi nhận thưởng điểm, tự động Chiết Xuất Trang Sức để tiêu Thiết Bị Kết "
+"Sau khi nhận thưởng điểm, tự động Chiết Xuất Phụ Kiện Vị Diện để tiêu Thiết Bị Kết "
 "Nối"
 
 #: app/setting_interface.py:666
@@ -1888,7 +1888,7 @@ msgstr ""
 
 #: app/setting_interface.py:672
 msgid "自动记录差分宇宙存档"
-msgstr "Tự động lưu tiến trình Vũ Trụ Phân Kỳ"
+msgstr "Tự động lưu tiến trình Vũ Trụ Sai Phân"
 
 #: app/setting_interface.py:673
 msgid "探索成功后保存到第一个空存档位；存档已满时跳过"
@@ -1901,11 +1901,11 @@ msgstr "Ưu tiên trạm"
 
 #: app/setting_interface.py:680
 msgid "自定义差分宇宙「选择下一站」的站点优先级"
-msgstr "Tùy chỉnh ưu tiên trạm cho \"Chọn trạm tiếp theo\" trong Vũ Trụ Phân Kỳ"
+msgstr "Tùy chỉnh ưu tiên trạm cho \"Chọn trạm tiếp theo\" trong Vũ Trụ Sai Phân"
 
 #: app/setting_interface.py:686
 msgid "启用模拟宇宙/差分宇宙 (Auto_Simulated_Universe)"
-msgstr "Bật Vũ Trụ Mô Phỏng/Vũ Trụ Phân Kỳ (Auto_Simulated_Universe)"
+msgstr "Bật Vũ Trụ Mô Phỏng/Vũ Trụ Sai Phân (Auto_Simulated_Universe)"
 
 #: app/setting_interface.py:687
 msgid "通常用于反复刷取遗器经验和灵之珠泪（代替敌方掉落素材）直到每周上限"
@@ -1931,11 +1931,11 @@ msgstr "Vũ Trụ Mô Phỏng"
 
 #: app/setting_interface.py:706
 msgid "选择差分宇宙时类别"
-msgstr "Loại khi chọn Vũ Trụ Phân Kỳ"
+msgstr "Loại khi chọn Vũ Trụ Sai Phân"
 
 #: app/setting_interface.py:714
 msgid "模拟宇宙/差分宇宙超时"
-msgstr "Quá thời gian Vũ Trụ Mô Phỏng/Vũ Trụ Phân Kỳ"
+msgstr "Quá thời gian Vũ Trụ Mô Phỏng/Vũ Trụ Sai Phân"
 
 #: app/setting_interface.py:715
 msgid "超过设定时间强制停止（单位小时）"
@@ -1943,7 +1943,7 @@ msgstr "Buộc dừng khi vượt quá thời gian đặt (đơn vị: giờ)"
 
 #: app/setting_interface.py:720
 msgid "上次运行模拟宇宙/差分宇宙的时间"
-msgstr "Lần cuối chạy Vũ Trụ Mô Phỏng/Vũ Trụ Phân Kỳ"
+msgstr "Lần cuối chạy Vũ Trụ Mô Phỏng/Vũ Trụ Sai Phân"
 
 #: app/setting_interface.py:725
 msgid "自动领取模拟宇宙沉浸奖励"
@@ -1977,7 +1977,7 @@ msgstr "Số lần đặt lại"
 
 #: app/setting_interface.py:746
 msgid "差分宇宙已完成次数"
-msgstr "Số lần đã hoàn thành Vũ Trụ Phân Kỳ"
+msgstr "Số lần đã hoàn thành Vũ Trụ Sai Phân"
 
 #: app/setting_interface.py:759
 msgid "不配置"
@@ -2174,15 +2174,15 @@ msgstr "Cấu hình Hồi Ức Hỗn Độn"
 
 #: app/setting_interface.py:893
 msgid "启用虚构叙事"
-msgstr "Bật Truyện Hư Cấu"
+msgstr "Bật Kể Chuyện Hư Cấu"
 
 #: app/setting_interface.py:894
 msgid "上次运行虚构叙事的时间"
-msgstr "Lần cuối chạy Truyện Hư Cấu"
+msgstr "Lần cuối chạy Kể Chuyện Hư Cấu"
 
 #: app/setting_interface.py:899
 msgid "虚构叙事配置"
-msgstr "Cấu hình Truyện Hư Cấu"
+msgstr "Cấu hình Kể Chuyện Hư Cấu"
 
 #: app/setting_interface.py:905
 msgid "启用末日幻影"
@@ -5141,19 +5141,19 @@ msgstr "Nếu"
 
 #: utils/tasks.py:15
 msgid "差分宇宙中途接管"
-msgstr "Tiếp quản giữa chừng Vũ Trụ Phân Kỳ"
+msgstr "Tiếp quản giữa chừng Vũ Trụ Sai Phân"
 
 #: utils/tasks.py:15
 msgid "差分宇宙循环"
-msgstr "Lặp Vũ Trụ Phân Kỳ"
+msgstr "Lặp Vũ Trụ Sai Phân"
 
 #: module/task_catalog.py:40
 msgid "差分宇宙循环运行 ⭐"
-msgstr "Chạy lặp Vũ Trụ Phân Kỳ ⭐"
+msgstr "Chạy lặp Vũ Trụ Sai Phân ⭐"
 
 #: module/task_catalog.py:40
 msgid "差分宇宙运行一次 ⭐"
-msgstr "Chạy Vũ Trụ Phân Kỳ một lần ⭐"
+msgstr "Chạy Vũ Trụ Sai Phân một lần ⭐"
 
 #: module/overview/labels.py:10
 msgid "循环运行"
@@ -5301,7 +5301,7 @@ msgstr "Tiếp tục vòng lặp"
 
 #: utils/tasks.py:15
 msgid "虚构叙事"
-msgstr "Truyện Hư Cấu"
+msgstr "Kể Chuyện Hư Cấu"
 
 #: utils/tasks.py:15
 msgid "触屏模式更新"
@@ -5421,7 +5421,7 @@ msgstr "Ashveil"
 
 #: assets/config/instance_names.json
 msgid "丰饶之蕾"
-msgstr "Bud of Abundance"
+msgstr "Nụ Hoa Trù Phú"
 
 #: assets/config/character_names.json
 msgid "丹恒"
@@ -5453,7 +5453,7 @@ msgstr "Shape of Gloam"
 
 #: assets/config/instance_names.json
 msgid "以太之蕾"
-msgstr "Bud of Aether"
+msgstr "Nụ Hoa Aether"
 
 #: assets/config/instance_names.json
 msgid "伴你入眠"
@@ -5561,7 +5561,7 @@ msgstr "Gilgamesh"
 
 #: assets/config/instance_names.json
 msgid "同谐之蕾"
-msgstr "Bud of Harmony"
+msgstr "Nụ Hoa Hòa Hợp"
 
 #: assets/config/instance_names.json
 msgid "吞噬之形"
@@ -5577,7 +5577,7 @@ msgstr "Shape of Ire"
 
 #: assets/config/instance_names.json
 msgid "回忆之蕾"
-msgstr "Bud of Memories"
+msgstr "Nụ Hoa Ký Ức"
 
 #: assets/config/instance_names.json
 msgid "圣颂之径"
@@ -5649,7 +5649,7 @@ msgstr "Natasha"
 
 #: assets/config/instance_names.json
 msgid "存护之蕾"
-msgstr "Bud of Preservation"
+msgstr "Nụ Hoa Bảo Hộ"
 
 #: assets/config/instance_names.json
 msgid "孽兽之形"
@@ -5681,7 +5681,7 @@ msgstr "Salutations of Ashen Dreams"
 
 #: assets/config/instance_names.json
 msgid "巡猎之蕾"
-msgstr "Bud of The Hunt"
+msgstr "Nụ Hoa Săn Bắn"
 
 #: assets/config/instance_names.json
 msgid "巽风之形"
@@ -5793,7 +5793,7 @@ msgstr "Jing Yuan"
 
 #: assets/config/instance_names.json
 msgid "智识之蕾"
-msgstr "Bud of Erudition"
+msgstr "Nụ Hoa Tri Thức"
 
 #: assets/config/instance_names.json
 msgid "月下朱殷"
@@ -5845,7 +5845,7 @@ msgstr "Shape of Ashes"
 
 #: assets/config/instance_names.json
 msgid "毁灭之蕾"
-msgstr "Bud of Destruction"
+msgstr "Nụ Hoa Hủy Diệt"
 
 #: assets/config/instance_names.json
 msgid "毁灭的开端"
@@ -6117,7 +6117,7 @@ msgstr "Path of Elixir Seekers"
 
 #: assets/config/instance_names.json
 msgid "藏珍之蕾"
-msgstr "Bud of Treasures"
+msgstr "Nụ Hoa Quý Báu"
 
 #: assets/config/character_names.json
 msgid "藿藿"
@@ -6129,7 +6129,7 @@ msgstr "Hook"
 
 #: assets/config/instance_names.json
 msgid "虚无之蕾"
-msgstr "Bud of Nihility"
+msgstr "Nụ Hoa Hư Vô"
 
 #: assets/config/instance_names.json
 msgid "虫虫来袭"
@@ -8588,11 +8588,11 @@ msgstr "Sẵn sàng"
 
 #: module/overview/plan.py:18
 msgid "差分宇宙固定次数"
-msgstr "Số lần cố định Vũ Trụ Phân Kỳ"
+msgstr "Số lần cố định Vũ Trụ Sai Phân"
 
 #: module/overview/plan.py:18
 msgid "差分宇宙积分奖励"
-msgstr "Thưởng điểm Vũ Trụ Phân Kỳ"
+msgstr "Thưởng điểm Vũ Trụ Sai Phân"
 
 #: module/overview/snapshot.py
 msgid "已停止"
@@ -9315,7 +9315,7 @@ msgstr "Tổng cộng {count} mục"
 
 #: module/task_catalog.py:57
 msgid "分别配置混沌回忆、虚构叙事和末日幻影。"
-msgstr "Cấu hình riêng Hồi Ức Hỗn Độn, Truyện Hư Cấu và Ảo Ảnh Tận Thế."
+msgstr "Cấu hình riêng Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu và Ảo Ảnh Tận Thế."
 
 #: app/content/settings_state.py:62
 msgid "切换更新源会检查更新"
@@ -9467,7 +9467,7 @@ msgstr "Giá trị hiện tại do môi trường chạy quy định"
 #: module/search/setting_text.py:3
 msgid "当日成功通关差分宇宙的次数，任何方式运行并成功通关都会记录此值"
 msgstr ""
-"Số lần vượt Vũ Trụ Phân Kỳ thành công trong ngày, chạy bằng bất kỳ cách nào "
+"Số lần vượt Vũ Trụ Sai Phân thành công trong ngày, chạy bằng bất kỳ cách nào "
 "mà vượt thành công đều được ghi lại"
 
 #: module/content_pages.py:42
@@ -9489,7 +9489,7 @@ msgstr "Phím tương tác ngoài trận"
 #: module/search/setting_text.py:3
 msgid "执行差分宇宙时的难度等级，取值范围 1-6，数值越大难度越高，其中难度 6 对应常规演算星阶模式"
 msgstr ""
-"Cấp độ khó khi chạy Vũ Trụ Phân Kỳ, từ 1-6, càng lớn càng khó, trong đó độ "
+"Cấp độ khó khi chạy Vũ Trụ Sai Phân, từ 1-6, càng lớn càng khó, trong đó độ "
 "khó 6 tương ứng chế độ Bậc Sao của Suy diễn thường"
 
 #: module/content_pages.py:91
@@ -9557,7 +9557,7 @@ msgstr ""
 
 #: module/search/setting_text.py:3
 msgid "是否启用「差分宇宙」积分奖励"
-msgstr "Bật thưởng điểm \"Vũ Trụ Phân Kỳ\""
+msgstr "Bật thưởng điểm \"Vũ Trụ Sai Phân\""
 
 #: module/search/setting_text.py:3
 msgid "是否启用「货币战争」积分奖励"
@@ -9706,7 +9706,7 @@ msgstr "Độ khó dùng cho Vũ Trụ Mô Phỏng"
 #: module/search/setting_text.py:3
 msgid "模拟宇宙类型，可选 \"差分宇宙\"（divergent）或 \"模拟宇宙\"（universe）"
 msgstr ""
-"Loại Vũ Trụ Mô Phỏng, có thể chọn \"Vũ Trụ Phân Kỳ\" (divergent) hoặc \"Vũ "
+"Loại Vũ Trụ Mô Phỏng, có thể chọn \"Vũ Trụ Sai Phân\" (divergent) hoặc \"Vũ "
 "Trụ Mô Phỏng\" (universe)"
 
 #: module/search/setting_text.py:3
@@ -9827,11 +9827,11 @@ msgstr ""
 
 #: module/task_catalog.py:55
 msgid "获取差分宇宙积分，或按配置运行模拟宇宙。"
-msgstr "Nhận điểm Vũ Trụ Phân Kỳ, hoặc chạy Vũ Trụ Mô Phỏng theo cấu hình."
+msgstr "Nhận điểm Vũ Trụ Sai Phân, hoặc chạy Vũ Trụ Mô Phỏng theo cấu hình."
 
 #: module/search/setting_text.py:3
 msgid "虚构叙事关卡范围，设置允许尝试的关卡等级范围"
-msgstr "Phạm vi màn Truyện Hư Cấu, đặt phạm vi cấp màn được phép thử"
+msgstr "Phạm vi màn Kể Chuyện Hư Cấu, đặt phạm vi cấp màn được phép thử"
 
 #: module/search/setting_text.py:3
 msgid "设备序列号或 IP:端口"
@@ -10221,7 +10221,7 @@ msgid "在这台电脑上运行 PC 版游戏，支持全部任务。"
 msgstr "Chạy game bản PC trên máy tính này, hỗ trợ mọi nhiệm vụ."
 
 msgid "差分宇宙今日已完成"
-msgstr "Số lần Vũ Trụ Phân Kỳ đã hoàn thành hôm nay"
+msgstr "Số lần Vũ Trụ Sai Phân đã hoàn thành hôm nay"
 
 msgid "已修改"
 msgstr "Đã sửa"
@@ -11661,7 +11661,7 @@ msgstr "Mật khẩu"
 
 #: module/accounts/differences.py:86
 msgid "差分宇宙队伍类型"
-msgstr "Loại đội Vũ Trụ Phân Kỳ"
+msgstr "Loại đội Vũ Trụ Sai Phân"
 
 #: app/accounts/detail.py:247
 msgid "已保存"
@@ -12586,7 +12586,7 @@ msgstr "Trợ lý cần biết vị trí StarRail.exe mới khởi động game 
 
 #: module/setup/tasks.py:51
 msgid "差分宇宙积分"
-msgstr "Điểm Vũ Trụ Phân Kỳ"
+msgstr "Điểm Vũ Trụ Sai Phân"
 
 #: module/setup/tasks.py:79
 msgid "已启用体力计划，清体力时会按计划选择副本。"

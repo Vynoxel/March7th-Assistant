@@ -70,7 +70,7 @@ Tạm dừng, dừng sẽ nhả phím và chuột mà phần xử lý đang gi�
 
 ## Cloud Star Rail
 
-Sau khi bật `Cloud Star Rail`, các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Chiến Tranh Tiền Tệ, Vũ Trụ Phân Kỳ không còn cần cửa sổ cố định, hỗ trợ chạy nền, cũng có thể bật chế độ không cửa sổ; càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn phải giữ toàn màn hình ở cửa sổ chính.
+Sau khi bật `Cloud Star Rail`, các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân không còn cần cửa sổ cố định, hỗ trợ chạy nền, cũng có thể bật chế độ không cửa sổ; càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn phải giữ toàn màn hình ở cửa sổ chính.
 
 Game đám mây không phụ thuộc cửa sổ game trên máy, cũng có thể chạy trên macOS, Linux, [Docker](/assets/docs/Docker_vi_VN.md) và [Termux Android](/assets/docs/Termux_vi_VN.md), cách bật xem mục "Cloud Star Rail" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#cloud-star-rail). Game đám mây chỉ chạy một tài khoản.
 

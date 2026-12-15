@@ -130,7 +130,7 @@ Xong rồi, các cải tiến mới lại được đóng gói xong! Cảm ơn m
 - Sửa lỗi giao diện thông báo tin nhắn riêng KOOK và loại tin nhắn, khôi phục gửi tin nhắn riêng dạng chữ và ảnh [#1541](https://github.com/moesnow/March7thAssistant/pull/1541) @moranfanhua
 - Cải thiện nhận diện nút bỏ qua cốt truyện và trả lời tin nhắn, giảm kẹt khi thao tác tự động
 - Cải thiện điều chỉnh số lượng và thử lại khi đổi Tàn Tro, giảm việc đổi thiếu do bấm không có hiệu lực
-- Cải thiện nhận diện sân boss của Chiết Xuất Trang Sức, giảm việc đã vào sân mà vẫn chờ quá thời gian
+- Cải thiện nhận diện sân boss của Chiết Xuất Phụ Kiện Vị Diện, giảm việc đã vào sân mà vẫn chờ quá thời gian
 - Sửa lỗi "Ưu tiên Bách khoa" của Chiến Tranh Tiền Tệ lọc nhầm chiến lược đầu tư bình thường, và A820 không tiếp tục chọn thẻ được khi gặp thẻ đầu tư chưa được chấm điểm
 - Cải thiện việc xác định khởi động thường và tiếp quản giữa chừng của "Vùng Không Biết" và Chiến Tranh Tiền Tệ, tránh cửa sổ bật lên như thẻ tháng gây nhiễu, giảm báo nhầm và nhật ký trùng lặp trong lúc khôi phục
 - Sửa lỗi "Vùng Không Biết" sau khi vượt ải liên tục đóng mở menu do chờ chuyển trang không đủ
@@ -168,7 +168,7 @@ Phù~ chuyến phiêu lưu lần này cuối cùng cũng suôn sẻ hơn rồi! 
 - Cải thiện chuyển giao diện, nhãn trạng thái nhiệm vụ và vị trí tranh nhân vật ở trang chủ, sửa lỗi đổi màu thoáng qua khi chuyển giao diện Windows và tranh nhân vật bị lệch ngang ở cả hai bản [#1534](https://github.com/moesnow/March7thAssistant/pull/1534) @Oc8369
 - Sửa lỗi cửa sổ cao lên bất thường khi đóng mở thanh bên ở bản máy tính, danh sách phân loại cài đặt hỗ trợ cuộn
 - Cải thiện định vị danh sách thẻ Huấn luyện hằng ngày, thỉnh thoảng thất bại thì tự thử lại, giảm gián đoạn nhiệm vụ [#1531](https://github.com/moesnow/March7thAssistant/pull/1531) @23swccp
-- Cải thiện nhận diện đội trống và khôi phục chọn đội ở "Vùng Không Biết" và Chiết Xuất Trang Sức bản máy tính, đội hình đặt sẵn thứ nhất đổi tên vẫn tự chọn được
+- Cải thiện nhận diện đội trống và khôi phục chọn đội ở "Vùng Không Biết" và Chiết Xuất Phụ Kiện Vị Diện bản máy tính, đội hình đặt sẵn thứ nhất đổi tên vẫn tự chọn được
 - Sửa lỗi "Vùng Không Biết" bị gián đoạn khi tải đội hình đặt sẵn do cửa sổ xác nhận đổi Vận Mệnh
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
@@ -192,7 +192,7 @@ Phù... báo cáo phiêu lưu hôm nay cuối cùng cũng viết xong! Mong lầ
 - Tăng tốc lấy mã đổi quà ở bản Android, cải thiện thử lại khi gửi đổi quà cảm ứng, nhận thưởng và đóng cửa sổ bật lên
 - Cải thiện thử lại khi xếp hàng game đám mây, giảm việc bị gián đoạn sớm do dùng lại số lần thử cũ sau khi đã vào hàng chờ thành công
 - Cải thiện điều hướng giao diện cảm ứng và quy trình quay lại sau khi Tiêu thể lực xong, giảm gián đoạn do chấm đỏ gây nhiễu hoặc chuyển cảnh chậm
-- Sửa lỗi Chiết Xuất Trang Sức bị gián đoạn do đội trống hoặc tên đội tùy chỉnh
+- Sửa lỗi Chiết Xuất Phụ Kiện Vị Diện bị gián đoạn do đội trống hoặc tên đội tùy chỉnh
 - Sửa lỗi nhận diện trạng thái tự động chiến đấu và tốc độ x2 bất thường ở chế độ cảm ứng
 - Thời gian chờ tối đa khi chiến đấu phó bản kéo dài lên 60 phút, thời gian chờ tối đa khi thoát phó bản ở chế độ cảm ứng kéo dài lên 60 giây
 - Sửa lỗi bỏ sót tệp khi ghi đè cập nhật, dọn dẹp thất bại và kẹt khi nhật ký giải nén quá nhiều ở thư mục sâu trên Windows [#1523](https://github.com/moesnow/March7thAssistant/pull/1523) @angel12538
@@ -274,7 +274,7 @@ Ngoài ra, kiểm tra nhiều tài khoản, di chuyển Lịch sử Warp và ki�
 - Sửa lỗi nhiều tài khoản khi chuyển tài khoản email bằng bản ghi đăng nhập game, do sai lệch nhận diện chữ mà báo nhầm đã vào tài khoản khác
 - Sửa lỗi một số Lịch sử Warp bản cũ và tệp UIGF / SRGF thiếu tên, loại hoặc độ hiếm nên không di chuyển, nhập hoặc xem được; khi thiếu độ hiếm sẽ báo thống kê ra 5 sao và bảo hiểm có thể không chính xác
 - Cải thiện kiểm tra tự động chiến đấu ở chế độ ADB của bản Android và bản PC, khi nhận diện biểu tượng thất bại và xác nhận chiến đấu đang dừng ở thao tác thủ công, sẽ thử bật bù tự động chiến đấu
-- Thời gian chờ tối đa vào sân boss của Chiết Xuất Trang Sức kéo dài tới 120 giây, giảm báo nhầm quá thời gian khi tải chậm
+- Thời gian chờ tối đa vào sân boss của Chiết Xuất Phụ Kiện Vị Diện kéo dài tới 120 giây, giảm báo nhầm quá thời gian khi tải chậm
 - Sửa lỗi khi nhật ký cập nhật ngắn, cửa sổ cập nhật vẫn chừa khoảng trống lớn
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
@@ -309,7 +309,7 @@ Phù~ tham quan xong! Thế nào, Nhà Khai Phá có thích nhà mới của b�
 - Sửa lỗi chế độ ADB của bản PC đánh thức thiết bị thất bại và nhận diện giao diện bất thường, cải thiện nhận diện tiêu đề các loại phó bản ở chế độ cảm ứng
 - Sửa lỗi khi bổ sung Sức Mạnh Khai Phá bị gián đoạn do nhận diện số lượng thất bại, cùng việc chọn sai cách bổ sung khi thẻ tài nguyên cảm ứng căn giữa hoặc phóng to
 - Sửa lỗi khi kết quả hợp thành xuất hiện chậm, Huấn luyện hằng ngày bỏ sót nhận thẻ nhiệm vụ và phần thưởng điểm hoạt động
-- Sửa lỗi nhận phần thưởng chu kỳ của Chiến Tranh Tiền Tệ và Vũ Trụ Phân Kỳ bất thường, và bổ sung tự dọn khi phiếu trợ nhiên liệu đầy
+- Sửa lỗi nhận phần thưởng chu kỳ của Chiến Tranh Tiền Tệ và Vũ Trụ Sai Phân bất thường, và bổ sung tự dọn khi phiếu trợ nhiên liệu đầy
 - Sửa lỗi không nhận diện được tên thẻ miễn chiến của Chiến Tranh Tiền Tệ khi dùng ngoặc toàn khổ
 - Sửa lỗi ảnh chụp nhắc lịch sự kiện không đầy đủ
 - Sửa lỗi trên macOS 27 bấm biểu tượng thanh trạng thái có thể khiến trợ lý bị văng
@@ -336,7 +336,7 @@ Phù~ tham quan xong! Thế nào, Nhà Khai Phá có thích nhà mới của b�
 
 ## v2026.11.24
 
-- Sửa lỗi trong Vũ Trụ Phân Kỳ khi boss ở quá xa thì không vào chiến đấu được. Đánh tại chỗ không khai chiến được, sẽ tiến lại gần boss rồi đánh
+- Sửa lỗi trong Vũ Trụ Sai Phân khi boss ở quá xa thì không vào chiến đấu được. Đánh tại chỗ không khai chiến được, sẽ tiến lại gần boss rồi đánh
 - Sửa lỗi Chiến Tranh Tiền Tệ S2 khi không chỉ định liên kết mục tiêu bị kẹt ở trang chọn 「双龙吟」, giờ sẽ ưu tiên chọn liên kết đội hình đã có
 - Sửa lỗi khi xuất bảng nhân vật gặp giao diện 「奇缘星魂」 thì không đọc được cấp Tinh Hồn, giờ sẽ tự chuyển về giao diện Tinh Hồn gốc để đọc
 - Sửa lỗi Mac chip Apple khi nhận diện chữ liên tục thì bộ nhớ tăng mãi, chạy lâu nhiệm vụ có thể bị hệ thống chấm dứt [#1437](https://github.com/moesnow/March7thAssistant/pull/1437) @WillQvQ
@@ -418,7 +418,7 @@ Tất nhiên rồi, trên đường phiêu lưu vẫn còn khá nhiều phiền 
 
 Nhà Khai Phá! Bản cô nương mới cầm máy ảnh lên, sao lại bị gọi về nữa rồi! 😭
 
-Lần này trong Chiến Tranh Tiền Tệ lại tóm được mấy tên phá phách! Trò mới của 「苍龙濯世」 đã nhận ra rồi, khi phân phối hào quang nhân vật chính cũng cẩn thận hơn, tuyệt đối không được làm mất cái đã phân xong! Còn mấy phiền toái nhỏ làm người ta chóng mặt trong Tiêu thể lực, Vũ Trụ Phân Kỳ, cũng đều dọn dẹp tử tế một lượt rồi!
+Lần này trong Chiến Tranh Tiền Tệ lại tóm được mấy tên phá phách! Trò mới của 「苍龙濯世」 đã nhận ra rồi, khi phân phối hào quang nhân vật chính cũng cẩn thận hơn, tuyệt đối không được làm mất cái đã phân xong! Còn mấy phiền toái nhỏ làm người ta chóng mặt trong Tiêu thể lực, Vũ Trụ Sai Phân, cũng đều dọn dẹp tử tế một lượt rồi!
 
 Phù... máy ảnh của bản cô nương sắp đóng bụi rồi! Lần này chắc là yên tâm chụp vài tấm được rồi nhỉ? **Không được lén mọc thêm Bug mới nữa đâu đó!** 📸💢
 
@@ -427,7 +427,7 @@ Phù... máy ảnh của bản cô nương sắp đóng bụi rồi! Lần này 
 - Sửa lỗi Chiến Tranh Tiền Tệ S2 khi phân phối hào quang nhân vật chính bị kẹt do bỏ sót nhận diện nhân vật hàng trước, bảo vệ hào quang đã phân phối
 - Chiến Tranh Tiền Tệ S2 khi tự chọn chiến lược đầu tư sẽ tránh 「全员晋升」
 - Sửa nhận diện cửa sổ bổ sung Sức Mạnh Khai Phá ở chế độ PC và cảm ứng. Bổ sung thất bại vẫn có thể cày phó bản theo Sức Mạnh Khai Phá và số Thiết Bị Kết Nối đã xác nhận
-- Sự kiện Vũ Trụ Phân Kỳ không tìm thấy nút "Xác nhận" thì kéo tối đa hai lần
+- Sự kiện Vũ Trụ Sai Phân không tìm thấy nút "Xác nhận" thì kéo tối đa hai lần
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
 ## v2026.11.18
@@ -448,7 +448,7 @@ Nên là... lần này đừng thử thách sự kiên nhẫn của bản cô n�
 - Phân thân màn hình có thể mở thẳng cách xử lý tương ứng từ thông báo lỗi kết nối
 - Sửa lỗi tự chỉnh độ phân giải không có hiệu lực khi khởi động Chiến Tranh Tiền Tệ
 - Cài đặt nguồn cập nhật thêm GitHub Token tùy chọn. Khi GitHub API trả về 403 sẽ chuyển sang dùng trang phát hành GitHub để kiểm tra cập nhật
-- Sửa lỗi số lần khiêu chiến phó bản, cày tiếp và chọn hỗ trợ bất thường ở chế độ PC và cảm ứng, khôi phục sắp xếp Chiết Xuất Trang Sức theo số Thiết Bị Kết Nối và Sức Mạnh Khai Phá, sửa lỗi Dư Âm Chiến Đấu kẹt khi khai chiến và kết toán
+- Sửa lỗi số lần khiêu chiến phó bản, cày tiếp và chọn hỗ trợ bất thường ở chế độ PC và cảm ứng, khôi phục sắp xếp Chiết Xuất Phụ Kiện Vị Diện theo số Thiết Bị Kết Nối và Sức Mạnh Khai Phá, sửa lỗi Dư Âm Chiến Đấu kẹt khi khai chiến và kết toán
 - Sửa lỗi bỏ sót nhận hoặc phán đoán nhầm hộp quà Huấn luyện hằng ngày, tin nhắn, thư và phần thưởng Ủy thác
 - Đổi Tàn Tro thích ứng tab cửa hàng bản mới, sửa lỗi chế độ cảm ứng thỉnh thoảng kẹt khi vào cửa hàng
 - Ở chế độ hẹn giờ, Chạy toàn bộ thất bại sẽ tiếp tục chờ lượt sau [#1365](https://github.com/moesnow/March7thAssistant/pull/1365) @ClozyA
@@ -506,17 +506,17 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Thêm bản Android, cần chạy nền qua Shizuku hoặc Root, hỗ trợ nhiệm vụ hằng ngày và Tiêu thể lực
 - Bản desktop thêm hỗ trợ "Thiết bị Android (ADB)", có thể kết nối điện thoại hoặc giả lập để chạy nhiệm vụ hằng ngày và Tiêu thể lực
 - Chiến Tranh Tiền Tệ thích ứng S2 「入画奇航」, thêm chiến lược "Anaxa liên kích"
-- Thích ứng các nội dung mới của Star Rail 4.7 như Aeon★Aha, Chiết Xuất Trang Sức 「戏剧中人」 [#1335](https://github.com/moesnow/March7thAssistant/pull/1335) @shing-yu
+- Thích ứng các nội dung mới của Star Rail 4.7 như Aeon★Aha, Chiết Xuất Phụ Kiện Vị Diện 「戏剧中人」 [#1335](https://github.com/moesnow/March7thAssistant/pull/1335) @shing-yu
 - Thêm "Phân thân màn hình", có thể chạy trong desktop Windows độc lập, lối vào ở "Hộp công cụ → Phân thân màn hình" [Tài liệu sử dụng](https://m7a.top/docs/#/assets/docs/DesktopTwin)
 - Thêm "Tự giảm chất lượng đồ họa trong lúc làm nhiệm vụ" (mặc định tắt)
 - Thêm tùy chọn "Đóng trợ lý khi mọi nhiệm vụ thành công" [#1132](https://github.com/moesnow/March7thAssistant/pull/1132) @lingse4
 - Cài đặt phím thêm "Tin nhắn", có thể đổi thành phím giống trong game
 - Sửa lỗi tiếp quản giữa chừng, xác nhận chọn một và đổi trang bị nhân vật cùng tên của Chiến Tranh Tiền Tệ
-- Sửa lỗi Chiết Xuất Trang Sức thua rồi thử lại liên tục, một số phó bản mất kết nối giữa trận thì không tiếp tục được [#1343](https://github.com/moesnow/March7thAssistant/pull/1343) @shing-yu
+- Sửa lỗi Chiết Xuất Phụ Kiện Vị Diện thua rồi thử lại liên tục, một số phó bản mất kết nối giữa trận thì không tiếp tục được [#1343](https://github.com/moesnow/March7thAssistant/pull/1343) @shing-yu
 - Sửa lỗi kết quả của bước lồng nhau trong Quy trình không dùng được cho điều kiện phía sau [#1333](https://github.com/moesnow/March7thAssistant/pull/1333) @nanaoniiiii
 - Sửa lỗi cài đặt tài khoản và game có thể đọc phải máy chủ khác, cùng việc khôi phục độ phân giải ở chế độ cảm ứng cục bộ bất thường
 - Sửa lỗi xuất bảng nhân vật bị gián đoạn do bỏ sót nhận diện biệt danh Nhà Khai Phá
-- Sửa lỗi Vũ Trụ Phân Kỳ 「奇物损毁」 chỉ có hai lựa chọn thì không chọn được
+- Sửa lỗi Vũ Trụ Sai Phân 「奇物损毁」 chỉ có hai lựa chọn thì không chọn được
 - Sửa lỗi nâng cấp từ bản cũ xong lần khởi động đầu vẫn không lưu được cấu hình [#1321](https://github.com/moesnow/March7thAssistant/pull/1321) @nyavana
 - Sửa lỗi một số mini game và giao diện khiêu chiến không quay về được giao diện chính [#1162](https://github.com/moesnow/March7thAssistant/pull/1162) @sparklelcm333
 - Tài liệu sử dụng bổ sung hướng dẫn khởi động không người trông cho bản Epic [#1336](https://github.com/moesnow/March7thAssistant/pull/1336) @nyavana
@@ -531,10 +531,10 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Cài đặt phím thêm "Tin nhắn", có thể đổi thành phím giống trong game
 - Sửa lỗi nâng cấp từ bản cũ xong lần khởi động đầu vẫn không lưu được cấu hình [#1321](https://github.com/moesnow/March7thAssistant/pull/1321) @nyavana
 - Sửa lỗi một số mini game và giao diện khiêu chiến không quay về được giao diện chính [#1162](https://github.com/moesnow/March7thAssistant/pull/1162) @sparklelcm333
-- Sửa lỗi Chiết Xuất Trang Sức khi lật trang không tìm thấy một số phó bản (như 「西风丛中」)
+- Sửa lỗi Chiết Xuất Phụ Kiện Vị Diện khi lật trang không tìm thấy một số phó bản (như 「西风丛中」)
 - Sửa lỗi khi nhận tin nhắn lật trang bỏ sót tin chưa đọc
-- Sửa lỗi Vũ Trụ Phân Kỳ 「奇物损毁」 chỉ có hai lựa chọn thì không chọn được
-- Sửa lỗi Vũ Trụ Phân Kỳ đã vào khu vực tiếp theo vẫn lặp lại tìm cửa tùy ý, dẫn tới thoát sớm
+- Sửa lỗi Vũ Trụ Sai Phân 「奇物损毁」 chỉ có hai lựa chọn thì không chọn được
+- Sửa lỗi Vũ Trụ Sai Phân đã vào khu vực tiếp theo vẫn lặp lại tìm cửa tùy ý, dẫn tới thoát sớm
 - Sửa lỗi khi dừng nhiệm vụ thỉnh thoảng báo "Chưa nhận được xác nhận dọn dẹp đầu vào" rồi buộc kết thúc
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
@@ -562,7 +562,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Sửa lỗi dọn Di Vật hằng tuần bị gián đoạn do phán đoán số lượng đã chọn bất thường, cùng việc dọn xong không quay về được giao diện chính [#1311](https://github.com/moesnow/March7thAssistant/pull/1311) @23swccp
 - Sửa lỗi Ảo Ảnh Tận Thế chế độ thường kết toán xong không quay về trang ải, dẫn tới quy trình quá thời gian bị gián đoạn [#1313](https://github.com/moesnow/March7thAssistant/pull/1313) @XX3121
 - Sửa lỗi nhiệm vụ chạy riêng thất bại mà vẫn báo nhầm thành công và kích hoạt thao tác sau khi xong [#1314](https://github.com/moesnow/March7thAssistant/pull/1314) @AnonMoi
-- Hoàn thiện xử lý xác nhận sự kiện và thử lại lựa chọn không khả dụng của Vũ Trụ Phân Kỳ
+- Hoàn thiện xử lý xác nhận sự kiện và thử lại lựa chọn không khả dụng của Vũ Trụ Sai Phân
 - Sửa lỗi khi xuất bảng nhân vật phán đoán chuyển giao diện bất thường và đọc sót, đọc sai một số chỉ số
 - Sửa lỗi khi chạy Quy trình trong game đám mây không kết nối được phiên game sẵn có
 
@@ -570,7 +570,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Thêm chế độ chạy nền trên Windows, hỗ trợ thao tác bàn phím chuột ở nền
 - Hỗ trợ kết nối trợ lý AI (Cài đặt → Giới thiệu → Trợ lý AI)
 - Lịch hẹn giờ hỗ trợ chạy theo ngày trong tuần, hoàn thiện hiển thị kế hoạch chạy
-- Truyện Hư Cấu thêm hỗ trợ "chế độ 星启" và xếp đội thứ ba [#1282](https://github.com/moesnow/March7thAssistant/pull/1282) @23swccp
+- Kể Chuyện Hư Cấu thêm hỗ trợ "chế độ 星启" và xếp đội thứ ba [#1282](https://github.com/moesnow/March7thAssistant/pull/1282) @23swccp
 - Cửa sổ cập nhật hỗ trợ tổng hợp ghi chú cập nhật qua nhiều phiên bản
 - Hỗ trợ khởi động Star Rail bản kênh phân phối qua Epic [#1274](https://github.com/moesnow/March7thAssistant/pull/1274) @23swccp
 - Sửa lỗi container khởi động lại liên tục khi thời lượng game đám mây còn lại là 0 [#1276](https://github.com/moesnow/March7thAssistant/pull/1276) @StaravenX
@@ -583,11 +583,11 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Tự động hội thoại thêm tùy chọn "Nhớ trạng thái công tắc tự động hội thoại", bật lên thì lần khởi động trợ lý sau sẽ khôi phục trạng thái công tắc, mặc định tắt [#1258](https://github.com/moesnow/March7thAssistant/pull/1258) @23swccp
 - Hỗ trợ chọn launcher HoYoPlay để cập nhật và tải trước game máy chủ quốc tế [#1253](https://github.com/moesnow/March7thAssistant/pull/1253) @300g-BoHeYou
 - Tự khởi động khi bật máy nâng cấp thành tự khởi động khi đăng nhập có thể cấu hình, hỗ trợ chọn có mở giao diện đồ họa không, thu nhỏ xuống khay và nhiệm vụ tự chạy, khi khởi động không bật lời nhắc UAC nữa
-- Khi phiếu trợ nhiên liệu đầy sẽ tự dọn và tiếp tục nhận phần thưởng chu kỳ, hỗ trợ Vũ Trụ Phân Kỳ và Chiến Tranh Tiền Tệ [#1261](https://github.com/moesnow/March7thAssistant/pull/1261) @Welt2000
+- Khi phiếu trợ nhiên liệu đầy sẽ tự dọn và tiếp tục nhận phần thưởng chu kỳ, hỗ trợ Vũ Trụ Sai Phân và Chiến Tranh Tiền Tệ [#1261](https://github.com/moesnow/March7thAssistant/pull/1261) @Welt2000
 - Chiến Tranh Tiền Tệ thêm nhận diện kết quả "Kích hoạt trận thăng cấp" và "Thăng cấp thành công" [#1270](https://github.com/moesnow/March7thAssistant/pull/1270) @loader3229
 - Sửa lỗi một số ảnh đại diện nhân vật có huy hiệu góc trong danh sách hỗ trợ của bạn bè không nhận diện được [#1259](https://github.com/moesnow/March7thAssistant/pull/1259) @23swccp
-- Sửa lỗi Vũ Trụ Phân Kỳ kẹt ở trang 「奇物损毁」 [#1264](https://github.com/moesnow/March7thAssistant/pull/1264) @XX3121
-- Sửa lỗi Vũ Trụ Phân Kỳ khi tiếp tục tiến độ qua tuần, cửa sổ xác nhận khiến vào lại ải thất bại [#1268](https://github.com/moesnow/March7thAssistant/pull/1268) @08158
+- Sửa lỗi Vũ Trụ Sai Phân kẹt ở trang 「奇物损毁」 [#1264](https://github.com/moesnow/March7thAssistant/pull/1264) @XX3121
+- Sửa lỗi Vũ Trụ Sai Phân khi tiếp tục tiến độ qua tuần, cửa sổ xác nhận khiến vào lại ải thất bại [#1268](https://github.com/moesnow/March7thAssistant/pull/1268) @08158
 - Sửa lỗi khi túi Di Vật đầy rồi tự phân giải, đường quay về giao diện bất thường dẫn tới nhiệm vụ bị gián đoạn [#1267](https://github.com/moesnow/March7thAssistant/pull/1267) @08158
 - Tối ưu thông báo mở khóa FPS thất bại: thiếu cấu hình FPS thì báo rõ phải đổi chất lượng hình ảnh thành tùy chỉnh, lỗi khác hiển thị thông tin ngắn gọn và ghi nhật ký đầy đủ [#1262](https://github.com/moesnow/March7thAssistant/pull/1262) @23swccp
 - Sửa lỗi ô nhập số hiển thị bất thường trên một số hệ thống, cùng việc khi nhập số thì giá trị tăng bất ngờ
@@ -610,7 +610,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Hỗ trợ phó bản mới của 4.6, thích ứng nhân vật và trang phục còn thiếu [#1240](https://github.com/moesnow/March7thAssistant/pull/1240) @0frostmourne0
 - "Tự phân giải Di Vật 4 sao" nâng cấp thành "Dọn Di Vật hằng tuần" [#1234](https://github.com/moesnow/March7thAssistant/pull/1234) @23swccp
 - "Dọn Di Vật hằng tuần" thêm cài đặt "Bật loại bỏ thông minh" [#1235](https://github.com/moesnow/March7thAssistant/pull/1235) @23swccp
-- Thêm hỗ trợ lưu bản lưu "Vũ Trụ Phân Kỳ" [#1233](https://github.com/moesnow/March7thAssistant/pull/1233) @23swccp
+- Thêm hỗ trợ lưu bản lưu "Vũ Trụ Sai Phân" [#1233](https://github.com/moesnow/March7thAssistant/pull/1233) @23swccp
 - Càn quét bản đồ thêm nhóm "Nhận vật phẩm đặc biệt", công tắc token Amphoreus và cấu hình nhanh ba mẫu cài sẵn [#1243](https://github.com/moesnow/March7thAssistant/pull/1243) @smjes3
 - Thẻ Mirror酱 CDK thêm nút tra số ngày
 - Sửa lỗi nhật ký tiến trình con hiển thị chữ Trung không đầy đủ (lỗi font) [#1242](https://github.com/moesnow/March7thAssistant/pull/1242) @smjes3
@@ -624,7 +624,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Sửa lỗi thoát khi kết toán và xác nhận mở ván trong vòng lặp Chiến Tranh Tiền Tệ [#1223](https://github.com/moesnow/March7thAssistant/pull/1223) @LumiaBlack51
 - Sửa lỗi SMTP ở chế độ văn bản thuần bỏ qua ảnh chụp [#1217](https://github.com/moesnow/March7thAssistant/pull/1217) @23swccp
 - Sửa lỗi kiểu chế độ tối của trình chỉnh sửa thẻ trang chủ không có hiệu lực [#1166](https://github.com/moesnow/March7thAssistant/pull/1166) @wha7ev9r
-- Sửa cửa sổ xác nhận ở giai đoạn chọn khu vực cuối của mặt nạ tham ăn trong Vũ Trụ Phân Kỳ
+- Sửa cửa sổ xác nhận ở giai đoạn chọn khu vực cuối của mặt nạ tham ăn trong Vũ Trụ Sai Phân
 - Sửa lỗi cập nhật xong không khôi phục trạng thái thu nhỏ xuống khay
 - Sửa lỗi tệp cấu hình hỏng mà không sao lưu dẫn tới mất cấu hình
 - Sửa giữ kết nối game đám mây, thoát khi quá thời gian và nhận diện kết toán khi thua của Chiến Tranh Tiền Tệ [#1226](https://github.com/moesnow/March7thAssistant/pull/1226) @LumiaBlack51
@@ -644,7 +644,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Thêm nhận diện vật phẩm rơi của Dư Âm Chiến Đấu mới [#1188](https://github.com/moesnow/March7thAssistant/pull/1188) @shing-yu
 - Ngăn chế độ không cửa sổ của game đám mây khóa chuột hệ thống [#1171](https://github.com/moesnow/March7thAssistant/pull/1171) @CisageX
 - Sửa lỗi lịch hẹn giờ có mã thoát khác 0 vẫn báo hoàn thành [#1176](https://github.com/moesnow/March7thAssistant/pull/1176) @yJader
-- Hỗ trợ giao diện giai đoạn quản lý nhân tài của Vũ Trụ Phân Kỳ [#1193](https://github.com/moesnow/March7thAssistant/pull/1193) @DipsyHou
+- Hỗ trợ giao diện giai đoạn quản lý nhân tài của Vũ Trụ Sai Phân [#1193](https://github.com/moesnow/March7thAssistant/pull/1193) @DipsyHou
 - Khi các cổng gỡ lỗi liên tiếp không dùng được thì để hệ thống cấp cổng [#1194](https://github.com/moesnow/March7thAssistant/pull/1194) @LumiaBlack51
 - Tối ưu quy trình nhận phần thưởng thành tựu [#1155](https://github.com/moesnow/March7thAssistant/pull/1155) @sparklelcm333
 - Loại bỏ các phụ thuộc không hợp lệ và trùng lặp [#1183](https://github.com/moesnow/March7thAssistant/pull/1183) [#1184](https://github.com/moesnow/March7thAssistant/pull/1184) @ZardHju
@@ -679,7 +679,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 
 ## v2026.5.27
 - Hỗ trợ Nhà Khai Phá · Hân Hoan [#1085](https://github.com/moesnow/March7thAssistant/pull/1085) @shing-yu
-- Hỗ trợ Chiết Xuất Trang Sức tự đổi đội [#938](https://github.com/moesnow/March7thAssistant/pull/938) @alex3236
+- Hỗ trợ Chiết Xuất Phụ Kiện Vị Diện tự đổi đội [#938](https://github.com/moesnow/March7thAssistant/pull/938) @alex3236
 - Game đám mây hỗ trợ dùng thời lượng trả phí và xử lý chiến đấu quá thời gian [#1051](https://github.com/moesnow/March7thAssistant/pull/1051) [#1059](https://github.com/moesnow/March7thAssistant/pull/1059) @shing-yu
 - Thông báo Telegram hỗ trợ nhóm Topics
 - Thông báo Bark thêm tham số base_url hỗ trợ địa chỉ máy chủ tùy chỉnh
@@ -709,16 +709,16 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Thêm hỗ trợ đổi phím bật/tắt "Tự động chiến đấu"
 - Tối ưu chức năng tự động hội thoại
 - Tối ưu trang trợ giúp hỗ trợ sao chép và tự xuống dòng [#1035](https://github.com/moesnow/March7thAssistant/issues/1035) @Because66666
-- Vũ Trụ Phân Kỳ giờ sẽ ghi số lần chạy hôm nay và trong tuần
+- Vũ Trụ Sai Phân giờ sẽ ghi số lần chạy hôm nay và trong tuần
 - Sửa lỗi thao tác nhấn của "Quy trình" tự nhả ra và ảnh mẫu không hỗ trợ đường dẫn có chữ Trung
 - Sửa lỗi game đã khởi động thì không kiểm tra độ phân giải có đúng không
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
 ## v2026.5.1
 - Thêm chức năng "Quy trình", hỗ trợ tạo quy trình tự động đơn giản
-- Hỗ trợ khiêu chiến liên tục Chiết Xuất Trang Sức và Dư Âm Chiến Đấu [#1014](https://github.com/moesnow/March7thAssistant/issues/1014) @CL4R3T
+- Hỗ trợ khiêu chiến liên tục Chiết Xuất Phụ Kiện Vị Diện và Dư Âm Chiến Đấu [#1014](https://github.com/moesnow/March7thAssistant/issues/1014) @CL4R3T
 - Sửa hỗ trợ BetterGI của chương trình bên ngoài trong lịch hẹn giờ [#1011](https://github.com/moesnow/March7thAssistant/pull/1011) @Daydreamer114
-- Tối ưu hiệu năng chụp màn hình của game đám mây, tăng độ ổn định của nhiệm vụ Vũ Trụ Phân Kỳ
+- Tối ưu hiệu năng chụp màn hình của game đám mây, tăng độ ổn định của nhiệm vụ Vũ Trụ Sai Phân
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
 ## v2026.4.27
@@ -737,10 +737,10 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 ## v2026.4.23
 - Càn quét bản đồ ([Fhoe-Rail](https://github.com/linruowuyin/Fhoe-Rail/)) đã hỗ trợ Planarcadia rồi~
 - Chiến Tranh Tiền Tệ thêm tùy chọn "Cấp bậc hiện tại"
-- Tối ưu logic xử lý ải sự kiện của Vũ Trụ Phân Kỳ
+- Tối ưu logic xử lý ải sự kiện của Vũ Trụ Sai Phân
 - Lấy mục tiêu bồi dưỡng thêm phương án "Nhận diện vật phẩm rơi", gặp bất thường có thể thử chuyển sang [#948](https://github.com/moesnow/March7thAssistant/pull/948) @g60cBQ
 - Thêm cấu hình chế độ OCR, hỗ trợ nhiều lựa chọn tăng tốc, và tối ưu dùng bộ nhớ
-- Sửa lỗi Vũ Trụ Phân Kỳ bất thường do các mốc điểm chu kỳ sắp được gộp
+- Sửa lỗi Vũ Trụ Sai Phân bất thường do các mốc điểm chu kỳ sắp được gộp
 - Sửa lỗi túi đầy thì liên tục thử phân giải Di Vật
 - Sửa lỗi không vào được trang "Thư"
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
@@ -749,7 +749,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Chiến Tranh Tiền Tệ thêm chọn cấp bậc
 - Chiến Tranh Tiền Tệ thêm chiến lược Aglaea
 - Chiến Tranh Tiền Tệ hỗ trợ Nhà Khai Phá • Ký Ức (cần tự cấu hình tên)
-- Giờ Vũ Trụ Phân Kỳ khi thiếu đội sẽ tự thử chọn đội 1
+- Giờ Vũ Trụ Sai Phân khi thiếu đội sẽ tự thử chọn đội 1
 - Thêm chức năng nhận phần thưởng tin nhắn [#964](https://github.com/moesnow/March7thAssistant/pull/964) @g60cBQ
 - Cập nhật thêm hỗ trợ tự cấu hình proxy
 - Trang chủ thêm nút chỉnh sửa hỗ trợ thẻ tùy chỉnh
@@ -760,22 +760,22 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 
 ## v2026.4.14
 - Hỗ trợ hiển thị nhật ký trong game
-- Vũ Trụ Phân Kỳ hỗ trợ ải loại sự kiện
-- Vũ Trụ Phân Kỳ hỗ trợ tùy chỉnh thứ tự ưu tiên chọn trạm
-- Vũ Trụ Phân Kỳ có thể chọn chế độ Bậc Sao [#953](https://github.com/moesnow/March7thAssistant/pull/953) @JackyTang1
+- Vũ Trụ Sai Phân hỗ trợ ải loại sự kiện
+- Vũ Trụ Sai Phân hỗ trợ tùy chỉnh thứ tự ưu tiên chọn trạm
+- Vũ Trụ Sai Phân có thể chọn chế độ Bậc Sao [#953](https://github.com/moesnow/March7thAssistant/pull/953) @JackyTang1
 - Giao diện đồ họa đổi ngôn ngữ xong hỗ trợ tải lại nóng & thẻ tùy chọn cài đặt hỗ trợ cuộn ngang [#962](https://github.com/moesnow/March7thAssistant/pull/962) @360NENZ
-- Tối ưu và sửa một số lỗi đã biết của Vũ Trụ Phân Kỳ
+- Tối ưu và sửa một số lỗi đã biết của Vũ Trụ Sai Phân
 - Sửa lỗi sao chép liên kết từ Lịch sử Warp xong không dùng được trong mini program
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
 ## v2026.4.9
-- Thích ứng Vũ Trụ Phân Kỳ - 乐园漫记
+- Thích ứng Vũ Trụ Sai Phân - 乐园漫记
 - Chiến Tranh Tiền Tệ thêm chế độ speedrun
 - Thích ứng cửa sổ 「专家邀请函」 của Chiến Tranh Tiền Tệ
 - Game đám mây hỗ trợ kiểm tra thời lượng còn lại [#931](https://github.com/moesnow/March7thAssistant/pull/931) @awsl1110
 - Tự đổi đội hỗ trợ mọi số đội cài sẵn [#937](https://github.com/moesnow/March7thAssistant/pull/937) @Alex3236
 - Tối ưu và sửa một số lỗi đã biết của Chiến Tranh Tiền Tệ
-- Tối ưu và sửa một số lỗi đã biết của Vũ Trụ Phân Kỳ
+- Tối ưu và sửa một số lỗi đã biết của Vũ Trụ Sai Phân
 - Giao diện đồ họa hỗ trợ tùy chỉnh nhớ kích thước hoặc vị trí cửa sổ
 - Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
 
@@ -795,7 +795,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 
 ## v2026.3.7
 - Hỗ trợ trang phục của Yao Guang, Sparkle, Ruan Mei [#905](https://github.com/moesnow/March7thAssistant/pull/905) @0frostmourne0
-- Cập nhật tùy chọn cấu hình Vũ Trụ Phân Kỳ giờ mặc định tắt tăng tốc GPU
+- Cập nhật tùy chọn cấu hình Vũ Trụ Sai Phân giờ mặc định tắt tăng tốc GPU
 - Sửa lỗi trong điều kiện cụ thể sẽ kích hoạt lặp lại cùng một lịch hẹn giờ
 - Sửa lỗi cài đường dẫn game xong nút khởi động game ở thanh bên không có hiệu lực ngay
 - Sửa lỗi khi Treasures Lightward chọn nhân vật, cửa sổ đổi Vận Mệnh cản trở quy trình phía sau [#907](https://github.com/moesnow/March7thAssistant/pull/907) @g60cBQ
@@ -810,7 +810,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Hỗ trợ các ải mới của phiên bản 4.0
 - Thích ứng giao diện hỗ trợ mới của phiên bản 4.0 [#882](https://github.com/moesnow/March7thAssistant/pull/882) @g60cBQ
 - Thích ứng giao diện phần thưởng Ủy thác mới của phiên bản 4.0
-- Thích ứng giao diện xếp đội Chiết Xuất Trang Sức mới của phiên bản 4.0 [#896](https://github.com/moesnow/March7thAssistant/pull/896) @g60cBQ
+- Thích ứng giao diện xếp đội Chiết Xuất Phụ Kiện Vị Diện mới của phiên bản 4.0 [#896](https://github.com/moesnow/March7thAssistant/pull/896) @g60cBQ
 - Thêm bản dịch bản địa hóa của phiên bản mới [#883](https://github.com/moesnow/March7thAssistant/pull/883) @g60cBQ
 - Bổ sung một số bản dịch bản địa hóa bị sót [#868](https://github.com/moesnow/March7thAssistant/pull/868) @loader3229
 - Đăng nhập game đám mây bằng mã QR hỗ trợ thông báo đẩy [#893](https://github.com/moesnow/March7thAssistant/pull/893) @architect9331
@@ -846,7 +846,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Xếp hàng game đám mây thêm gợi ý thời gian chờ dự kiến
 - Nâng cấp engine suy luận và mô hình OCR
 - Tối ưu thông báo lỗi khi "Không tìm thấy tệp thực thi" [Cách giải quyết](https://m7a.top/#/assets/docs/FAQ)
-- Sửa lỗi kế hoạch bồi dưỡng chạy Chiết Xuất Trang Sức khi không đủ tài nguyên
+- Sửa lỗi kế hoạch bồi dưỡng chạy Chiết Xuất Phụ Kiện Vị Diện khi không đủ tài nguyên
 - Sửa lỗi nhận diện OCR bất thường một số chữ
 - Sửa lỗi khi khôi phục từ khay, cửa sổ nhật ký hiển thị trống bất thường
 - Sửa lỗi mã QR hết hạn không làm mới đúng cách [#843](https://github.com/moesnow/March7thAssistant/pull/843) @eloay
@@ -890,7 +890,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Tối ưu và sửa một số lỗi của game đám mây [#800](https://github.com/moesnow/March7thAssistant/pull/800) [#804](https://github.com/moesnow/March7thAssistant/pull/804) @Patrick16262
 - Tối ưu thông báo WebHook hỗ trợ thêm mục cấu hình
 - Sửa lỗi chức năng chủ đề tự động không chạy bình thường
-- Sửa lỗi chọn sai loại khi chạy phần thưởng điểm Vũ Trụ Phân Kỳ
+- Sửa lỗi chọn sai loại khi chạy phần thưởng điểm Vũ Trụ Sai Phân
 - Sửa lỗi giao diện nhật ký hiển thị bất thường khi ngôn ngữ không phải Tiếng Trung
 
 ## v2025.12.13
@@ -899,7 +899,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Tối ưu giao diện cài đặt
 - Sự kiện nhân đôi hỗ trợ đọc kế hoạch bồi dưỡng [#751](https://github.com/moesnow/March7thAssistant/pull/751) @g60cBQ
 - Giờ khi xác định Huấn luyện hằng ngày hoàn thành sẽ nhận thưởng ngay
-- Chiết Xuất Trang Sức chưa cấu hình nhân vật thì tự chọn đội đầu tiên [#788](https://github.com/moesnow/March7thAssistant/pull/788) @g60cBQ
+- Chiết Xuất Phụ Kiện Vị Diện chưa cấu hình nhân vật thì tự chọn đội đầu tiên [#788](https://github.com/moesnow/March7thAssistant/pull/788) @g60cBQ
 - Chức năng mở khóa FPS và tự đổi độ phân giải thích ứng máy chủ quốc tế
 - Tệp cấu hình thay đổi thì tự tải lại giao diện đồ họa
 
@@ -934,14 +934,14 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Sửa lỗi trong tình huống cụ thể Treasures Lightward không chọn đúng nhân vật [#747](https://github.com/moesnow/March7thAssistant/pull/747)
 - Sửa lỗi văng khi chọn script sau khi hoàn thành nhiệm vụ
 - Sửa lỗi thỉnh thoảng không kết thúc được tiến trình game
-- Sửa lỗi UI thay đổi khiến kiểm tra tự động chiến đấu của Vũ Trụ Phân Kỳ và Vũ Trụ Mô Phỏng bất thường
+- Sửa lỗi UI thay đổi khiến kiểm tra tự động chiến đấu của Vũ Trụ Sai Phân và Vũ Trụ Mô Phỏng bất thường
 - Tối ưu thứ tự chạy nhiệm vụ khi Chạy toàn bộ
 - Tối ưu một số vấn đề của chương trình cập nhật
 - Tối ưu quy trình tự động đăng nhập
 
 ## v2025.11.11
 
-- Đổi chu kỳ của nhiệm vụ "Ưu tiên chạy Vũ Trụ Phân Kỳ một lần" thành hai tuần một lần
+- Đổi chu kỳ của nhiệm vụ "Ưu tiên chạy Vũ Trụ Sai Phân một lần" thành hai tuần một lần
 - Khi gửi thông báo bằng SMTP hỗ trợ không dùng tên người dùng [#730](https://github.com/moesnow/March7thAssistant/pull/730) [#738](https://github.com/moesnow/March7thAssistant/pull/738)
 - Sửa lỗi nhận diện boss tuần mới của 3.7 bất thường [#728](https://github.com/moesnow/March7thAssistant/pull/728)
 - Sửa lỗi nhận diện lối vào mã đổi quà bất thường [#734](https://github.com/moesnow/March7thAssistant/pull/734)
@@ -956,7 +956,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Sửa lỗi kẹt ở giao diện đăng nhập nhiều tài khoản [#723](https://github.com/moesnow/March7thAssistant/pull/723)
 - Sửa lỗi bất thường do UI đi tới Vũ Trụ Mô Phỏng thay đổi
 - Sửa lỗi bất thường do UI giao diện sự kiện thay đổi
-- Sửa lỗi bất thường do UI hỗ trợ của Vũ Trụ Phân Kỳ thay đổi
+- Sửa lỗi bất thường do UI hỗ trợ của Vũ Trụ Sai Phân thay đổi
 - Sửa lỗi ngày chạy Dư Âm Chiến Đấu hiển thị sai trong giao diện cài đặt
 - Tối ưu bố cục giao diện đồ họa
 
@@ -1014,7 +1014,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Hỗ trợ xuất Lịch sử Warp thành tệp Excel [#574](https://github.com/moesnow/March7thAssistant/pull/574)
 - Hỗ trợ đổi số lần khiêu chiến Đài Hoa Nhân Tạo mỗi lượt [#592](https://github.com/moesnow/March7thAssistant/pull/592)
 - Thanh trượt trên trang cài đặt thêm nút để điều khiển chính xác hơn [#591](https://github.com/moesnow/March7thAssistant/pull/591)
-- Sửa ảnh tạm rời của Vũ Trụ Phân Kỳ [#594](https://github.com/moesnow/March7thAssistant/pull/594)
+- Sửa ảnh tạm rời của Vũ Trụ Sai Phân [#594](https://github.com/moesnow/March7thAssistant/pull/594)
 - Sửa lỗi dữ liệu Warp có bất thường thì không xuất được Excel
 - Sửa lỗi một số tùy chọn khiến giao diện đồ họa bị văng
 - Sửa lỗi thông báo Gotify bất thường
@@ -1037,10 +1037,10 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 
 ## v2025.3.7
 
-- Vũ Trụ Mô Phỏng (Auto_Simulated_Universe) thích ứng Vũ Trụ Phân Kỳ phiên bản mới
+- Vũ Trụ Mô Phỏng (Auto_Simulated_Universe) thích ứng Vũ Trụ Sai Phân phiên bản mới
 - Hỗ trợ ải và nhân vật mới của phiên bản 3.1 [#486](https://github.com/moesnow/March7thAssistant/pull/486)
 - Hỗ trợ chạy chương trình hoặc script chỉ định sau khi hoàn thành nhiệm vụ [#453](https://github.com/moesnow/March7thAssistant/pull/453)
-- Hỗ trợ mỗi tuần ưu tiên chạy Vũ Trụ Phân Kỳ một lần (Cài đặt - Vũ Trụ)
+- Hỗ trợ mỗi tuần ưu tiên chạy Vũ Trụ Sai Phân một lần (Cài đặt - Vũ Trụ)
 - Kết nối nền tảng phân phối ứng dụng bên thứ ba Mirror酱 (Giới thiệu → Nguồn cập nhật)
 - Sửa lỗi một số phó bản bất thường sau khi cài mục tiêu bồi dưỡng
 - Sửa lỗi không vào được giao diện Vũ Trụ Mô Phỏng cổ điển
@@ -1059,7 +1059,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 ## v2024.12.18
 
 ### Cập nhật
-- Khi bật "Bật Planar Fissure", nếu có số lần nhân đôi thì thể lực ưu tiên "Chiết Xuất Trang Sức"
+- Khi bật "Bật Planar Fissure", nếu có số lần nhân đôi thì thể lực ưu tiên "Chiết Xuất Phụ Kiện Vị Diện"
 - Hỗ trợ bật tắt mọi cách thông báo đẩy trong giao diện đồ họa, và sửa các mục cấu hình tương ứng
 - Tối ưu thông báo lỗi của "Mở khóa FPS" và "Chế độ cảm ứng" (cần đổi chất lượng hình ảnh game thành tùy chỉnh)
 - Khi bật "Bật kiểm tra tự động chiến đấu", trước khi khởi động game sẽ thử kiểm tra và sửa giá trị registry tương ứng
@@ -1068,7 +1068,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 
 ### Cập nhật
 - Hỗ trợ khởi động game ở "Chế độ cảm ứng (UI di động của game đám mây)" (Hộp công cụ)
-- Tùy chọn "Nhận phần thưởng nhập vai" đổi thành "Nhận phần thưởng nhập vai/Chạy Chiết Xuất Trang Sức" (nhận phần thưởng điểm xong sẽ tự chạy Chiết Xuất Trang Sức)
+- Tùy chọn "Nhận phần thưởng nhập vai" đổi thành "Nhận phần thưởng nhập vai/Chạy Chiết Xuất Phụ Kiện Vị Diện" (nhận phần thưởng điểm xong sẽ tự chạy Chiết Xuất Phụ Kiện Vị Diện)
 - Sửa lỗi đổi hình nền mới 「愿今夜无梦」 xong không vào được hộp thư
 - Sửa lỗi không nhận diện và bỏ qua được hộp thông báo khiêu chiến nhanh của Ảo Ảnh Tận Thế [#406](https://github.com/moesnow/March7thAssistant/issues/406) 
 
@@ -1110,7 +1110,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 
 ### Tính năng mới
 - Hỗ trợ ải mới của phiên bản 2.5
-- Làm lại chức năng hỗ trợ (hỗ trợ chỉ định nhân vật cụ thể của bạn bè cụ thể và hỗ trợ dùng cho Chiết Xuất Trang Sức, cần cấu hình lại)
+- Làm lại chức năng hỗ trợ (hỗ trợ chỉ định nhân vật cụ thể của bạn bè cụ thể và hỗ trợ dùng cho Chiết Xuất Phụ Kiện Vị Diện, cần cấu hình lại)
 - Hỗ trợ "Jade", "Jiaoqiu", "Feixiao", "Moze"
 - Hỗ trợ máy chủ Bilibili khởi động xong tự bấm "Đăng nhập" [#321](https://github.com/moesnow/March7thAssistant/discussions/321)
 - "Sau khi hoàn thành nhiệm vụ" thêm tùy chọn "Khởi động lại"
@@ -1121,13 +1121,13 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Chức năng hỗ trợ bất thường trên màn hình độ phân giải cao [#329](https://github.com/moesnow/March7thAssistant/issues/329)
 - Sửa Đài Hoa Nhân Tạo (Đỏ) lệch dòng [#328](https://github.com/moesnow/March7thAssistant/issues/328)
 - Kéo dài thời gian Treasures Lightward chờ tải cảnh [#322](https://github.com/moesnow/March7thAssistant/issues/322)
-- Tối ưu logic bắt đầu khiêu chiến của Chiết Xuất Trang Sức [#325](https://github.com/moesnow/March7thAssistant/issues/325)
+- Tối ưu logic bắt đầu khiêu chiến của Chiết Xuất Phụ Kiện Vị Diện [#325](https://github.com/moesnow/March7thAssistant/issues/325)
 - Tối ưu thông báo lỗi "Khởi động thất bại"
 
 ## v2.4.0
 
 ### Tính năng mới
-- Hỗ trợ Vũ Trụ Phân Kỳ và Chiết Xuất Trang Sức
+- Hỗ trợ Vũ Trụ Sai Phân và Chiết Xuất Phụ Kiện Vị Diện
 - Hỗ trợ ải "Nụ Trí Thức • Nhà Hát Lớn Penacony"
 - Hỗ trợ "Yunli", "March 7th (Số Ảo)", "Nhà Khai Phá (Số Ảo)"
 - Feishu hỗ trợ gửi ảnh chụp [#310](https://github.com/moesnow/March7thAssistant/pull/310)
@@ -1138,7 +1138,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 ## v2.3.0
 
 ### Tính năng mới
-- Thích ứng lối vào mới của Vũ Trụ Mô Phỏng (cần mở khóa Vũ Trụ Phân Kỳ trước)
+- Thích ứng lối vào mới của Vũ Trụ Mô Phỏng (cần mở khóa Vũ Trụ Sai Phân trước)
 - Hỗ trợ ải mới của phiên bản 2.3 [#277](https://github.com/moesnow/March7thAssistant/pull/277)
 - Hỗ trợ máy chủ Bilibili [#269](https://github.com/moesnow/March7thAssistant/pull/269)
 - Hỗ trợ thao tác tài khoản máy chủ quốc tế [#268](https://github.com/moesnow/March7thAssistant/pull/268)
@@ -1165,7 +1165,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 
 ### Sửa lỗi
 - Không chuyển được sang giao diện "Thị thực du hành" và "Ủy thác" [#247](https://github.com/moesnow/March7thAssistant/pull/247)
-- Một số nhân vật khai chiến thất bại trong kỳ Truyện Hư Cấu mới nhất [#242](https://github.com/moesnow/March7thAssistant/pull/242)
+- Một số nhân vật khai chiến thất bại trong kỳ Kể Chuyện Hư Cấu mới nhất [#242](https://github.com/moesnow/March7thAssistant/pull/242)
 - Không nhận được phần thưởng "Hỗ trợ" và 「巡星之礼」
 - Trong trường hợp đặc biệt Lịch sử Warp không hiển thị bình thường và văng
 
@@ -1235,7 +1235,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 - Trong một số trường hợp không gửi được thông báo gotify
 - Biểu tượng theo dõi nhiệm vụ khiến giao diện bản đồ không nhận diện được
 - Nhiều chấm đỏ khiến Vũ Trụ Mô Phỏng nhận phần thưởng tuần thất bại
-- Mở khóa nhanh hoạt ảnh hướng dẫn khiến Truyện Hư Cấu bất thường
+- Mở khóa nhanh hoạt ảnh hướng dẫn khiến Kể Chuyện Hư Cấu bất thường
 - Nền March 7th ở trang chủ bị mờ khi tỉ lệ co giãn cao
 - Một launcher sửa mục registry độ phân giải khiến đọc registry bị lỗi
 
@@ -1327,7 +1327,7 @@ Mong rằng trợ lý lần này, cũng có thể đồng hành cùng Nhà Khai 
 ## v1.7.5
 
 ### Tính năng mới
-- Hỗ trợ Truyện Hư Cấu (phạm vi ải mặc định 3-4)
+- Hỗ trợ Kể Chuyện Hư Cấu (phạm vi ải mặc định 3-4)
 
 ## v1.7.4
 

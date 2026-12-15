@@ -50,8 +50,8 @@ EDITS = {
     "app/card/stationprioritysettingcard.py": [
         ('FIXED_STATIONS = {"首领": 0, "休整": 0, "转化": 0}\n',
          'FIXED_STATIONS = {"首领": 0, "休整": 0, "转化": 0}\n'
-         'VI_STATIONS = {"首领": "Thủ lĩnh", "休整": "Nghỉ ngơi", "转化": "Chuyển hóa", "战斗": "Chiến đấu", "精英": "Tinh anh",\n'
-         '               "事件": "Sự kiện", "奖励": "Phần thưởng", "异常": "Dị thường", "铸造": "Rèn đúc", "空白": "Trống",\n'
+         'VI_STATIONS = {"首领": "Thủ Lĩnh", "休整": "Nghỉ Ngơi", "转化": "Chuyển hóa", "战斗": "Chiến Đấu", "精英": "Tinh Anh",\n'
+         '               "事件": "Sự Kiện", "奖励": "Phần thưởng", "异常": "Dị thường", "铸造": "Rèn đúc", "空白": "Trống",\n'
          '               "商店": "Cửa hàng", "财富": "Tài phú"}\n'),
         ("        self.nameLabel = BodyLabel(name, self)\n        self.nameLabel.setFixedWidth(60)\n",
          "        from module.localization import get_current_language\n"
