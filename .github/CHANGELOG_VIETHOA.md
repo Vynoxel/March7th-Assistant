@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Máy tính: nhật ký trang «Chạy» hiện tiếng Việt (gần 1300 mẫu câu, dùng chung bảng dịch với Android); tên trạm Vũ Trụ Phân Kỳ trong cài đặt ưu tiên
 - Máy tính: dịch hộp thoại miễn trừ trách nhiệm lúc mở lần đầu (trước chỉ có tiếng Trung)
 - Đồng bộ chạy liên tục: mỗi lượt tự mở lượt kế tiếp, không trông vào lịch của GitHub nữa
 - Dịch phần mới của bản gốc: hướng dẫn cấp quyền Shizuku thủ công khi không hiện cửa sổ (Android)

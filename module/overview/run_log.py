@@ -82,6 +82,14 @@ class LogParser:
             entries.append(LogEntry(when, level, value, kind, level != "debug" and not command))
         if final and self.box is not None:
             entries.extend(self._close_box())
+        from module.localization import get_current_language
+        if entries and get_current_language() == "vi_VN":  # display only; the log file keeps Chinese
+            from dataclasses import replace
+            from module.localization import tr
+            from utils.vi_logs import translate
+            cjk = re.compile("[\u4e00-\u9fff]")
+            field = lambda value: translate(tr(value)) if cjk.search(value) else value  # UI msgids (task names) and nested log lines
+            entries = [replace(entry, text=translate(entry.text, field)) for entry in entries]
         return entries
 
     def _close_box(self):

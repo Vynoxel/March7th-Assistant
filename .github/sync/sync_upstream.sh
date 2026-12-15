@@ -12,7 +12,7 @@ trap 'rm -rf "$WORK"' EXIT
 # .github/workflows is local because Actions' GITHUB_TOKEN may not push workflow changes.
 is_local() {
   case "$1" in
-    .github/workflows/*|.github/sync/*|.github/README.md|.github/CONTRIBUTING.md|.github/CHANGELOG_VIETHOA.md|.github/CHUC_NANG.md|VIETHOA.md|assets/screenshot/*_vi_VN.png|assets/locales/vi_VN/*|assets/docs/*_vi_VN.md|Android/app/src/main/res/values-vi/*|Android/app/src/main/python/android_vi_logs.py|Android/app/src/main/kotlin/top/m7a/ViAppLog.kt|Android/app/src/main/kotlin/top/m7a/ViGameNames.kt|Android/app/src/main/kotlin/top/m7a/ui/ViUpdateNotes.kt) return 0 ;;
+    .github/workflows/*|.github/sync/*|.github/README.md|.github/CONTRIBUTING.md|.github/CHANGELOG_VIETHOA.md|.github/CHUC_NANG.md|VIETHOA.md|assets/screenshot/*_vi_VN.png|assets/locales/vi_VN/*|assets/docs/*_vi_VN.md|Android/app/src/main/res/values-vi/*|Android/app/src/main/python/android_vi_logs.py|utils/vi_logs.py|Android/app/src/main/kotlin/top/m7a/ViAppLog.kt|Android/app/src/main/kotlin/top/m7a/ViGameNames.kt|Android/app/src/main/kotlin/top/m7a/ui/ViUpdateNotes.kt) return 0 ;;
     *) return 1 ;;
   esac
 }

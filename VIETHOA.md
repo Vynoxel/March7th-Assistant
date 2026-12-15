@@ -9,7 +9,7 @@ Repo này là bản Việt hóa của [moesnow/March7thAssistant](https://github
 | `assets/locales/vi_VN/LC_MESSAGES/march7th.po` | Giao diện máy tính (msgid tiếng Trung giản thể) |
 | `assets/docs/*_vi_VN.md` | Tài liệu tiếng Việt, gồm cả Changelog |
 | `Android/app/src/main/res/values-vi/strings.xml` | Giao diện Android |
-| `Android/app/src/main/python/android_vi_logs.py` | Nhật ký chạy trên Android (phần Python) |
+| `utils/vi_logs.py` | Bảng dịch nhật ký chạy, dùng chung cho Android và trang «Chạy» của bản máy tính |
 | `Android/app/src/main/kotlin/top/m7a/ViAppLog.kt` | Nhật ký do app Android tự ghi |
 | `Android/app/src/main/kotlin/top/m7a/ViGameNames.kt` | Tên phó bản, nhân vật trên Android (tự sinh từ file .po) |
 | `.github/README.md`, `.github/CHUC_NANG.md`, `.github/CHANGELOG_VIETHOA.md` | README, danh sách chức năng, changelog Việt hóa |
