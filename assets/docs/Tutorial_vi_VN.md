@@ -29,6 +29,10 @@ Thường không cần tự chỉnh độ phân giải: khi bật tự động �
 
 ## Tải về và mở
 
+> Dự án này miễn phí và mã nguồn mở, nếu bạn phải trả tiền để mua thì hãy hoàn tiền ngay. Dự án đã bị ảnh hưởng nghiêm trọng vì bị bán lại, thấy ai bán lại xin hãy giúp tố cáo.
+
+### Windows
+
 1. Mở [trang tải về](https://github.com/moesnow/March7thAssistant/releases/latest), cuộn xuống cuối trang.
 2. Tải gói đầy đủ có tên kiểu `March7thAssistant_full.zip` hoặc `March7thAssistant_full.7z`.
 3. Nhấp chuột phải vào tệp đã tải, chọn "Extract All" (Giải nén tất cả), hoặc dùng phần mềm giải nén như 7-Zip. Hãy giải nén ra một thư mục bạn tìm được, đừng nhấp đúp chạy thẳng trong tệp nén.
@@ -37,16 +41,46 @@ Thường không cần tự chỉnh độ phân giải: khi bật tự động �
 
 > Trợ lý có tích hợp dịch vụ bên thứ ba [Mirror酱](https://mirrorchyan.com/?source=m7a-tutorial). Nếu tải chậm ở Trung Quốc đại lục, có thể thử [Mirror酱 tải tốc độ cao](https://mirrorchyan.com/zh/download?rid=March7thAssistant&os=&arch=&channel=stable&source=m7a-tutorial).
 
-> Dự án này miễn phí và mã nguồn mở, nếu bạn phải trả tiền để mua thì hãy hoàn tiền ngay. Dự án đã bị ảnh hưởng nghiêm trọng vì bị bán lại, thấy ai bán lại xin hãy giúp tố cáo.
+### macOS
+
+> Lưu ý bản Việt hóa: repo này hiện chỉ build bản Windows và Android. Gói `.dmg` cho macOS là của bản gốc, giao diện chưa có tiếng Việt.
+
+Gói cài hiện hỗ trợ **Mac chip Apple Silicon (dòng M)**, yêu cầu **macOS 15 trở lên** (Mac chip Intel hãy chạy từ mã nguồn theo hướng dẫn ở trang chủ dự án).
+
+1. Mở [trang tải về](https://github.com/moesnow/March7thAssistant/releases/latest), cuộn xuống cuối, tải `March7thAssistant_full_macos_arm64.dmg`.
+2. Nhấp đúp mở file `.dmg` vừa tải, kéo "三月七小助手" (tên file thật trên hệ thống không phải tiếng Trung và trong Terminal là `March7th Assistant.app`) vào thư mục "Applications" bên phải.
+3. Trong "Applications", nhấp đúp mở "三月七小助手". Lần đầu mở sẽ hiện "Tuyên bố miễn trừ trách nhiệm", đọc xong thì bấm đồng ý.
+
+**Lần đầu mở gặp cảnh báo bảo mật thì làm sao?**
+
+Dự án miễn phí, không mua tài khoản nhà phát triển Apple nên ứng dụng chưa được Apple công chứng. Sau khi tải qua trình duyệt và kéo vào "Applications", macOS gắn nhãn cách ly (`com.apple.quarantine`), lần đầu mở thường gặp một trong hai thông báo:
+
+- **"Không thể xác minh nhà phát triển" / "Apple không thể kiểm tra phần mềm độc hại"**: chặn bảo mật thông thường với ứng dụng mã nguồn mở chưa công chứng.
+- **"Đã bị hỏng, không thể mở"**: có thể do cách ly với ứng dụng chưa công chứng, cũng có thể do gói cài **tải chưa đủ hoặc nguồn bất thường** nên hỏng thật. **Hãy xác nhận gói cài từ [GitHub Releases](https://github.com/moesnow/March7thAssistant/releases/latest) chính thức hoặc Mirror酱 (chạy `shasum -a 256 ~/Downloads/March7thAssistant_full_macos_arm64.dmg` trong Terminal và so với mã SHA-256 ghi cạnh file trên trang phát hành, hoặc tải lại)**, rồi mới cho phép ứng dụng.
+
+Hai cách dưới đây chỉ cho phép riêng trợ lý, không cần tắt bảo vệ của hệ thống:
+
+- **Cách 1 (khuyên dùng: xác minh nguồn rồi xóa nhãn cách ly của riêng ứng dụng)**: không cần mật khẩu quản trị.
+  1. Mở "Terminal" (nhấn `Command + Space`, gõ `Terminal` rồi Enter).
+  2. Dán lệnh dưới đây vào Terminal và nhấn Enter (phải dùng tên file tiếng Anh `March7th Assistant.app`):
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/March7th Assistant.app"
+```
+
+  3. Không báo lỗi là xong, quay lại "Applications" mở lại "三月七小助手" (nếu vẫn báo hỏng, hãy tải lại gói chính thức và đối chiếu SHA-256). Sau lần đầu, tự cập nhật trong app qua **GitHub** hoặc **Mirror酱** thường không cần chạy lại lệnh này; nếu tự tải DMG cài đè mà lại bị chặn, xác nhận file đầy đủ rồi chạy lại lệnh.
+- **Cách 2 (cho phép bằng giao diện, chỉ hợp khi báo "Không thể xác minh nhà phát triển")**: bấm "Xong" đóng thông báo, mở "System Settings" → "Privacy & Security", kéo xuống tìm "三月七小助手" bị chặn (hệ thống không phải tiếng Trung hiện `March7th Assistant`), bấm "Open Anyway" rồi nhập mật khẩu máy. Không thấy nút "Open Anyway" thì xác nhận nguồn và file đầy đủ rồi dùng cách 1.
+
+> Chỉ cần cho phép riêng trợ lý, đừng tắt Gatekeeper ("mọi nguồn") hay tắt System Integrity Protection (SIP) của cả hệ thống.
 
 ## Trình hướng dẫn cài đặt lần đầu
 
 Sau khi đồng ý tuyên bố miễn trừ trách nhiệm, trợ lý sẽ mở trình hướng dẫn cài đặt lần đầu. Đi theo nó hết năm bước là xong phần cài đặt cơ bản.
 
 1. **Game chạy ở đâu?** Chọn "Client cục bộ" (trên macOS là "PlayCover"), "Cloud Star Rail" hoặc "Thiết bị Android". Chơi trên máy tính Windows thì chọn Client cục bộ là được.
-2. **Tìm game.** Client cục bộ sẽ tự tìm game. Không tìm thấy thì bấm "Chọn StarRail.exe", vào thư mục cài game để chọn nó. Bản Epic cần bật "Khởi động qua Epic". Game đám mây và thiết bị Android ở bước này sẽ chọn trình duyệt hoặc kết nối thiết bị.
+2. **Tìm game.** Client cục bộ sẽ tự tìm game. Không tìm thấy thì bấm "Chọn StarRail.exe", vào thư mục cài game để chọn nó. Bản Epic cần bật "Khởi động qua Epic". Game đám mây và thiết bị Android ở bước này sẽ chọn trình duyệt hoặc kết nối thiết bị (Mac Apple Silicon chơi game đám mây mặc định nên dùng "Có sẵn trong hệ thống (WebKit)", không cần tải gì là chạy được).
 3. **Mỗi ngày muốn trợ lý làm gì?** Bật các nhiệm vụ bạn muốn làm mỗi ngày, rồi chọn phó bản cần cày khi Tiêu thể lực. Cũng có thể bấm các tùy chọn sau "Chọn nhanh" để chọn một nhóm cùng lúc.
-4. **Khi nào chạy?** Chọn một trong ba: "Tôi tự bấm bắt đầu", "Chạy hẹn giờ hằng ngày", "Chạy sau khi đăng nhập Windows". Mục "Sau khi chạy xong" bên dưới có thể chọn tắt máy, ngủ… khi làm xong.
+4. **Khi nào chạy?** Chọn một trong ba: "Tôi tự bấm bắt đầu", "Chạy hẹn giờ hằng ngày", "Chạy sau khi đăng nhập Windows" (trên macOS chỉ có hai mục đầu). Mục "Sau khi chạy xong" bên dưới có thể chọn tắt máy, ngủ… khi làm xong.
 5. **Làm xong thì báo cho bạn thế nào?** Muốn nhận kết quả trên điện thoại thì chọn một kênh gửi thông báo. Không cần thì bỏ qua luôn.
 
 Mỗi bước bấm "Tiếp" đều được lưu, đóng giữa chừng cũng không mất. Cuối cùng bấm "Hoàn tất cài đặt".
@@ -184,9 +218,8 @@ Khi tạm thời không báo cáo được (ví dụ mạng kém), bấm "Xuất
 
 ## Cập nhật
 
-- Khi có phiên bản mới sẽ hiện thông báo, bấm tải về là được.
-- Cũng có thể bấm "Kiểm tra cập nhật" ở "Cài đặt → Giới thiệu", hoặc nhấp đúp `March7th Updater.exe` trong thư mục.
-- Muốn cập nhật thủ công, tải gói đầy đủ mới, giải nén rồi chép đè toàn bộ tệp vào thư mục cũ. Cài đặt của bạn được lưu trong `userdata` ở thư mục đó, chép đè để cập nhật sẽ không mất.
+- **Windows**: khi có phiên bản mới sẽ hiện thông báo, bấm tải về là được. Cũng có thể bấm "Kiểm tra cập nhật" ở "Cài đặt → Giới thiệu", hoặc nhấp đúp `March7th Updater.exe` trong thư mục. Muốn cập nhật thủ công, tải gói đầy đủ mới, giải nén rồi chép đè toàn bộ tệp vào thư mục cũ; cài đặt của bạn được lưu trong `userdata` ở thư mục đó, chép đè để cập nhật sẽ không mất.
+- **macOS**: hỗ trợ tự cập nhật trong app qua **GitHub** hoặc **Mirror酱**: khi có thông báo, bấm "Cập nhật ngay", chương trình tự tải và kiểm tra `.dmg` mới, thoát rồi thay `.app` tại chỗ và mở bản mới. Cũng có thể tự tải `March7thAssistant_full_macos_arm64.dmg` mới ở [trang tải về](https://github.com/moesnow/March7thAssistant/releases/latest), đóng trợ lý rồi kéo vào "Applications" chọn "Replace". Dữ liệu người dùng nằm ở `~/Library/Application Support/March7thAssistant/userdata`, tự cập nhật hay cài đè thủ công đều không mất cài đặt và bản ghi.
 
 ## Tài liệu khác
 

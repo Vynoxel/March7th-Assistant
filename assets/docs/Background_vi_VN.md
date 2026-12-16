@@ -1,15 +1,16 @@
 # Chạy nền
 
-Muốn tiếp tục dùng máy tính trong lúc trợ lý chạy nhiệm vụ, có thể chọn một trong bốn cách dưới đây:
+Muốn tiếp tục dùng máy tính trong lúc trợ lý chạy nhiệm vụ, có thể chọn một trong năm cách dưới đây:
 
 | Cách | Áp dụng cho | Ảnh hưởng tới bàn phím, chuột của bạn | Độ khó cài đặt |
 |------|------|-----------|---------|
 | Chế độ nền Windows (khuyên dùng) | Game cục bộ trên Windows | Mượn chuột trong chốc lát khi bấm, xong thì trả lại | Chỉ cần đổi trong cài đặt |
 | [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md) (thử nghiệm) | Game cục bộ trên Windows bản Pro, Enterprise | Không chiếm | Mở trong Hộp công cụ, cần mật khẩu đăng nhập tài khoản |
 | Cloud Star Rail | Game đám mây | Không chiếm | Bật trong cài đặt |
+| [PlayCover](/assets/docs/PlayCover_vi_VN.md) (thử nghiệm) | Bản game iOS trên Mac chip Apple Silicon | Không chiếm | Tự chuẩn bị PlayCover và bản game iOS |
 | Desktop nhiều người dùng cục bộ qua Remote (không khuyên dùng) | Game cục bộ trên Windows | Không chiếm desktop hiện tại | Cần vá hệ thống, đã được Phân thân màn hình thay thế |
 
-Thường dùng Chế độ nền Windows là đủ. Khi cần hoàn toàn không chiếm bàn phím, chuột, hãy dùng [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md), các bước bật, thao tác cửa sổ và câu hỏi thường gặp đều có trong trang riêng của nó.
+Thường dùng Chế độ nền Windows là đủ. Khi cần hoàn toàn không chiếm bàn phím, chuột, hãy dùng [Phân thân màn hình](/assets/docs/DesktopTwin_vi_VN.md), các bước bật, thao tác cửa sổ và câu hỏi thường gặp đều có trong trang riêng của nó. Dùng Mac thì chọn Cloud Star Rail hoặc PlayCover: PlayCover chụp màn hình và bấm qua giao diện MaaTools trong tiến trình game, cửa sổ game có thể bị cửa sổ khác che nhưng không được thu nhỏ.
 
 ## Chế độ nền Windows (khuyên dùng)
 
@@ -73,6 +74,8 @@ Tạm dừng, dừng sẽ nhả phím và chuột mà phần xử lý đang gi�
 Sau khi bật `Cloud Star Rail`, các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân không còn cần cửa sổ cố định, hỗ trợ chạy nền, cũng có thể bật chế độ không cửa sổ; càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn phải giữ toàn màn hình ở cửa sổ chính.
 
 Game đám mây không phụ thuộc cửa sổ game trên máy, cũng có thể chạy trên macOS, Linux, [Docker](/assets/docs/Docker_vi_VN.md) và [Termux Android](/assets/docs/Termux_vi_VN.md), cách bật xem mục "Cloud Star Rail" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#cloud-star-rail). Game đám mây chỉ chạy một tài khoản.
+
+Mac chip Apple Silicon sau khi cài bản macOS, game đám mây mặc định dùng WebKit có sẵn của hệ thống, không cần tải thêm trình duyệt, cũng bật được chế độ không cửa sổ.
 
 ## Phân thân màn hình (thử nghiệm)
 

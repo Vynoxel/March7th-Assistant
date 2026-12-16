@@ -14,9 +14,11 @@ Lần đầu dùng hãy xem [Hướng dẫn sử dụng](/assets/docs/Tutorial_v
 | Docker | ❌ | ✅ | ❌ |
 | Android | ❌ | ✅ (Termux) | ✅ (bản Android) |
 
+Windows và macOS (Apple Silicon, macOS 15 trở lên) đều có gói cài dùng ngay, cách tải và mở lần đầu xem [Hướng dẫn sử dụng](/assets/docs/Tutorial_vi_VN.md#tải-về-và-mở) (bản Việt hóa hiện chỉ có Windows và Android; gói macOS là của bản gốc); người dùng Mac Intel và Linux có thể chạy từ mã nguồn hoặc [triển khai bằng Docker](/assets/docs/Docker_vi_VN.md).
+
 **Client cục bộ** chỉ hỗ trợ Windows, bắt buộc dùng client bản PC, chạy game ở chế độ cửa sổ độ phân giải 1920×1080, không dùng được chế độ cửa sổ thì mới chọn toàn màn hình. Ngôn ngữ trong game bắt buộc là Tiếng Trung giản thể. Hãy tắt các phần mềm có thể che hoặc thay đổi hình ảnh như HUD đo FPS, MSI Afterburner, phần mềm hỗ trợ game, HDR, bộ lọc game của card NVIDIA.
 
-**Cloud Star Rail** hỗ trợ Windows, macOS, Linux và Android. Người dùng macOS, Linux có thể chạy từ mã nguồn, cũng có thể [triển khai bằng Docker](/assets/docs/Docker_vi_VN.md). Điện thoại Android khuyên dùng thẳng [bản Android](/assets/docs/Android_vi_VN.md), muốn chạy game đám mây trong Termux có thể tham khảo [Triển khai Termux trên Android](/assets/docs/Termux_vi_VN.md). Bật Cloud Star Rail rồi, các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Vũ Trụ Sai Phân không còn cần cửa sổ cố định, có thể chạy nền. Càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn phải giữ toàn màn hình ở cửa sổ chính.
+**Cloud Star Rail** hỗ trợ Windows, macOS, Linux và Android. Điện thoại Android khuyên dùng thẳng [bản Android](/assets/docs/Android_vi_VN.md), muốn chạy game đám mây trong Termux có thể tham khảo [Triển khai Termux trên Android](/assets/docs/Termux_vi_VN.md). Bật Cloud Star Rail rồi, các nhiệm vụ như Tiêu thể lực, Huấn luyện hằng ngày, Vũ Trụ Sai Phân không còn cần cửa sổ cố định, có thể chạy nền. Càn quét bản đồ và Vũ Trụ Mô Phỏng vẫn phải giữ toàn màn hình ở cửa sổ chính.
 
 **Thiết bị di động** nghĩa là game chạy trên điện thoại, máy tính bảng Android, trình giả lập hoặc PlayCover trên macOS, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và nhận phần thưởng, các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, càn quét bản đồ tạm chưa hỗ trợ. Hiện có ba cách dùng, dùng chung một quy trình di động, các nhiệm vụ hỗ trợ về cơ bản giống nhau:
 
@@ -344,13 +346,13 @@ Muốn tự điền tài khoản mật khẩu khi đăng nhập hết hạn, tr�
 
 Chọn rồi, trợ lý chuyển sang dùng trình duyệt điều khiển game đám mây, thực hiện các nhiệm vụ tự động như Tiêu thể lực. Cấu hình thường dùng:
 
-- "Loại trình duyệt": nên giữ mặc định "Tích hợp (Chrome For Testing)", hiệu quả tốt nhất.
-- "Dùng mirror trong nước để tải trình duyệt và driver", "Lưu dữ liệu trình duyệt (trạng thái đăng nhập game và dữ liệu cục bộ)".
-- "Tỉ lệ thu phóng hình ảnh trình duyệt (DPI)": khi màn hình không phải 1920×1080, hình ảnh game đám mây có thể không phủ kín, có thể chỉnh giá trị này.
-- "Tham số khởi động trình duyệt": thêm tham số khởi động cho trình duyệt.
+- "Loại trình duyệt": Mac chip Apple Silicon mặc định nên dùng "Có sẵn trong hệ thống (WebKit)", không cần tải thêm trình duyệt là chạy được, và hỗ trợ sẵn chạy nền không cửa sổ; Windows, Linux và Mac Intel nên giữ mặc định "Tích hợp (Chrome For Testing)".
+- "Dùng mirror trong nước để tải trình duyệt và driver", "Lưu dữ liệu trình duyệt (trạng thái đăng nhập game và dữ liệu cục bộ)" (khi chọn "Có sẵn trong hệ thống (WebKit)" thì không cần tải, chỉ cần quan tâm có lưu dữ liệu trình duyệt hay không).
+- "Tỉ lệ thu phóng hình ảnh trình duyệt (DPI)": khi màn hình không phải 1920×1080, hình ảnh game đám mây có thể không phủ kín, có thể chỉnh giá trị này (có hiệu lực khi dùng Chrome / Edge / trình duyệt tích hợp).
+- "Tham số khởi động trình duyệt": thêm tham số khởi động cho trình duyệt (có hiệu lực khi dùng Chrome / Edge / trình duyệt tích hợp).
 - "Chạy toàn màn hình", "Dùng thời lượng trả phí" (dùng thời lượng trả phí để khỏi xếp hàng), "Thời gian xếp hàng tối đa (phút)", "Thời gian chờ đăng nhập (phút)".
 - "Bật chế độ không cửa sổ (chạy nền)": không hỗ trợ Vũ Trụ Mô Phỏng (không gồm Vũ Trụ Sai Phân) và càn quét bản đồ. Muốn treo nền làm nhiệm vụ hằng ngày và Tiêu thể lực thì mục này rất quan trọng.
-- "Tự chuyển sang chế độ có cửa sổ khi chưa đăng nhập": bật lên, khi chế độ không cửa sổ phát hiện chưa đăng nhập sẽ khởi động lại trình duyệt ở chế độ có cửa sổ, tiện cho bạn đăng nhập; tắt thì sẽ thử đăng nhập bằng mã QR ở chế độ không cửa sổ.
+- "Tự chuyển sang chế độ có cửa sổ khi chưa đăng nhập": bật lên, khi chế độ không cửa sổ phát hiện chưa đăng nhập sẽ chuyển sang chế độ có cửa sổ (chế độ WebKit có sẵn của macOS thì tạm hiện thẳng cửa sổ đăng nhập) để bạn đăng nhập, đăng nhập xong tự quay lại chạy nền không cửa sổ; tắt thì sẽ thử đăng nhập bằng mã QR ở chế độ không cửa sổ.
 
 #### Thiết bị Android
 
@@ -452,27 +454,29 @@ Các phím trong game như Bí kỹ, bản đồ, Warp ở "Cài đặt → Game
 
 ### Cập nhật
 
-Khi hiện cửa sổ phiên bản mới, bấm tải về là được. Cũng có thể vào "Cài đặt → Giới thiệu" bấm "Kiểm tra cập nhật", hoặc tự bấm đúp `March7th Updater.exe`.
-
-Khi cập nhật thủ công, hãy tải gói đầy đủ có tên dạng `March7thAssistant_full.zip` hoặc `March7thAssistant_full.7z`, giải nén rồi chép đè toàn bộ tệp vào thư mục phiên bản cũ là được.
+- **Windows**: khi hiện cửa sổ phiên bản mới, bấm tải về là được. Cũng có thể vào "Cài đặt → Giới thiệu" bấm "Kiểm tra cập nhật", hoặc tự bấm đúp `March7th Updater.exe`. Khi cập nhật thủ công, hãy tải gói đầy đủ có tên dạng `March7thAssistant_full.zip` hoặc `March7thAssistant_full.7z`, giải nén rồi chép đè toàn bộ tệp vào thư mục phiên bản cũ là được.
+- **Bản cài macOS (`.app`)**: hỗ trợ tự cập nhật trong app (kênh mã nguồn mở GitHub và kênh tốc độ cao Mirror酱). Khi hiện cửa sổ bản mới bấm "Cập nhật ngay" là tự tải, kiểm tra tính toàn vẹn, thay gói ứng dụng và mở bản mới (thư mục cần quyền hệ thống thì sẽ hiện hộp cấp quyền quản trị), không mất dữ liệu người dùng, tự cập nhật xong cũng không cần xóa lại nhãn cách ly; cũng có thể chạy `"/Applications/March7th Assistant.app/Contents/MacOS/m7a" app_update` trong Terminal để cập nhật. Muốn cập nhật thủ công, tải `March7thAssistant_full_macos_arm64.dmg` mới ở GitHub Releases, đóng trợ lý rồi kéo vào "Applications" chọn "Replace" (DMG tự tải nếu lại bị hệ thống chặn, xóa lại nhãn cách ly theo [Hướng dẫn sử dụng](/assets/docs/Tutorial_vi_VN.md#macos)). Chạy từ mã nguồn thì chỉ kiểm tra phiên bản và mở trang phát hành.
 
 Cài đặt của mục này:
 
-- "Nguồn cập nhật": nguồn nước ngoài (GitHub) hoặc Mirror酱.
+- "Nguồn cập nhật": Windows và bản cài macOS đều hỗ trợ nguồn nước ngoài (GitHub) hoặc Mirror酱; chạy từ mã nguồn hoặc Linux chỉ kiểm tra qua GitHub và hướng dẫn tải thủ công.
 - "Kiểm tra cập nhật khi khởi động".
-- "Tải gói đầy đủ khi cập nhật": cập nhật sẽ kèm các thành phần phụ thuộc, nên giữ bật. Tắt thì phải tự cập nhật thủ công các thành phần phụ thuộc, có thể gặp lỗi bất ngờ.
+- "Tải gói đầy đủ khi cập nhật" (chỉ Windows): cập nhật sẽ kèm các thành phần phụ thuộc, nên giữ bật. Tắt thì phải tự cập nhật thủ công các thành phần phụ thuộc, có thể gặp lỗi bất ngờ. Bản cài macOS luôn nâng cấp bằng cách thay nguyên `.dmg` đầy đủ.
 - "Proxy tải về": để trống thì dùng proxy hệ thống.
-- "GitHub Token", "Mirror酱 CDK": không bắt buộc.
+- "GitHub Token", "Mirror酱 CDK" (CDK Mirror酱 hỗ trợ Windows và bản cài macOS): không bắt buộc.
 
 ### Dữ liệu và sao lưu
 
 #### Dữ liệu lưu ở đâu
 
-Cài mới mặc định lưu cài đặt, tài khoản, Quy trình và các bản ghi trong thư mục `userdata` của thư mục chương trình. Bản desktop Windows và macOS khi nâng cấp sẽ sao lưu trước rồi mới di chuyển. Các bản cài cũ có sẵn trên Linux vẫn dùng vị trí cũ. Có thể tìm nó ở "Thư mục dữ liệu".
+- **Windows và chạy từ mã nguồn**: cài mới mặc định lưu cài đặt, tài khoản, Quy trình và các bản ghi trong thư mục `userdata` của thư mục chương trình (hoặc thư mục repo). Windows và macOS chạy từ mã nguồn khi nâng cấp từ bố cục cũ sẽ sao lưu trước rồi mới di chuyển; các bản cài cũ có sẵn trên Linux vẫn dùng vị trí cũ.
+- **Bản cài macOS (`.app`)**: vì gói ứng dụng (`/Applications/March7th Assistant.app`) là thư mục chỉ đọc, dữ liệu người dùng tách hẳn khỏi chương trình, mặc định lưu ở `~/Library/Application Support/March7thAssistant/userdata`; mặc định dùng "Có sẵn trong hệ thống (WebKit)" chơi game đám mây không cần tải thêm trình duyệt, nếu đổi sang trình duyệt tích hợp/Chrome/Edge hoặc công cụ ADB, các thành phần liên quan lưu ở thư mục `WebBrowser` và `PlatformTools` cùng cấp. Cập nhật đè `.app` không mất cài đặt và bản ghi.
 
-Muốn tự chuyển sang vị trí mới, trước tiên dừng trợ lý, chép thư mục cài đặt cũ sang chỗ khác. Khởi động bằng `--data-dir ./userdata`, ở "Cài đặt → Dữ liệu và sao lưu → Nhập từ thư mục bản cũ" chọn thư mục cài đặt cũ vừa chép. Nhật ký, ảnh chụp màn hình và dữ liệu trình duyệt game đám mây cần chép riêng vào `userdata/logs/`, `userdata/screenshots/` và `userdata/browser/` khi trợ lý đã đóng.
+Có thể mở thư mục dữ liệu đang dùng bất cứ lúc nào ở "Thư mục dữ liệu".
 
-Muốn dùng riêng một thư mục dữ liệu khác, có thể chỉ định `--data-dir "D:\M7A-data"` hoặc đặt biến môi trường `M7A_DATA_DIR`. Thư mục chỉ định rõ ràng sẽ được dùng ngay, dữ liệu cũ có thể chép sang qua "Nhập từ thư mục bản cũ".
+Muốn tự chuyển sang vị trí mới, trước tiên dừng trợ lý, chép thư mục cài đặt cũ sang chỗ khác. Windows hoặc chạy từ mã nguồn có thể khởi động bằng `--data-dir ./userdata` (bản cài macOS mặc định đã dùng `~/Library/Application Support/March7thAssistant/userdata`, không cần thêm tham số), ở "Cài đặt → Dữ liệu và sao lưu → Nhập từ thư mục bản cũ" chọn thư mục cài đặt cũ vừa chép. Nhật ký, ảnh chụp màn hình và dữ liệu trình duyệt game đám mây cần chép riêng vào `userdata/logs/`, `userdata/screenshots/` và `userdata/browser/` khi trợ lý đã đóng.
+
+Muốn dùng riêng một thư mục dữ liệu khác, có thể chỉ định `--data-dir "D:\M7A-data"` (macOS như `--data-dir ~/M7A-data`) hoặc đặt biến môi trường `M7A_DATA_DIR`. Với bản cài macOS, đường dẫn tương đối được tính từ `~/Library/Application Support/March7thAssistant`, và không được trỏ vào bên trong gói `.app`. Thư mục chỉ định rõ ràng sẽ được dùng ngay, dữ liệu cũ có thể chép sang qua "Nhập từ thư mục bản cũ".
 
 Vị trí lưu Lịch sử Warp xem mục "Lịch sử Warp" ở trên.
 
@@ -531,7 +535,7 @@ March7th Launcher.exe main -e   # Tự thoát chương trình sau khi nhiệm v�
 
 Tên nhiệm vụ thường gặp gồm: `main` (Chạy toàn bộ), `routine` (nhiệm vụ hằng ngày), `daily` (Huấn luyện hằng ngày), `power` (Tiêu thể lực), `currencywars` (Chiến Tranh Tiền Tệ)... Khi chỉ nhớ muốn chạy nhiệm vụ nào mà quên tên tham số, chạy `March7th Launcher.exe -l` để xem danh sách mới nhất.
 
-Để trợ lý AI hoặc script chạy nhiệm vụ, tra trạng thái, hãy dùng `m7a.exe`, xem chi tiết ở [Trợ lý AI](/assets/docs/Agent_vi_VN.md).
+Để trợ lý AI hoặc script chạy nhiệm vụ, tra trạng thái, hãy dùng `m7a.exe`, xem chi tiết ở [Trợ lý AI](/assets/docs/Agent_vi_VN.md). Lối vào dòng lệnh của bản cài macOS nằm ở `"/Applications/March7th Assistant.app/Contents/MacOS/m7a"`, hỗ trợ cùng tham số nhiệm vụ và các lệnh như `--status`.
 
 ## Các tệp trong thư mục chương trình
 
@@ -542,3 +546,5 @@ Thư mục sau khi giải nén thường có ít nhất các tệp và thư mụ
 - `March7th Updater.exe`: chương trình cập nhật.
 - `assets`, `libraries`, `3rdparty`: tài nguyên và thành phần chương trình cần để chạy, đừng xóa.
 - `userdata`: cài đặt, tài khoản và bản ghi của bạn, xuất hiện sau lần chạy đầu tiên.
+
+Bản cài macOS đóng gói các tài nguyên chương trình ở trên vào bên trong `March7th Assistant.app` (hệ thống tiếng Trung giản thể/phồn thể hiện "三月七小助手"), bình thường chỉ cần mở nó trong "Applications"; dữ liệu người dùng lưu chung ở `~/Library/Application Support/March7thAssistant/userdata`.

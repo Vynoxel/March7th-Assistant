@@ -2230,6 +2230,21 @@ _TABLE = {
     '恢复上次临时显示设置失败，备份已保留：{a}': 'Khôi phục cài đặt hiển thị tạm thời lần trước thất bại, bản sao lưu vẫn giữ: {a}',
     '恢复显示设置失败，备份已保留，将在下次启动助手时重试：{a}': 'Khôi phục cài đặt hiển thị thất bại, bản sao lưu vẫn giữ, sẽ thử lại khi mở trợ lý lần sau: {a}',
     '显示设置已被其它来源修改，未覆盖；游戏退出后将归档备份 {a}': 'Cài đặt hiển thị đã bị nơi khác sửa, không ghi đè; sau khi game thoát sẽ lưu trữ bản sao lưu {a}',
+    # cập nhật macOS, trình duyệt WebKit (bản gốc 5d09ce8)
+    '当前平台或版本不支持应用内自动更新，已改为打开链接: {a}': 'Nền tảng hoặc phiên bản hiện tại không hỗ trợ tự cập nhật trong app, đã chuyển sang mở liên kết: {a}',
+    'Mirror酱 暂未提供当前平台或通道安装包，保留开源渠道更新: {a}': 'Mirror酱 chưa có gói cài cho nền tảng hoặc kênh hiện tại, giữ cập nhật qua kênh mã nguồn mở: {a}',
+    '首次使用请先打开图形界面 {a}，阅读并确认免责声明': 'Lần đầu dùng hãy mở giao diện {a}, đọc và xác nhận lời miễn trừ trách nhiệm',
+    '已关闭所有后台内置浏览器': 'Đã đóng mọi trình duyệt tích hợp chạy nền',
+    '正在使用镜像源直链下载，浏览器镜像源：{a}，驱动镜像源：{b}': 'Đang tải trực tiếp từ nguồn mirror, mirror trình duyệt: {a}, mirror driver: {b}',
+    '镜像源直链准备 {a} 驱动失败（{b}），将回退到官方源重试...': 'Chuẩn bị driver {a} từ mirror thất bại ({b}), sẽ quay về nguồn chính thức để thử lại...',
+    '镜像源直链下载失败（{a}），将回退到官方源重试...': 'Tải trực tiếp từ mirror thất bại ({a}), sẽ quay về nguồn chính thức để thử lại...',
+    '首次源码运行正在编译 macOS 内置 WebKit 浏览器组件...': 'Lần đầu chạy từ mã nguồn, đang biên dịch thành phần trình duyệt WebKit có sẵn của macOS...',
+    '当前平台暂不支持应用内自动更新，已改为打开官网下载页: {a}': 'Nền tảng hiện tại chưa hỗ trợ tự cập nhật trong app, đã chuyển sang mở trang tải của trang chủ: {a}',
+    'Mirror酱 发现新版本 (macOS): {a}': 'Mirror酱 phát hiện bản mới (macOS): {a}',
+    'GitHub 发现新版本 (macOS): {a}': 'GitHub phát hiện bản mới (macOS): {a}',
+    'GitHub 发现新版本 {a}，但当前发布暂未包含兼容的 macOS 安装包': 'GitHub phát hiện bản mới {a}, nhưng bản phát hành này chưa có gói cài macOS tương thích',
+    '当前平台暂不支持自动更新，请前往官网 {a} 下载最新版本': 'Nền tảng hiện tại chưa hỗ trợ tự cập nhật, hãy lên trang chủ {a} tải bản mới nhất',
+    '启动 macOS 更新安装器，程序即将退出并替换为新版本': 'Khởi động trình cài bản cập nhật macOS, chương trình sắp thoát và được thay bằng bản mới',
 }
 
 _FIELD = re.compile(r"\{(\w+)\}")

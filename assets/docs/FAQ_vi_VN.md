@@ -14,7 +14,7 @@ Nếu bạn mua và điền CDK, khi cập nhật sẽ không phải vật lộn
 
 Đồng thời CDK cũng dùng được cho các dự án khác có tích hợp Mirror酱, ví dụ MAA.
 
-[Tải lần đầu có thể bấm vào đây để tải tốc độ cao qua Mirror酱](https://mirrorchyan.com/zh/download?rid=March7thAssistant&os=&arch=&channel=stable&source=m7a-faq)
+[Tải lần đầu có thể bấm vào đây để tải tốc độ cao qua Mirror酱](https://mirrorchyan.com/zh/download?rid=March7thAssistant&os=&arch=&channel=stable&source=m7a-faq), gói cài macOS thì vào [trang tải macOS của Mirror酱](https://mirrorchyan.com/zh/download?rid=March7thAssistant&os=darwin&arch=arm64&channel=stable&source=m7a-faq)
 
 ### Q: Có dùng trợ lý trên điện thoại được không?
 
@@ -33,6 +33,39 @@ Windows Defender: `Virus & threat protection` (Bảo vệ khỏi virus và mối
 (Lưu ý: có thể còn cần vào `App & browser control` (Kiểm soát ứng dụng và trình duyệt) → `Smart App Control settings` (Cài đặt Kiểm soát ứng dụng thông minh) → chuyển sang `Off` (Tắt))
 
 Phần mềm bảo mật Huorong: `Giao diện chính` → `Menu góc trên bên phải` → `Vùng tin cậy`, có thể tham khảo hình minh họa trong [hướng dẫn](https://cs.xunyou.com/html/282/15252.shtml)
+
+### Q: macOS lần đầu mở báo "Không thể xác minh nhà phát triển" hoặc "Đã bị hỏng, không thể mở" thì làm sao?
+
+A: Dự án là phần mềm miễn phí mã nguồn mở, không mua tài khoản nhà phát triển Apple nên chưa được Apple công chứng. Sau khi tải gói cài qua trình duyệt và kéo vào "Applications", macOS gắn nhãn cách ly tải về (`com.apple.quarantine`), lần đầu mở có thể gặp hai thông báo:
+
+- **"Không thể xác minh nhà phát triển" / "Apple không thể kiểm tra phần mềm độc hại"**: chặn bảo mật thông thường với ứng dụng mã nguồn mở chưa công chứng.
+- **"Đã bị hỏng, không thể mở"**: có thể do cách ly ứng dụng chưa công chứng, cũng có thể do gói cài **tải chưa đủ hoặc nguồn bất thường** nên hỏng thật. **Hãy xác nhận gói cài từ [GitHub Releases](https://github.com/moesnow/March7thAssistant/releases/latest) chính thức hoặc Mirror酱 (chạy `shasum -a 256 ~/Downloads/March7thAssistant_full_macos_arm64.dmg` trong Terminal rồi so với mã SHA-256 ghi cạnh file trên trang phát hành, hoặc tải lại)**, xác nhận nguồn và tính toàn vẹn rồi mới cho phép riêng ứng dụng.
+
+Hãy chắc đã kéo "三月七小助手" (tên file thật trên hệ thống không phải tiếng Trung và trong Terminal là `March7th Assistant.app`) vào thư mục "Applications", rồi chọn một trong hai cách:
+
+1. **Cách 1 (khuyên dùng: xác minh nguồn rồi xóa nhãn cách ly của riêng ứng dụng)**: không cần mật khẩu quản trị. Nhấn `Command + Space` mở "Terminal", dán và chạy lệnh dưới đây (đường dẫn phải giữ tên tiếng Anh `March7th Assistant.app`), không báo lỗi thì mở lại "三月七小助手" (nếu vẫn báo hỏng, hãy tải lại và đối chiếu SHA-256):
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/March7th Assistant.app"
+```
+
+2. **Cách 2 (cho phép bằng giao diện, chỉ hợp khi báo "Không thể xác minh nhà phát triển")**: bấm "Xong" đóng thông báo. Mở "System Settings" → "Privacy & Security", kéo xuống tìm "三月七小助手" bị chặn (hệ thống không phải tiếng Trung hiện `March7th Assistant`), bấm "Open Anyway", nhập mật khẩu máy để xác nhận. Không thấy nút "Open Anyway" thì xác nhận nguồn và file đầy đủ rồi dùng cách 1.
+
+Lưu ý: chỉ cần xóa thuộc tính cách ly của riêng ứng dụng này, đừng tắt Gatekeeper của cả hệ thống hay tắt System Integrity Protection (SIP). Sau lần cho phép đầu, các lần nâng cấp bằng tự cập nhật trong trợ lý không cần xóa nhãn cách ly nữa; nếu tự tải DMG cài đè mà lại bị chặn, xác nhận file đầy đủ rồi chạy lại lệnh `xattr` ở trên. Nếu báo hệ thống quá cũ hoặc không chạy được trên Mac này, hãy xác nhận máy là Apple Silicon (chip dòng M) và hệ thống là macOS 15 trở lên.
+
+### Q: Bản cài macOS cập nhật thế nào? Dữ liệu và nhật ký lưu ở đâu? Nâng cấp có mất dữ liệu không?
+
+A: Bản cài macOS (hệ thống tiếng Trung hiện "三月七小助手", đường dẫn thật là `/Applications/March7th Assistant.app`) hỗ trợ tự cập nhật trong app qua **GitHub** hoặc **Mirror酱**: khi có bản mới bấm "Cập nhật ngay", chương trình tự tải và kiểm tra tính toàn vẹn của gói cài, thoát rồi thay `.app` tại chỗ và mở bản mới (nếu ứng dụng ở thư mục cần quyền quản trị, sẽ hiện hộp cấp quyền của macOS). Cũng có thể tự tải `.dmg` mới, đóng trợ lý rồi kéo vào "Applications" chọn "Replace".
+
+Cấu hình, lịch sử chạy, lịch sử Warp, nhật ký và các dữ liệu người dùng khác đều lưu tại:
+
+```text
+~/Library/Application Support/March7thAssistant/userdata
+```
+
+Vì dữ liệu người dùng tách khỏi gói ứng dụng, dù tự cập nhật trong app hay kéo vào cài đè thủ công cũng không mất cài đặt và bản ghi nào. Lưu ý: vì ứng dụng dùng chữ ký Ad-hoc miễn phí, sau khi nâng cấp nếu dùng chế độ PlayCover mà thấy quyền Trợ năng hoặc Ghi màn hình mất hiệu lực, hãy mở "System Settings" → "Privacy & Security" và tick lại một lần.
+
+Trong Finder, `~/Library` mặc định bị ẩn, bình thường không cần tự tìm thư mục: mở "Cài đặt → Dữ liệu và sao lưu" của trợ lý, bấm "Mở thư mục" bên phải "Thư mục dữ liệu" là tới; xem nhật ký chạy thì ở trang "Chạy" bấm "Mở thư mục nhật ký". Mac Apple Silicon chơi game đám mây mặc định dùng "Có sẵn trong hệ thống (WebKit)", không cần tải thêm trình duyệt; nếu đổi sang trình duyệt tích hợp/Chrome/Edge hoặc công cụ ADB, các thành phần liên quan lưu ở thư mục `WebBrowser` và `PlatformTools` cùng cấp. Nếu chạy trợ lý từ mã nguồn, dữ liệu vẫn lưu ở `userdata` trong thư mục repo.
 
 ### Q: Sau khi bật bộ lọc, hiển thị FPS hoặc phần mềm đo hiệu năng, sao luôn nhận diện thất bại / báo chuyển giao diện thất bại?
 

@@ -2,6 +2,8 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Dịch phần mới của bản gốc: bản macOS chính thức (gói .dmg, tự cập nhật, WebKit cho game đám mây) — 60 câu giao diện, 14 dòng log, tài liệu Hướng dẫn/Câu hỏi thường gặp/Tài liệu chi tiết/Trợ lý AI/Chạy nền/PlayCover
+- Sửa script đồng bộ: bản gốc đổi code kiểm tra cập nhật Mirror酱 làm đồng bộ dừng
 - Dịch phần mới của bản gốc: báo cáo sự cố/file phản hồi, lưu cài đặt (Android), cấu hình tài khoản, khôi phục cài đặt hiển thị; tài liệu Phân thân màn hình hỗ trợ nhiều tài khoản
 - Máy tính: cửa sổ «Nhật ký nhiệm vụ» nổi trên game cũng hiện tiếng Việt
 - Android: dịch 20 câu mới và 7 câu bản gốc đã đổi (đăng nhập/xác minh, đưa game về màn hình ảo, giữ màn hình sáng…), ngày tháng ở trang Phản hồi, 3 dòng log app

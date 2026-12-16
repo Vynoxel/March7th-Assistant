@@ -6,7 +6,7 @@ Cách chạy PlayCover cho phép chạy thẳng Honkai: Star Rail bản iOS trê
 
 ## Điều kiện sử dụng
 
-- **Mac chip Apple Silicon**. macOS hiện chưa có gói cài đóng sẵn, hãy chạy trợ lý bằng Python 3.12–3.14 theo mục "Chạy từ mã nguồn" trong [README dự án](/README.md).
+- **Mac chip Apple Silicon (macOS 15 trở lên)**: tải thẳng gói cài `March7thAssistant_full_macos_arm64.dmg` ở [Releases](https://github.com/moesnow/March7thAssistant/releases/latest) là dùng được, không cần cài Python (lần đầu mở gặp cảnh báo chưa công chứng thì xem [Hướng dẫn sử dụng](/assets/docs/Tutorial_vi_VN.md#macos)). Gói này là của bản gốc, giao diện chưa có tiếng Việt. Nếu hệ thống thấp hơn macOS 15 hoặc muốn tự gỡ lỗi, vẫn có thể chạy từ mã nguồn bằng Python 3.12–3.14 theo [README dự án](/README.md).
 - **PlayCover có giao diện MaaTools**: hãy cài nhánh [hguandl/PlayCover](https://github.com/hguandl/PlayCover/releases). PlayCover bản gốc chính thức không có giao diện MaaTools nên không dùng được.
 - **Honkai: Star Rail bản iOS**: PlayCover cần gói cài `.ipa` đã giải mã, không chạy thẳng được gói gốc từ App Store. Hãy tự chuẩn bị file `.ipa` đã giải mã của máy chủ tương ứng (máy chủ Trung Quốc hoặc quốc tế, máy chủ quốc tế chưa được kiểm tra kỹ trên máy thật) rồi kéo vào PlayCover để cài; đặt ngôn ngữ trong game là Tiếng Trung giản thể, và tự mở, đăng nhập vào game một lần. Khi game cập nhật bản lớn, cần tự lấy bản `.ipa` giải mã mới rồi kéo vào PlayCover để cài đè.
 - **Cài đặt game trong PlayCover**: trong PlayCover, nhấp chuột phải vào game, mở cài đặt game, bật MaaTools, đặt độ phân giải 1280×720 (bắt buộc 16:9) và tắt ánh xạ phím. Sau khi bật MaaTools hoặc đổi cổng, cần thoát hẳn rồi mở lại game mới có hiệu lực.
@@ -19,7 +19,10 @@ Cách chạy PlayCover cho phép chạy thẳng Honkai: Star Rail bản iOS trê
 
 Đường dẫn game và cổng đều không cần tự điền. Trợ lý tự chọn bản Honkai: Star Rail đang chạy; khi không bản nào chạy, sẽ dùng client duy nhất được cài trong PlayCover và tự mở nó ở chế độ nền khi bắt đầu nhiệm vụ. Cổng MaaTools được đọc thẳng từ cài đặt game mà PlayCover lưu, đọc không được thì kết nối theo cổng mặc định `1717`. Nếu cài cả bản máy chủ Trung Quốc lẫn bản quốc tế, hãy chỉ mở bản muốn chạy trước khi chạy nhiệm vụ.
 
-Nếu quen dùng dòng lệnh, có thể ghi thẳng `control_backend: playcover` vào `userdata/config.yaml`, rồi chạy `python main.py` (khi dùng `uv` thì là `uv run python main.py`).
+Nếu quen dùng dòng lệnh, có thể ghi thẳng `control_backend: playcover` vào file cấu hình rồi chạy:
+
+- **Dùng gói cài**: file cấu hình ở `~/Library/Application Support/March7thAssistant/userdata/config.yaml`, chạy `"/Applications/March7th Assistant.app/Contents/MacOS/m7a"` trong Terminal (Chạy toàn bộ, dùng `-h` để xem mọi lệnh con).
+- **Chạy từ mã nguồn**: file cấu hình ở `userdata/config.yaml` trong thư mục repo, chạy `python main.py` (khi dùng `uv` thì là `uv run python main.py`).
 
 ## Giới hạn khi chạy
 

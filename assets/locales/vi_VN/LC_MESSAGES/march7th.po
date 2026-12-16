@@ -15367,196 +15367,231 @@ msgstr ""
 
 #: app/tools/agent_prompt.py:47
 msgid "命令行入口：{cli_path}，数据目录：{data_dir}"
-msgstr ""
+msgstr "Lối vào dòng lệnh: {cli_path}, thư mục dữ liệu: {data_dir}"
 
 #: app/card/messagebox_custom.py:610
 msgid "下载最新 macOS 安装包（.dmg），打开后拖入「应用程序」替换原应用即可，现有设置和数据不会丢失"
 msgstr ""
+"Tải gói cài macOS mới nhất (.dmg), mở ra rồi kéo vào «Applications» để thay "
+"ứng dụng cũ, cài đặt và dữ liệu hiện có không bị mất"
 
 #: app/card/messagebox_custom.py:612
 msgid "当前平台暂不支持自动更新，请前往官网下载最新版本"
 msgstr ""
+"Nền tảng hiện tại chưa hỗ trợ tự cập nhật, hãy lên trang chủ tải bản mới "
+"nhất"
 
 #: app/card/messagebox_custom.py:616
 msgid "前往官网"
-msgstr ""
+msgstr "Mở trang chủ"
 
 #: app/card/messagebox_custom.py:618
 msgid "前往官网下载新版"
-msgstr ""
+msgstr "Lên trang chủ tải bản mới"
 
 #: app/card/messagebox_custom.py:619
 msgid "前往下载"
-msgstr ""
+msgstr "Đi tải"
 
 #: app/card/messagebox_custom.py:620
 msgid "前往发布页下载新版"
-msgstr ""
+msgstr "Lên trang phát hành tải bản mới"
 
 #: app/card/messagebox_custom.py:623
 msgid "前往查看"
-msgstr ""
+msgstr "Đi xem"
 
 #: app/card/messagebox_custom.py:624
 msgid "查看版本发布页"
-msgstr ""
+msgstr "Xem trang phát hành"
 
 #: app/card/messagebox_custom.py:622
 msgid "当前新版本暂未提供兼容的 macOS 安装包，请前往发布页查看更新详情"
 msgstr ""
+"Bản mới hiện chưa có gói cài macOS tương thích, hãy lên trang phát hành xem "
+"chi tiết cập nhật"
 
 #: app/card/messagebox_custom.py:627
 msgid "当前平台暂不支持自动更新，请前往发布页查看最新版本"
 msgstr ""
+"Nền tảng hiện tại chưa hỗ trợ tự cập nhật, hãy lên trang phát hành xem bản "
+"mới nhất"
 
 #: app/card/messagebox_custom.py:633
 msgid "发现新版本，请前往发布页查看安装包"
-msgstr ""
+msgstr "Có bản mới, hãy lên trang phát hành xem gói cài"
 
 #: app/card/messagebox_custom.py:635
 msgid "发现新版本，请前往官网查看安装包"
-msgstr ""
+msgstr "Có bản mới, hãy lên trang chủ xem gói cài"
 
 msgid "Mirror酱 暂未提供当前平台或通道的更新包"
-msgstr ""
+msgstr "Mirror酱 chưa có gói cập nhật cho nền tảng hoặc kênh hiện tại"
 
 msgid "Mirror酱 更新通道参数不受支持"
-msgstr ""
+msgstr "Mirror酱 không hỗ trợ tham số kênh cập nhật"
 
 msgid "Mirror酱 未返回下载地址，请检查 CDK 是否有效"
-msgstr ""
+msgstr "Mirror酱 không trả về địa chỉ tải, hãy kiểm tra CDK còn hiệu lực không"
 
 msgid "Mirror酱 架构参数不受支持"
-msgstr ""
+msgstr "Mirror酱 không hỗ trợ tham số kiến trúc"
 
 msgid "Mirror酱 用户可以通过 CDK 高速下载并更新"
-msgstr ""
+msgstr "Người dùng Mirror酱 có thể tải và cập nhật tốc độ cao bằng CDK"
 
 msgid "Mirror酱 系统参数不受支持"
-msgstr ""
+msgstr "Mirror酱 không hỗ trợ tham số hệ điều hành"
 
 msgid "Mirror酱 返回了不受支持的 macOS 更新包类型"
-msgstr ""
+msgstr "Mirror酱 trả về loại gói cập nhật macOS không được hỗ trợ"
 
 msgid "下载的 macOS 安装包不存在"
-msgstr ""
+msgstr "Gói cài macOS đã tải không tồn tại"
 
 msgid "下载的 macOS 安装包不完整或已损坏，请重试"
-msgstr ""
+msgstr "Gói cài macOS đã tải chưa đầy đủ hoặc bị hỏng, hãy thử lại"
 
 msgid "下载的文件不是有效的 macOS 磁盘映像（.dmg），请重试或切换更新源"
 msgstr ""
+"File đã tải không phải ảnh đĩa macOS (.dmg) hợp lệ, hãy thử lại hoặc đổi "
+"nguồn cập nhật"
 
 msgid "为防止异常降级，已拒绝从 {current} 降级安装到 {target}"
-msgstr ""
+msgstr "Để tránh hạ cấp bất thường, đã từ chối hạ từ {current} xuống {target}"
 
 msgid "安装包中未找到有效的三月七小助手应用包（.app）"
 msgstr ""
+"Không tìm thấy gói ứng dụng Trợ lý March 7th (.app) hợp lệ trong gói cài"
 
 msgid "安装包版本（{actual}）与目标版本（{expected}）不一致，已中止安装"
 msgstr ""
+"Phiên bản gói cài ({actual}) khác phiên bản đích ({expected}), đã dừng cài "
+"đặt"
 
 msgid "已有更新任务正在进行中，请稍候"
-msgstr ""
+msgstr "Đang có một lần cập nhật chạy, vui lòng đợi"
 
 msgid "当前 Mirror酱 CDK 不支持实际下载，请使用正式 CDK"
-msgstr ""
+msgstr "CDK Mirror酱 hiện tại không tải thật được, hãy dùng CDK chính thức"
 
 msgid "当前应用位于只读磁盘映像或只读目录，请先拖入「应用程序」文件夹后再自动更新"
 msgstr ""
+"Ứng dụng đang nằm trong ảnh đĩa hoặc thư mục chỉ đọc, hãy kéo vào thư mục "
+"«Applications» trước rồi mới tự cập nhật"
 
 msgid "当前应用正在系统临时隔离路径运行，请先将其移入「应用程序」文件夹后再自动更新"
 msgstr ""
+"Ứng dụng đang chạy ở đường dẫn cách ly tạm của hệ thống, hãy chuyển vào thư "
+"mục «Applications» trước rồi mới tự cập nhật"
 
 msgid "当前新版本暂未提供兼容的 macOS 安装包"
-msgstr ""
+msgstr "Bản mới hiện chưa có gói cài macOS tương thích"
 
 msgid "当前未以 macOS 应用包（.app）方式运行，无法执行自动更新"
 msgstr ""
+"Hiện không chạy dưới dạng gói ứng dụng macOS (.app), không tự cập nhật được"
 
 msgid "当前账户对 {path} 缺少写入权限，请在图形界面中进行更新（按提示授权），或将应用移入用户「应用程序」目录后重试"
 msgstr ""
+"Tài khoản hiện tại không có quyền ghi vào {path}, hãy cập nhật trong giao "
+"diện đồ họa (cấp quyền theo hướng dẫn), hoặc chuyển ứng dụng vào thư mục "
+"«Applications» của người dùng rồi thử lại"
 
 msgid "挂载目录无效，无法定位新版本应用"
-msgstr ""
+msgstr "Thư mục gắn kết không hợp lệ, không tìm được ứng dụng bản mới"
 
 msgid "新版本应用 Info.plist 无法解析"
-msgstr ""
+msgstr "Không phân tích được Info.plist của ứng dụng bản mới"
 
 msgid "新版本应用包含越界链接：{path}"
-msgstr ""
+msgstr "Ứng dụng bản mới có liên kết vượt ra ngoài: {path}"
 
 msgid "新版本应用可执行文件缺少执行权限：{path}"
-msgstr ""
+msgstr "File chạy của ứng dụng bản mới thiếu quyền thực thi: {path}"
 
 msgid "新版本应用架构与当前 Apple Silicon（arm64）不兼容，已中止安装"
 msgstr ""
+"Kiến trúc của ứng dụng bản mới không tương thích với Apple Silicon (arm64) "
+"hiện tại, đã dừng cài đặt"
 
 msgid "新版本应用标识不匹配（期望 {expected}，实际 {actual}），已中止安装"
 msgstr ""
+"Mã định danh ứng dụng bản mới không khớp (mong đợi {expected}, thực tế "
+"{actual}), đã dừng cài đặt"
 
 msgid "新版本应用的版本号格式无效：{version}"
-msgstr ""
+msgstr "Số phiên bản của ứng dụng bản mới sai định dạng: {version}"
 
 msgid "新版本应用签名校验未通过，安装包可能已损坏，已中止安装"
 msgstr ""
+"Ứng dụng bản mới không qua kiểm tra chữ ký, gói cài có thể đã hỏng, đã dừng "
+"cài đặt"
 
 msgid "新版本应用缺少 Info.plist，已中止安装"
-msgstr ""
+msgstr "Ứng dụng bản mới thiếu Info.plist, đã dừng cài đặt"
 
 msgid "新版本应用缺少必要组件：{path}"
-msgstr ""
+msgstr "Ứng dụng bản mới thiếu thành phần cần thiết: {path}"
 
 msgid "新版本应用缺少版本标识文件，已中止安装"
-msgstr ""
+msgstr "Ứng dụng bản mới thiếu file nhận dạng phiên bản, đã dừng cài đặt"
 
 msgid "新版本要求 macOS {required} 及以上，当前系统为 macOS {current}，已中止安装"
 msgstr ""
+"Bản mới yêu cầu macOS {required} trở lên, hệ thống hiện là macOS {current}, "
+"đã dừng cài đặt"
 
 msgid "无法挂载 macOS 安装包（.dmg），文件可能已损坏"
-msgstr ""
+msgstr "Không gắn kết được gói cài macOS (.dmg), file có thể đã hỏng"
 
 msgid "无法读取 macOS 安装包"
-msgstr ""
+msgstr "Không đọc được gói cài macOS"
 
 msgid "无法读取安装包内容"
-msgstr ""
+msgstr "Không đọc được nội dung gói cài"
 
 msgid "暂存的新版本应用包不存在，请重新下载更新"
-msgstr ""
+msgstr "Gói ứng dụng bản mới tạm lưu không tồn tại, hãy tải lại bản cập nhật"
 
 msgid "暂存的新版本应用包无效"
-msgstr ""
+msgstr "Gói ứng dụng bản mới tạm lưu không hợp lệ"
 
 msgid "未找到已暂存的新版本应用包"
-msgstr ""
+msgstr "Không tìm thấy gói ứng dụng bản mới đã tạm lưu"
 
 msgid "未找到有效的 macOS 应用包路径，无法执行自动更新"
 msgstr ""
+"Không tìm thấy đường dẫn gói ứng dụng macOS hợp lệ, không tự cập nhật được"
 
 msgid "正在挂载并解压 macOS 安装包..."
-msgstr ""
+msgstr "Đang gắn kết và giải nén gói cài macOS..."
 
 msgid "正在校验新版本应用完整性..."
-msgstr ""
+msgstr "Đang kiểm tra tính toàn vẹn của ứng dụng bản mới..."
 
 msgid "正在检查更新环境..."
-msgstr ""
+msgstr "Đang kiểm tra môi trường cập nhật..."
 
 msgid "解压 macOS 安装包失败，请检查磁盘空间后重试"
 msgstr ""
+"Giải nén gói cài macOS thất bại, hãy kiểm tra dung lượng ổ đĩa rồi thử lại"
 
 msgid "该渠道暂未提供当前平台安装包，请稍后重试"
-msgstr ""
+msgstr "Kênh này chưa có gói cài cho nền tảng hiện tại, vui lòng thử lại sau"
 
 msgid "系统内置（WebKit）"
-msgstr ""
+msgstr "Có sẵn trong hệ thống (WebKit)"
 
 msgid "macOS 推荐使用“系统内置（WebKit）”，免下载且支持无窗口后台运行"
 msgstr ""
+"Trên macOS nên dùng \"Có sẵn trong hệ thống (WebKit)\", không cần tải và hỗ "
+"trợ chạy nền không cửa sổ"
 
 msgid "推荐选择系统内置（WebKit），无需额外下载；集成浏览器会在首次运行时自动下载"
 msgstr ""
+"Nên chọn Có sẵn trong hệ thống (WebKit), không cần tải thêm; trình duyệt "
+"tích hợp sẽ tự tải ở lần chạy đầu"
 
 #~ msgid "上次没发完，这次会接着发同样的内容。"
 #~ msgstr "Lần trước chưa gửi xong, lần này sẽ gửi tiếp nội dung y như vậy."

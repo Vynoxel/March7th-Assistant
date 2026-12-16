@@ -14,9 +14,9 @@ Gửi câu dưới đây cho trợ lý AI:
 Hãy giúp tôi cài Trợ lý March 7th (March7thAssistant), hướng dẫn xem tại https://m7a.top/assets/agent/skills/march7th-assistant/SKILL.md
 ```
 
-Trợ lý AI sẽ tải bản chính thức mới nhất từ GitHub, đối chiếu SHA-256 chính thức rồi giải nén vào một thư mục mới (mặc định `~\Games\March7thAssistant`), không ghi đè hay xóa bản cài có sẵn.
+Trợ lý AI sẽ tải bản chính thức mới nhất từ GitHub, đối chiếu SHA-256 chính thức rồi giải nén vào một thư mục mới (mặc định `~\Games\March7thAssistant`); trên Mac sẽ cài "三月七小助手" vào "Applications". Nó không ghi đè hay xóa bản cài có sẵn.
 
-Cài xong, hãy tự mở `March7th Launcher.exe`, đọc và xác nhận tuyên bố miễn trừ trách nhiệm, sau đó là có thể để trợ lý AI chạy nhiệm vụ.
+Cài xong, hãy tự mở `March7th Launcher.exe` (trên Mac là "三月七小助手" trong "Applications"), đọc và xác nhận tuyên bố miễn trừ trách nhiệm, sau đó là có thể để trợ lý AI chạy nhiệm vụ.
 
 ### Đã cài đặt
 
@@ -26,7 +26,7 @@ Khi khởi động trợ lý AI ngay trong thư mục cài đặt, nó sẽ đ�
 
 ### Cài Skill vào trợ lý AI
 
-Với trợ lý AI có hỗ trợ Skill (kỹ năng), có thể sao chép thư mục `assets\agent\skills\march7th-assistant` trong thư mục cài đặt vào thư mục kỹ năng cấp người dùng mà nó sẽ tải (nếu hỗ trợ `~/.agents/skills/` thì ưu tiên đặt ở đây, các thư mục khác như `~/.qwenworkcn/skills/`, `~/.claude/skills/` theo hướng dẫn của trợ lý AI bạn dùng).
+Với trợ lý AI có hỗ trợ Skill (kỹ năng), có thể sao chép thư mục `assets\agent\skills\march7th-assistant` trong thư mục cài đặt vào thư mục kỹ năng cấp người dùng mà nó sẽ tải (nếu hỗ trợ `~/.agents/skills/` thì ưu tiên đặt ở đây, các thư mục khác như `~/.qwenworkcn/skills/`, `~/.claude/skills/` theo hướng dẫn của trợ lý AI bạn dùng). Với bản cài macOS, thư mục này nằm ở `/Applications/March7th Assistant.app/Contents/Resources/assets/agent/skills/march7th-assistant`.
 
 Sau đó cứ nói "giúp tôi Tiêu thể lực", "xem sao hôm qua thất bại" là được, không cần lần nào cũng đưa hướng dẫn. Nếu trợ lý AI bạn dùng mặc định thu gọn một số kỹ năng đã cài (ví dụ Doubao Work), khi ra lệnh hãy kèm chữ "Trợ lý March 7th" để dễ kích hoạt hơn.
 
@@ -48,7 +48,7 @@ Sao chép xong thì không cần quan tâm nữa: sau khi trợ lý cập nhật
 Trợ lý AI thao tác theo hướng dẫn, những việc dưới đây luôn do chính bạn quyết định:
 
 - **Tuyên bố miễn trừ trách nhiệm**: lần đầu dùng phải do chính bạn đọc và xác nhận trên giao diện đồ họa, trợ lý AI sẽ không bấm thay, cũng không lách bằng cách sửa tệp.
-- **Quyền quản trị viên**: mặc định mỗi lần chạy nhiệm vụ sẽ hiện UAC một lần, cần bạn bấm "Yes". Muốn trợ lý AI chạy nhiệm vụ từ xa khi bạn không ở cạnh máy, có thể tự bật "Chạy không cần UAC" (xem bên dưới), trợ lý AI sẽ không bật thay bạn.
+- **Quyền quản trị viên**: mặc định mỗi lần chạy nhiệm vụ sẽ hiện UAC một lần, cần bạn bấm "Yes". Muốn trợ lý AI chạy nhiệm vụ từ xa khi bạn không ở cạnh máy, có thể tự bật "Chạy không cần UAC" (xem bên dưới), trợ lý AI sẽ không bật thay bạn. Trên macOS chạy nhiệm vụ không cần quyền quản trị, không có bước này.
 - **Thao tác sau khi xong**: khi trợ lý AI chạy nhiệm vụ, mặc định thêm `--after-finish None`, không thực hiện các thao tác như tắt máy, ngủ mà bạn đã cài, trừ khi bạn yêu cầu rõ.
 - **Thông tin nhạy cảm**: CDK Mirror酱, token gửi thông báo, tài khoản… sẽ không xuất hiện trong cuộc trò chuyện; khi cần điền, hãy nhập trên giao diện đồ họa.
 
@@ -77,6 +77,8 @@ Nó được thực hiện bằng một nhiệm vụ trong Task Scheduler tên l
 ## Lệnh dòng lệnh m7a.exe
 
 Trợ lý AI dùng `m7a.exe` trong thư mục cài đặt. Nó là cùng một chương trình với `March7th Assistant.exe`, tham số giống nhau, nhưng không cần khởi động bằng quyền quản trị viên: các lệnh tra cứu trả về ngay; khi chạy nhiệm vụ mặc định hiện UAC một lần (bật Chạy không cần UAC thì không hiện), đầu ra được chuyển thời gian thực về terminal hiện tại, kết thúc thì trả về mã thoát thật của nhiệm vụ. Bạn cũng có thể dùng nó trong script của mình.
+
+Với bản cài macOS, lối vào dòng lệnh là `"/Applications/March7th Assistant.app/Contents/MacOS/m7a"`, tham số giống nhau; chạy nhiệm vụ không cần nâng quyền, không có chạy không cần UAC, `--detach` chỉ dùng trên Windows.
 
 ```powershell
 .\m7a.exe --status                           # Trạng thái cài đặt, cấu hình và chạy (JSON)
@@ -132,7 +134,7 @@ Nghĩa là phiên bản trợ lý khá cũ, `m7a.exe` và "Sao chép câu lệnh
 
 ### Báo cần xác nhận tuyên bố miễn trừ trách nhiệm trước (mã thoát 3)
 
-Lần đầu dùng phải do chính bạn mở `March7th Launcher.exe` và xác nhận tuyên bố miễn trừ trách nhiệm, xác nhận xong mới để trợ lý AI chạy nhiệm vụ.
+Lần đầu dùng phải do chính bạn mở `March7th Launcher.exe` (trên Mac là "三月七小助手") và xác nhận tuyên bố miễn trừ trách nhiệm, xác nhận xong mới để trợ lý AI chạy nhiệm vụ.
 
 ### Cửa sổ UAC bị hủy (mã thoát 5)
 
@@ -142,4 +144,4 @@ Nếu đã bật Chạy không cần UAC mà vẫn hiện UAC hoặc trả về 
 
 ### Trợ lý AI không tìm thấy trợ lý
 
-Mỗi lần khởi động, trợ lý đều ghi vị trí cài đặt vào `%LOCALAPPDATA%\March7thAssistant\installs.json`. Nếu chưa khởi động lần nào, cứ báo thẳng thư mục cài đặt cho trợ lý AI là được.
+Mỗi lần khởi động, trợ lý đều ghi vị trí cài đặt vào `%LOCALAPPDATA%\March7thAssistant\installs.json` (macOS là `~/.local/share/March7thAssistant/installs.json`). Nếu chưa khởi động lần nào, cứ báo thẳng thư mục cài đặt cho trợ lý AI là được.
