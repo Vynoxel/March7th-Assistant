@@ -84,7 +84,7 @@ Bấm "Mở" ở `Hộp công cụ → Phân thân màn hình`, trợ lý sẽ d
 - Game dùng client cục bộ và chọn "Khởi động trực tiếp", tạm chưa hỗ trợ khởi động qua Epic, cũng không dùng Cloud Star Rail.
 - Hệ thống đã vá remote desktop nhiều người dùng (ví dụ RDPWrap) có thể không dùng được.
 
-Phân thân màn hình dùng chung phương án nhiệm vụ và trạng thái hoàn thành của tài khoản đã đăng nhập. Muốn quản lý ảnh chụp, đổi đăng nhập hoặc chạy luân phiên theo thứ tự, hãy quay về desktop chính của Windows.
+Phân thân màn hình cũng hỗ trợ quản lý nhiều tài khoản, phương án nhiệm vụ riêng, đổi đăng nhập và chạy luân phiên theo thứ tự; đăng xuất phân thân thì thay đổi được đồng bộ về desktop chính.
 
 ## Desktop nhiều người dùng cục bộ qua Remote (không khuyên dùng)
 

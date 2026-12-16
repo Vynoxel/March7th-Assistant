@@ -536,7 +536,7 @@
     <string name="feedback_where">Nếu không báo cáo được, có thể «Lưu vào điện thoại» trước, rồi tải lên GitHub Issues.</string>
     <string name="feedback_share_title">Gửi tệp phản hồi</string>
     <string name="feedback_saved">Đã lưu tệp phản hồi</string>
-    <string name="feedback_failed">Đóng gói thất bại, vui lòng thử lại sau</string>
+    <string name="feedback_failed">Không chia sẻ được file phản hồi, vui lòng thử lại sau hoặc lưu vào điện thoại trước.</string>
     <string name="report_problem">Báo cáo sự cố</string>
     <string name="feedback_old_logs">Nhật ký này từ phiên bản cũ, không thể báo cáo một chạm. Hãy dùng «Lưu vào điện thoại» bên dưới để lưu, rồi tải lên GitHub Issues.</string>
     <string name="feedback_note">Mô tả thêm (không bắt buộc)</string>
@@ -864,4 +864,18 @@
     <string name="error_manual_action_title">Cửa sổ game cần xử lý thủ công</string>
     <string name="error_manual_action_advice">Hãy mở game, kiểm tra và xử lý thông báo trên màn hình, rồi quay lại trợ lý bắt đầu lại.</string>
     <string name="update_download_cancelled">Đã hủy tải.</string>
+    <string name="feedback_frames_loading">Đang đọc hình ảnh game…</string>
+    <string name="feedback_frames_unavailable">Ảnh chụp không dùng được, file phản hồi sẽ không kèm hình ảnh game.</string>
+    <string name="feedback_frames_partial">Một số ảnh chụp không còn dùng được, khi đóng gói lại sẽ bỏ qua.</string>
+    <string name="feedback_frames_upload_limited">Có ảnh chụp không đạt yêu cầu tải lên, khi đóng gói lại để báo cáo sẽ bỏ qua. Vẫn có thể lưu ảnh vào điện thoại.</string>
+    <string name="feedback_frames_retry">Khi thử lại sẽ dùng lại báo cáo gốc còn hiệu lực, trong đó có thể có ảnh chụp không hiện ở đây. Nếu không muốn gửi ảnh, hãy tắt công tắc kèm ảnh.</string>
+    <string name="feedback_packing">Đang đóng gói file phản hồi…</string>
+    <string name="feedback_save_canceled">Đã hủy lưu file phản hồi</string>
+    <string name="feedback_saved_partial">Đã lưu file phản hồi, nhưng có ảnh chụp không kèm được.</string>
+    <string name="feedback_save_failed">Lưu file phản hồi thất bại, hãy kiểm tra bộ nhớ hoặc thử lưu chỗ khác.</string>
+    <string name="feedback_picker_failed">Không mở được cửa sổ chọn nơi lưu, vui lòng thử lại sau hoặc chọn chia sẻ.</string>
+    <string name="feedback_pack_partial">Đã đóng gói file phản hồi, nhưng có ảnh chụp không kèm được.</string>
+    <string name="feedback_code_copy_failed">Sao chép thất bại, hãy thử lại trong lịch sử báo cáo.</string>
+    <string name="settings_save_failed">Không lưu được cài đặt. Hãy chắc nhiệm vụ đã kết thúc, kiểm tra các tùy chọn rồi thử lại.</string>
+    <string name="settings_load_fallback">Không đọc được cài đặt đã lưu, đã dùng cài đặt mặc định. Hãy kiểm tra cài đặt và tùy chọn nhiệm vụ trước khi chạy.</string>
 </resources>

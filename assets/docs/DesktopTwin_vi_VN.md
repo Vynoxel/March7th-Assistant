@@ -51,7 +51,7 @@ Khi đóng thẳng cửa sổ phân thân, sẽ hỏi muốn "Đăng xuất phâ
 
 ### Trợ lý ở desktop chính
 
-Trong lúc phân thân chạy, nhiệm vụ, nhiệm vụ hẹn giờ và cài đặt đều giao cho trợ lý trong phân thân. Phía trên trợ lý ở desktop chính sẽ báo "Phân thân màn hình đang chạy", các điều khiển nhiệm vụ và cài đặt bị làm mờ, nhật ký vẫn xem được. Đăng xuất phân thân thì tự khôi phục, cài đặt đã sửa trong phân thân cũng được đồng bộ về.
+Trong lúc phân thân chạy, nhiệm vụ, nhiệm vụ hẹn giờ, cài đặt và quản lý tài khoản đều giao cho trợ lý trong phân thân. Phía trên trợ lý ở desktop chính sẽ báo "Phân thân màn hình đang chạy", các điều khiển nhiệm vụ, cài đặt và tài khoản bị làm mờ, nhật ký vẫn xem được. Đăng xuất phân thân thì tự khôi phục, cài đặt và dữ liệu tài khoản đã sửa trong phân thân cũng được đồng bộ về.
 
 - Nhiệm vụ hẹn giờ do trợ lý trong phân thân chạy đúng giờ, đăng xuất phân thân thì quay về chạy ở desktop chính.
 - Ở trang "Chạy" của trợ lý desktop chính, chọn "Lần chạy hiện tại" để xem và sao chép nhật ký phân thân theo thời gian thực. Chọn "Tất cả" để xem thông tin gỡ lỗi, ẩn cửa sổ phân thân vẫn được đồng bộ.
@@ -62,13 +62,12 @@ Trong lúc phân thân chạy, nhiệm vụ, nhiệm vụ hẹn giờ và cài �
 
 ### Trợ lý trong phân thân
 
-Trợ lý trong phân thân dùng chung một cấu hình với desktop chính, nhưng để không ảnh hưởng desktop chính, nó sẽ tự dùng các cài đặt sau, bản thân tệp cấu hình không vì vậy mà thay đổi:
+Trợ lý trong phân thân dùng chung một cấu hình và dữ liệu tài khoản với desktop chính. Tối ưu game (tạm hạ chất lượng hình ảnh, tự đổi độ phân giải và tắt Auto HDR, bật tự động chiến đấu và tốc độ x2 trước khi khởi động), tự cấu hình đường dẫn game, cập nhật game qua trình khởi chạy, cùng quản lý nhiều tài khoản, phương án riêng và luân phiên nhiều tài khoản đều có hiệu lực bình thường trong phân thân.
 
-- Chế độ thao tác cục bộ cố định là cửa sổ chính. Thao tác bàn phím, chuột trong phân thân vốn không ảnh hưởng bạn, không cần chế độ nền.
-- Dùng game cục bộ, không dùng Cloud Star Rail, không cập nhật game qua trình khởi chạy.
-- Không tạm hạ chất lượng hình ảnh, không đổi độ phân giải và Auto HDR, cũng không tự cấu hình đường dẫn game. Các thao tác này sẽ thay đổi cài đặt game dùng chung với desktop chính.
-- Không ghi đè tự động chiến đấu và tốc độ x2 trước khi khởi động game. Hai mục này cũng sẽ thay đổi cài đặt game dùng chung với desktop chính, trong phân thân sẽ được bật bù nhờ kiểm tra trong trận.
-- Kiểm tra tự động chiến đấu trong trận vẫn có hiệu lực: phát hiện chưa bật tự động chiến đấu sẽ nhấn V để bật bù, các trận như Tiêu thể lực còn bật bù tốc độ x2. Cũng có thể đặt nó mặc định bật trong game trước.
+Để không ảnh hưởng desktop chính, phân thân chỉ giữ các khác biệt sau, bản thân tệp cấu hình không vì vậy mà thay đổi:
+
+- Cách chạy cố định là client cục bộ, chế độ thao tác cố định là cửa sổ chính, không dùng Cloud Star Rail hay thiết bị Android. Thao tác bàn phím, chuột trong phân thân vốn không ảnh hưởng bạn, không cần chế độ nền.
+- Trước khi cập nhật game qua trình khởi chạy, cần đóng trình khởi chạy miHoYo đang mở ở desktop chính (kể cả ở khay hệ thống).
 - "Sau khi xong nhiệm vụ" trong phân thân chỉ có "Không" và "Thoát". Desktop chính chọn "Thoát" thì phân thân cũng sẽ đóng game trong phân thân sau khi xong nhiệm vụ. Desktop chính chọn thao tác khác thì phân thân xử lý như "Không", lựa chọn gốc của desktop chính được giữ. Tự chọn lại "Thoát" hoặc "Không" trong phân thân sẽ đồng bộ sang desktop chính.
 - Không tự kiểm tra cập nhật trợ lý, cũng không cài cập nhật được trong phân thân.
 

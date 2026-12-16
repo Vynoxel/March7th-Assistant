@@ -2217,6 +2217,19 @@ _TABLE = {
     '图片样本已存：{a}': 'Đã lưu mẫu ảnh: {a}',
     '存图片样本失败（{a}）：{b}': 'Lưu mẫu ảnh thất bại ({a}): {b}',
     '已关闭正在运行的后台浏览器': 'Đã đóng trình duyệt chạy nền đang mở',
+    # utils/temporary_graphics.py, tasks/game/starrailcontroller.py, module/game/local.py
+    '未能终止当前分身会话中的游戏进程：{a}': 'Không kết thúc được tiến trình game trong phiên phân thân hiện tại: {a}',
+    '无法记录临时分辨率备份，本次跳过修改游戏分辨率': 'Không ghi được bản sao lưu độ phân giải tạm, lần này bỏ qua đổi độ phân giải game',
+    '无法记录临时自动 HDR 备份，本次跳过修改游戏自动 HDR': 'Không ghi được bản sao lưu Auto HDR tạm, lần này bỏ qua đổi Auto HDR của game',
+    '无法确认当前游戏分辨率设置，未覆盖；原始备份保留在 {a}': 'Không xác nhận được cài đặt độ phân giải game hiện tại, không ghi đè; bản sao lưu gốc vẫn giữ ở {a}',
+    '无法确认当前自动 HDR 设置，未覆盖；原始备份保留在 {a}': 'Không xác nhận được cài đặt Auto HDR hiện tại, không ghi đè; bản sao lưu gốc vẫn giữ ở {a}',
+    '已恢复原有游戏分辨率配置': 'Đã khôi phục cấu hình độ phân giải game ban đầu',
+    '已恢复原有自动 HDR 配置': 'Đã khôi phục cấu hình Auto HDR ban đầu',
+    '显示设置已被用户修改，已保留当前设置；原始备份已归档至 {a}': 'Cài đặt hiển thị đã bị người dùng sửa, đã giữ cài đặt hiện tại; bản sao lưu gốc đã được lưu trữ tại {a}',
+    '显示设置已被其它来源修改，未覆盖；任务和游戏结束后将归档备份 {a}': 'Cài đặt hiển thị đã bị nơi khác sửa, không ghi đè; sau khi nhiệm vụ và game kết thúc sẽ lưu trữ bản sao lưu {a}',
+    '恢复上次临时显示设置失败，备份已保留：{a}': 'Khôi phục cài đặt hiển thị tạm thời lần trước thất bại, bản sao lưu vẫn giữ: {a}',
+    '恢复显示设置失败，备份已保留，将在下次启动助手时重试：{a}': 'Khôi phục cài đặt hiển thị thất bại, bản sao lưu vẫn giữ, sẽ thử lại khi mở trợ lý lần sau: {a}',
+    '显示设置已被其它来源修改，未覆盖；游戏退出后将归档备份 {a}': 'Cài đặt hiển thị đã bị nơi khác sửa, không ghi đè; sau khi game thoát sẽ lưu trữ bản sao lưu {a}',
 }
 
 _FIELD = re.compile(r"\{(\w+)\}")

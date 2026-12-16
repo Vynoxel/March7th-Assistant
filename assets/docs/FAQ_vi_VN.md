@@ -113,7 +113,7 @@ A: Phương án chung quyết định làm những nhiệm vụ nào, mỗi tài
 
 ### Q: Dòng lệnh m7a.exe và trợ lý AI có chạy nhiều tài khoản được không?
 
-A: Được. Trước tiên trên giao diện đồ họa hãy thêm tài khoản và bật công tắc theo mục "Tài khoản và luân phiên nhiều tài khoản" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#tài-khoản-và-luân-phiên-nhiều-tài-khoản), sau đó `m7a.exe main --account all` sẽ cho các tài khoản tham gia luân phiên lần lượt Chạy toàn bộ, `--account <UID hoặc tên ghi chú>` chỉ chạy một tài khoản. Dòng lệnh và trợ lý AI không thể thêm tài khoản hay bật công tắc. Nếu báo "按账号运行需要…" (chạy theo tài khoản cần…), hãy xác nhận đang chạy ở desktop chính của Windows, "Cài đặt → Cách chạy" đang chọn "Client cục bộ", và đã bật "Chạy luân phiên nhiều tài khoản".
+A: Được. Trước tiên trên giao diện đồ họa hãy thêm tài khoản và bật công tắc theo mục "Tài khoản và luân phiên nhiều tài khoản" trong [Giải thích chức năng và cài đặt](/assets/docs/Reference_vi_VN.md#tài-khoản-và-luân-phiên-nhiều-tài-khoản), sau đó `m7a.exe main --account all` sẽ cho các tài khoản tham gia luân phiên lần lượt Chạy toàn bộ, `--account <UID hoặc tên ghi chú>` chỉ chạy một tài khoản. Dòng lệnh và trợ lý AI không thể thêm tài khoản hay bật công tắc. Nếu báo "按账号运行需要…" (chạy theo tài khoản cần…), hãy xác nhận đang chạy trên Windows, "Cài đặt → Cách chạy" đang chọn "Client cục bộ", và đã bật "Chạy luân phiên nhiều tài khoản".
 
 ### Q: Sao đổi máy tính rồi lại báo phải lưu lại mật khẩu?
 

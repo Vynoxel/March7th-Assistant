@@ -293,7 +293,7 @@ Phần trăm trong JSON được lưu theo giá trị hiển thị trong game, v
 
 ## Tài khoản và luân phiên nhiều tài khoản
 
-Luân phiên nhiều tài khoản dùng được trên desktop chính của Windows, và "Cài đặt → Cách chạy" phải chọn "Client cục bộ". Cloud Star Rail, thiết bị Android, macOS và Linux vẫn chạy theo một tài khoản. Trong Phân thân màn hình có thể xem phương án và trạng thái của tài khoản hiện tại, muốn quản lý hoặc chuyển tài khoản thì phải quay về desktop chính.
+Luân phiên nhiều tài khoản dùng được trên Windows (kể cả Phân thân màn hình), và "Cài đặt → Cách chạy" phải chọn "Client cục bộ". Cloud Star Rail, thiết bị Android, macOS và Linux vẫn chạy theo một tài khoản.
 
 ### Cách chuyển tài khoản máy chủ Trung Quốc
 
