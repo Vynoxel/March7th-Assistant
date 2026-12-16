@@ -236,7 +236,7 @@ EDITS = {
     # Desktop updater: this repo's releases on GitHub (MirrorChyan serves the official build).
     "module/update/version_check.py": [
         ('GITHUB_REPO = "moesnow/March7thAssistant"', f'GITHUB_REPO = "{REPO}"'),
-        ('    if source == "MirrorChyan" and cdk:\n',
+        ('    if need_asset and source == "MirrorChyan" and cdk:\n',
          '    if False:  # Vietnamese build: MirrorChyan only has the official build\n'),
     ],
     # Vietnamese for the app's own Chinese log lines, at display time (ViAppLog.kt).
