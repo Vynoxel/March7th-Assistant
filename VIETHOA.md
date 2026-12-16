@@ -29,4 +29,4 @@ Chạy tay trên máy: `pip install polib && bash .github/sync/sync_upstream.sh`
 
 ## Phát hành
 
-`.github/workflows/android-vi.yml` build APK (bản đầy đủ và bản arm64), bản Windows và Docker image, rồi tạo release `v<bản gốc>.<n>`. Lần đồng bộ tự động chỉ ra release khi bản gốc lên số phiên bản mới; sửa phần tiếng Việt (push vào `Android/`, `assets/locales/`, `.github/CHANGELOG_VIETHOA.md`) thì ra release ngay.
+`.github/workflows/android-vi.yml` build APK (bản đầy đủ và bản arm64), bản Windows, bản macOS (.dmg, Apple Silicon) và Docker image, rồi tạo release `v<bản gốc>.<n>`. Lần đồng bộ tự động chỉ ra release khi bản gốc lên số phiên bản mới; sửa phần tiếng Việt (push vào `Android/`, `assets/locales/`, `.github/CHANGELOG_VIETHOA.md`) thì ra release ngay.

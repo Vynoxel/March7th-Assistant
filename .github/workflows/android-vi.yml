@@ -307,9 +307,74 @@ jobs:
           compression-level: 0
           if-no-files-found: error
 
-  release:
-    needs: [build, windows]
+  macos:
+    needs: build
     if: needs.build.outputs.skip != 'true'
+    runs-on: macos-15
+    timeout-minutes: 60
+    env:
+      PYTHONHASHSEED: 0
+      SOURCE_DATE_EPOCH: 315532800
+      PYTHONIOENCODING: utf-8
+      PYTHONWARNDEFAULTENCODING: "1"
+      VERSION: ${{ needs.build.outputs.version }}
+    # Same steps as upstream's 15.macos.yml (Apple Silicon DMG), with the Vietnamese version and language.
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.build.outputs.sha }}
+          submodules: "false"
+          persist-credentials: false
+
+      - name: Version and default language
+        run: |
+          printf '%s' "$VERSION" > assets/config/version.txt
+          cfg=assets/config/config.example.yaml
+          sed -i '' 's/^ui_language: auto/ui_language: vi_VN/' "$cfg"
+          grep -q '^ui_language: vi_VN' "$cfg"
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: astral-sh/setup-uv@v8.1.0
+        with:
+          version: "0.13.0"
+          python-version: "3.14.8"
+          enable-cache: true
+          cache-python: true
+          prune-cache: false
+
+      - name: Install dependencies
+        run: uv sync --group build
+
+      - name: Compile translation catalogs
+        run: uv run --no-sync python -m tools.i18n compile
+
+      - name: Prepare OCR resources
+        run: uv run --no-sync python build.py --task ocr
+
+      - name: Build and stage ADB device service
+        run: ./.github/scripts/stage-adb-service.sh
+
+      - name: Build macOS app bundle and DMG
+        run: uv run --no-sync python tools/macos/build_macos.py
+
+      - name: Verify macOS bundle
+        run: uv run --no-sync python tools/macos/verify_macos_bundle.py --dmg dist/macos/March7thAssistant_full_macos_arm64.dmg
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: macos-vi
+          path: dist/macos/March7thAssistant_full_macos_arm64.dmg
+          compression-level: 0
+          if-no-files-found: error
+
+  release:
+    needs: [build, windows, macos]
+    # A failed macOS build must not hold back the Android and Windows release.
+    if: ${{ !cancelled() && needs.build.outputs.skip != 'true' && needs.build.result == 'success' && needs.windows.result == 'success' }}
     runs-on: ubuntu-24.04
     env:
       GH_TOKEN: ${{ github.token }}
@@ -365,6 +430,8 @@ jobs:
             echo "---"
             echo "Windows: tải \`March7thAssistant_full.7z\`, giải nén (đường dẫn không dấu, không cách) rồi chạy \`March7th Launcher.exe\`."
             echo "Android: điện thoại tải \`$APK_ARM64\` (nhẹ hơn), giả lập x86 tải \`$APK\`."
+            [[ -f dist/March7thAssistant_full_macos_arm64.dmg ]] &&
+              echo "macOS (Apple Silicon, macOS 15+): tải \`March7thAssistant_full_macos_arm64.dmg\`, kéo vào Applications. Lần đầu mở bị chặn thì xem mục macOS trong Hướng dẫn sử dụng." || true
             echo
             echo "Cài lần đầu thì gỡ bản chính thức (三月七小助手) trước vì khác key ký. $sign_note"
             echo
@@ -374,7 +441,7 @@ jobs:
           gh release delete android-vi -R "$GITHUB_REPOSITORY" --yes --cleanup-tag 2>/dev/null || true  # old rolling release
           gh release create "$VERSION" -R "$GITHUB_REPOSITORY" --target "${{ needs.build.outputs.sha }}" \
             --title "March7th Assistant $VERSION (Tiếng Việt)" --notes-file "$RUNNER_TEMP/notes.md" --latest \
-            dist/March7thAssistant_full.zip dist/March7thAssistant_full.7z dist/update.7z "dist/$APK" "dist/$APK_ARM64"
+            dist/March7thAssistant_full.zip dist/March7thAssistant_full.7z dist/update.7z "dist/$APK" "dist/$APK_ARM64" $(ls dist/March7thAssistant_full_macos_arm64.dmg 2>/dev/null)
 
   # Docker image of the Vietnamese build, shown under "Packages" on the repo page.
   docker:

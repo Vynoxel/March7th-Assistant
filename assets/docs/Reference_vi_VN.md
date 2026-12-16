@@ -14,7 +14,7 @@ Lần đầu dùng hãy xem [Hướng dẫn sử dụng](/assets/docs/Tutorial_v
 | Docker | ❌ | ✅ | ❌ |
 | Android | ❌ | ✅ (Termux) | ✅ (bản Android) |
 
-Windows và macOS (Apple Silicon, macOS 15 trở lên) đều có gói cài dùng ngay, cách tải và mở lần đầu xem [Hướng dẫn sử dụng](/assets/docs/Tutorial_vi_VN.md#tải-về-và-mở) (bản Việt hóa hiện chỉ có Windows và Android; gói macOS là của bản gốc); người dùng Mac Intel và Linux có thể chạy từ mã nguồn hoặc [triển khai bằng Docker](/assets/docs/Docker_vi_VN.md).
+Windows và macOS (Apple Silicon, macOS 15 trở lên) đều có gói cài dùng ngay, cách tải và mở lần đầu xem [Hướng dẫn sử dụng](/assets/docs/Tutorial_vi_VN.md#tải-về-và-mở); người dùng Mac Intel và Linux có thể chạy từ mã nguồn hoặc [triển khai bằng Docker](/assets/docs/Docker_vi_VN.md).
 
 **Client cục bộ** chỉ hỗ trợ Windows, bắt buộc dùng client bản PC, chạy game ở chế độ cửa sổ độ phân giải 1920×1080, không dùng được chế độ cửa sổ thì mới chọn toàn màn hình. Ngôn ngữ trong game bắt buộc là Tiếng Trung giản thể. Hãy tắt các phần mềm có thể che hoặc thay đổi hình ảnh như HUD đo FPS, MSI Afterburner, phần mềm hỗ trợ game, HDR, bộ lọc game của card NVIDIA.
 

@@ -79,6 +79,8 @@ Chi tiết xem phần cài đặt trong giao diện hoặc [file cấu hình](..
 
 **Windows (giao diện Tiếng Việt):** tải `March7thAssistant_full.7z` (hoặc `.zip`) ở [bản phát hành mới nhất của repo này](https://github.com/Vynoxel/March7th-Assistant/releases/latest), giải nén rồi bấm đúp `March7th Launcher.exe` có biểu tượng March 7th để mở giao diện. Giao diện mặc định là Tiếng Việt, và mục cập nhật trong app tải bản mới từ repo này.
 
+**macOS (giao diện Tiếng Việt, Mac chip Apple Silicon, macOS 15 trở lên):** tải `March7thAssistant_full_macos_arm64.dmg` ở [bản phát hành mới nhất của repo này](https://github.com/Vynoxel/March7th-Assistant/releases/latest), mở ra rồi kéo vào «Applications». Ứng dụng chưa được Apple công chứng, lần đầu mở bị chặn thì làm theo mục macOS trong [Hướng dẫn sử dụng](../assets/docs/Tutorial_vi_VN.md#macos).
+
 **Docker (giao diện Tiếng Việt):** `docker pull ghcr.io/vynoxel/march7th-assistant:latest`, cách dùng xem [Hướng dẫn Docker](../assets/docs/Docker_vi_VN.md) và thay tên image `ghcr.io/moesnow/march7thassistant` bằng image trên.
 
 ## Điều khiển bằng trợ lý AI

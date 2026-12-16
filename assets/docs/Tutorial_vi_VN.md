@@ -43,11 +43,9 @@ Thường không cần tự chỉnh độ phân giải: khi bật tự động �
 
 ### macOS
 
-> Lưu ý bản Việt hóa: repo này hiện chỉ build bản Windows và Android. Gói `.dmg` cho macOS là của bản gốc, giao diện chưa có tiếng Việt.
-
 Gói cài hiện hỗ trợ **Mac chip Apple Silicon (dòng M)**, yêu cầu **macOS 15 trở lên** (Mac chip Intel hãy chạy từ mã nguồn theo hướng dẫn ở trang chủ dự án).
 
-1. Mở [trang tải về](https://github.com/moesnow/March7thAssistant/releases/latest), cuộn xuống cuối, tải `March7thAssistant_full_macos_arm64.dmg`.
+1. Mở [trang tải về bản Việt hóa](https://github.com/Vynoxel/March7th-Assistant/releases/latest), tải `March7thAssistant_full_macos_arm64.dmg`.
 2. Nhấp đúp mở file `.dmg` vừa tải, kéo "三月七小助手" (tên file thật trên hệ thống không phải tiếng Trung và trong Terminal là `March7th Assistant.app`) vào thư mục "Applications" bên phải.
 3. Trong "Applications", nhấp đúp mở "三月七小助手". Lần đầu mở sẽ hiện "Tuyên bố miễn trừ trách nhiệm", đọc xong thì bấm đồng ý.
 
@@ -219,7 +217,7 @@ Khi tạm thời không báo cáo được (ví dụ mạng kém), bấm "Xuất
 ## Cập nhật
 
 - **Windows**: khi có phiên bản mới sẽ hiện thông báo, bấm tải về là được. Cũng có thể bấm "Kiểm tra cập nhật" ở "Cài đặt → Giới thiệu", hoặc nhấp đúp `March7th Updater.exe` trong thư mục. Muốn cập nhật thủ công, tải gói đầy đủ mới, giải nén rồi chép đè toàn bộ tệp vào thư mục cũ; cài đặt của bạn được lưu trong `userdata` ở thư mục đó, chép đè để cập nhật sẽ không mất.
-- **macOS**: hỗ trợ tự cập nhật trong app qua **GitHub** hoặc **Mirror酱**: khi có thông báo, bấm "Cập nhật ngay", chương trình tự tải và kiểm tra `.dmg` mới, thoát rồi thay `.app` tại chỗ và mở bản mới. Cũng có thể tự tải `March7thAssistant_full_macos_arm64.dmg` mới ở [trang tải về](https://github.com/moesnow/March7thAssistant/releases/latest), đóng trợ lý rồi kéo vào "Applications" chọn "Replace". Dữ liệu người dùng nằm ở `~/Library/Application Support/March7thAssistant/userdata`, tự cập nhật hay cài đè thủ công đều không mất cài đặt và bản ghi.
+- **macOS**: hỗ trợ tự cập nhật trong app qua **GitHub** hoặc **Mirror酱**: khi có thông báo, bấm "Cập nhật ngay", chương trình tự tải và kiểm tra `.dmg` mới, thoát rồi thay `.app` tại chỗ và mở bản mới. Cũng có thể tự tải `March7thAssistant_full_macos_arm64.dmg` mới ở [trang tải về](https://github.com/Vynoxel/March7th-Assistant/releases/latest), đóng trợ lý rồi kéo vào "Applications" chọn "Replace". Dữ liệu người dùng nằm ở `~/Library/Application Support/March7thAssistant/userdata`, tự cập nhật hay cài đè thủ công đều không mất cài đặt và bản ghi.
 
 ## Tài liệu khác
 
