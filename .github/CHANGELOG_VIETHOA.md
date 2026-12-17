@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Dịch changelog bản gốc v2026.12.16; sửa link tải Mirror酱 theo bản gốc
 - Thêm bản macOS tiếng Việt (`March7thAssistant_full_macos_arm64.dmg`, Mac chip Apple Silicon, macOS 15+), tự cập nhật trong app từ repo này
 - Dịch phần mới của bản gốc: bản macOS chính thức (gói .dmg, tự cập nhật, WebKit cho game đám mây) — 60 câu giao diện, 14 dòng log, tài liệu Hướng dẫn/Câu hỏi thường gặp/Tài liệu chi tiết/Trợ lý AI/Chạy nền/PlayCover
 - Sửa script đồng bộ: bản gốc đổi code kiểm tra cập nhật Mirror酱 làm đồng bộ dừng

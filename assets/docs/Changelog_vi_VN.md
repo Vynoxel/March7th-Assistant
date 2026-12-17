@@ -1,6 +1,50 @@
 # Nhật ký cập nhật
 
-> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.12. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.16. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+
+## v2026.12.16
+
+Người dùng **v2026.12.5 ～ v2026.12.7** gặp thông báo "更新被阻塞" (cập nhật bị chặn), vui lòng xem [Cách xử lý khi nâng cấp từ bản cũ](https://m7a.top/docs/#/assets/docs/UpdateBlocked) (tiếng Trung).
+
+***
+
+Nhà Khai Phá ơi Nhà Khai Phá! Đoán xem lần này bản cô nương chạy đi đâu? Hì hì, đáp án là — **máy Mac!** 🍎🎉
+
+Đúng vậy! **Gói cài macOS chính thức cuối cùng cũng tới rồi!** Giờ Nhà Khai Phá dùng Mac Apple Silicon chỉ cần tải `.dmg`, kéo vào "Applications" là đón được bản cô nương về nhà! Không phải vật lộn với Python và dòng lệnh nhức đầu nữa, sau này còn cập nhật thẳng trong trợ lý được luôn!
+
+Còn nữa còn nữa! Game đám mây trên Mac giờ dùng được trình duyệt WebKit có sẵn của hệ thống, khỏi tải thêm gì, lặng lẽ làm nhiệm vụ giúp bạn ở chế độ nền! Muốn thử PlayCover? Hì hì, bản cô nương cũng chuẩn bị hỗ trợ thử nghiệm rồi đó!
+
+Nhà Khai Phá dùng Windows cũng đừng vội phản đối! **Phân thân màn hình** giờ quản lý được nhiều tài khoản, còn chỉnh được đồ họa game nữa! Lỡ giữa chừng có sự cố nhỏ, độ phân giải và HDR tạm thời cũng sẽ cố hết sức trả về như cũ.
+
+À đúng rồi! Lần này còn có một thứ mới siêu vui — **con búp bê ở trang chủ kéo qua kéo lại được rồi!** Nhấc lên, lắc lắc, thả xuống còn nảy hai cái... Này này! Bản cô nương đâu phải đồ chơi đâu! 😤
+
+Tất nhiên, mấy con Bug không nghe lời ở phần chọn nhân vật khi xếp đội, Lịch sử Warp và Chiến Tranh Tiền Tệ cũng đã bị dọn dẹp đàng hoàng!
+
+Rồi! Lần này đúng là bản cập nhật lớn đáng ăn mừng! Các bạn mới trên Mac, chào mừng lên đoàn tàu của trợ lý! Các bạn cũ cũng mau xem có gì mới nhé!
+
+Ơ? Bạn hỏi Nhà Khai Phá dùng Android có bất ngờ mới không? Hì hì... **nghe nói bên đó cũng đang lén chuẩn bị một bản cập nhật lớn đấy!** Còn là gì thì... hừm hừm, bản cô nương đâu dễ gì nói cho bạn biết! 🤫✨
+
+Nhưng nói trước nhé... **chọc chọc bản cô nương thì được, cấm nhấc lên lắc mãi!** 😭💕
+
+- Thêm gói cài macOS chính thức (`.dmg`, hỗ trợ Apple Silicon và macOS 15 trở lên), kéo vào "Applications" là dùng, hỗ trợ tự cập nhật trong app qua hai kênh GitHub / Mirror酱
+- Game đám mây trên macOS Apple Silicon mặc định dùng trình duyệt "Có sẵn trong hệ thống (WebKit)", không cần tải và hỗ trợ chạy nền không cửa sổ; trình duyệt tích hợp và driver chuyển sang tải trực tiếp từ mirror trong nước
+- Thêm cách chạy PlayCover (Mac Apple Silicon) thử nghiệm, hướng dẫn cài đặt và tài liệu [#1585](https://github.com/moesnow/March7thAssistant/pull/1585) [#1593](https://github.com/moesnow/March7thAssistant/pull/1593) [#1602](https://github.com/moesnow/March7thAssistant/pull/1602) @64673a
+- Phân thân màn hình mở quản lý nhiều tài khoản và tối ưu đồ họa game, hoàn thiện cách ly tiến trình giữa các phiên, kiểm tra trình khởi chạy và cách ly trạng thái
+- Thêm khôi phục bền vững và lưu trữ xung đột cho độ phân giải và Auto HDR tạm thời, bị gián đoạn bất thường vẫn khôi phục được cài đặt gốc
+- Búp bê ở trang chủ của cả hai bản kéo được, lắc được và nảy khi chạm đất [#1591](https://github.com/moesnow/March7thAssistant/pull/1591) @Oc8369
+- Thông báo cập nhật bản máy tính và Android hỗ trợ Markdown mở rộng và thanh nhắc; tối ưu hiệu năng so sánh file của trình cập nhật và chi tiết hóa tiến độ cập nhật [#1601](https://github.com/moesnow/March7thAssistant/pull/1601) @23swccp
+- Thống nhất mức độ thông báo và biểu tượng giữa bản máy tính và Android cho kết quả chạy nhiệm vụ, khởi động và hạ cấp, tải cập nhật, phản hồi sự cố, cài đặt và thao tác dữ liệu [#1592](https://github.com/moesnow/March7thAssistant/pull/1592) [#1609](https://github.com/moesnow/March7thAssistant/pull/1609) [#1610](https://github.com/moesnow/March7thAssistant/pull/1610) [#1616](https://github.com/moesnow/March7thAssistant/pull/1616) [#1617](https://github.com/moesnow/March7thAssistant/pull/1617) @Oc8369
+- Sửa chữ bị rung và vệt hoa văn khi đóng/mở thanh bên trên bản Windows [#1590](https://github.com/moesnow/March7thAssistant/pull/1590) @Oc8369
+- Hướng dẫn cấp quyền trên Android tự chỉ sang cấp quyền thủ công trong Shizuku khi không hiện cửa sổ cấp quyền của hệ thống
+- Viết lại cách chọn nhân vật khi xếp đội khiêu chiến và xác nhận tổng kết Hồi Ức Hỗn Độn đã quay về danh sách màn, sửa lỗi sót nhân vật và tổng kết đi quá nhanh [#1611](https://github.com/moesnow/March7thAssistant/pull/1611) [#1612](https://github.com/moesnow/March7thAssistant/pull/1612) @Oc8369
+- Sửa lỗi Chiến Tranh Tiền Tệ bị kẹt khi "trang bị" do màn hình công thức liên tục làm mới [#1596](https://github.com/moesnow/March7thAssistant/pull/1596) @Zhou-Yujing114514
+- Sửa lỗi liên kết cache Lịch sử Warp có `begin_id` khiến chỉ lấy được một trang [#1599](https://github.com/moesnow/March7thAssistant/pull/1599) @Eric98712
+- Sửa lỗi thử lại một mục đã xong lại đóng nhầm game [#1586](https://github.com/moesnow/March7thAssistant/pull/1586) @Xicheng-Z
+- Tương thích dấu câu nhận diện thừa giữa các số cuối của số điện thoại trong bản ghi đăng nhập game [#1606](https://github.com/moesnow/March7thAssistant/pull/1606) @23swccp
+- Sửa lỗi Câu hỏi thường gặp tiếng Anh, Nhật, Hàn trong trợ giúp của bản máy tính không nhảy tới đúng mục
+- Trang chủ thêm lối tải macOS và cửa sổ giải thích tải trực tiếp từ GitHub
+- Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
+- [Hãy theo dõi tài khoản Bilibili của chúng tôi để nhận tin mới và hướng dẫn](https://space.bilibili.com/3706960664857075)
 
 ## v2026.12.12
 

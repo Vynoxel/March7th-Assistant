@@ -39,7 +39,7 @@ Thường không cần tự chỉnh độ phân giải: khi bật tự động �
 4. Mở thư mục vừa giải nén, nhấp đúp `March7th Launcher.exe`.
 5. Lần đầu mở sẽ hiện "Tuyên bố miễn trừ trách nhiệm", đọc xong thì bấm đồng ý.
 
-> Trợ lý có tích hợp dịch vụ bên thứ ba [Mirror酱](https://mirrorchyan.com/?source=m7a-tutorial). Nếu tải chậm ở Trung Quốc đại lục, có thể thử [Mirror酱 tải tốc độ cao](https://mirrorchyan.com/zh/download?rid=March7thAssistant&os=&arch=&channel=stable&source=m7a-tutorial).
+> Trợ lý có tích hợp dịch vụ bên thứ ba [Mirror酱](https://mirrorchyan.com/?source=m7a-tutorial). Nếu tải chậm ở Trung Quốc đại lục, có thể thử [Mirror酱 tải tốc độ cao](https://mirrorchyan.com/zh/download?rid=March7thAssistant&os=windows&arch=&channel=stable&source=m7a-tutorial).
 
 ### macOS
 

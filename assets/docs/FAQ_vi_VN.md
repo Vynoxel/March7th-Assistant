@@ -14,7 +14,7 @@ Nếu bạn mua và điền CDK, khi cập nhật sẽ không phải vật lộn
 
 Đồng thời CDK cũng dùng được cho các dự án khác có tích hợp Mirror酱, ví dụ MAA.
 
-[Tải lần đầu có thể bấm vào đây để tải tốc độ cao qua Mirror酱](https://mirrorchyan.com/zh/download?rid=March7thAssistant&os=&arch=&channel=stable&source=m7a-faq), gói cài macOS thì vào [trang tải macOS của Mirror酱](https://mirrorchyan.com/zh/download?rid=March7thAssistant&os=darwin&arch=arm64&channel=stable&source=m7a-faq)
+[Tải lần đầu có thể bấm vào đây để tải tốc độ cao qua Mirror酱](https://mirrorchyan.com/zh/download?rid=March7thAssistant&os=windows&arch=&channel=stable&source=m7a-faq), gói cài macOS thì vào [trang tải macOS của Mirror酱](https://mirrorchyan.com/zh/download?rid=March7thAssistant&os=macos&arch=arm64&channel=stable&source=m7a-faq)
 
 ### Q: Có dùng trợ lý trên điện thoại được không?
 
