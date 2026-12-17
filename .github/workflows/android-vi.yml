@@ -4,7 +4,7 @@
 # Signed with .github/sync/android-vi.keystore when the ANDROID_VI_KEY_PASSWORD secret is set
 # (the first such run creates the keystore and commits it), so new builds install over old ones.
 # Without the secret it stays debug-signed with a throwaway key.
-name: Bản Tiếng Việt (Android + Windows)
+name: Bản Tiếng Việt (Android + Windows + macOS)
 
 on:
   workflow_dispatch:
