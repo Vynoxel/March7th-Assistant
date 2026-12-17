@@ -2245,6 +2245,7 @@ _TABLE = {
     'GitHub 发现新版本 {a}，但当前发布暂未包含兼容的 macOS 安装包': 'GitHub phát hiện bản mới {a}, nhưng bản phát hành này chưa có gói cài macOS tương thích',
     '当前平台暂不支持自动更新，请前往官网 {a} 下载最新版本': 'Nền tảng hiện tại chưa hỗ trợ tự cập nhật, hãy lên trang chủ {a} tải bản mới nhất',
     '启动 macOS 更新安装器，程序即将退出并替换为新版本': 'Khởi động trình cài bản cập nhật macOS, chương trình sắp thoát và được thay bằng bản mới',
+    '检测到云 App 的退出确认弹窗，已点「继续游戏」继续任务': 'Phát hiện cửa sổ xác nhận thoát của app cloud, đã bấm «Tiếp tục chơi» để chạy tiếp nhiệm vụ',
 }
 
 _FIELD = re.compile(r"\{(\w+)\}")
