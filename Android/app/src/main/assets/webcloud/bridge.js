@@ -56,9 +56,10 @@
       overlayGuideClose: 'div.guide-close-btn__x, .guide-close-btn',
       settingGuideStepBtn: '.game-menu-setting-guide__step-btn',
       loginIframe: '#mihoyo-login-platform-iframe',
-      queueSelectDialog: "[aria-labelledby*='请选择排队队列']",
-      queueChoiceItem: '.coin-prior-choose-item-include-info',
+      queueSelectDialog: "[aria-labelledby*='请选择排队队列'], .clg-coin-prior-choose-dialog",
+      queueChoiceItem: '.coin-prior-choose-item, .coin-prior-choose-item-include-info',
       waitingInQueue: "[class*='waiting-in-queue']",
+      queueQuitBtn: '.waiting-in-queue-footer, .waiting-in-queue__bottom__footer',
       queueTimeHideText: '.time-hide__text',
       queueSingleRow: '.single-row',
       queueSingleRowVal: '.single-row .single-row__val',
@@ -66,7 +67,8 @@
       walletFree: '.wallet-item.ft',
       walletCoinValue: '.wallet-item.coin > div.left > span:nth-child(1) > span.left__value > span:nth-child(1)',
       walletFreeValue: '.wallet-item.ft > div.left > span > span:nth-child(2)',
-      dialogContainers: "[role='dialog'], [aria-labelledby='温馨提示'], [aria-modal='true'], .el-dialog, .el-message-box, .cg-dialog, .mihoyo-dialog, [class*='dialog'], [class*='modal'], [class*='popup'], [class*='not-support'], [class*='unsupported'], [class*='browser-tip'], [class*='disconnect'], [class*='error-tip']"
+      dialogRoots: "[role='dialog'], [aria-labelledby='温馨提示'], [aria-modal='true'], .van-dialog, .el-dialog, .el-message-box, .cg-dialog, .mihoyo-dialog, .clg-confirm-dialog",
+      dialogContainers: "[role='dialog'], [aria-labelledby='温馨提示'], [aria-modal='true'], .van-dialog, .el-dialog, .el-message-box, .cg-dialog, .mihoyo-dialog, [class*='dialog'], [class*='modal'], [class*='popup'], [class*='not-support'], [class*='unsupported'], [class*='browser-tip'], [class*='disconnect'], [class*='error-tip']"
     },
     dialogKeywords: {
       insufficientTime: [
@@ -75,13 +77,13 @@
         '您的畅玩卡已到期且星云币时长不足',
         '免费时长已耗尽',
         '游戏时间已耗尽',
+        '游戏时长已耗尽',
         '剩余时长不足',
         '时长已用尽'
       ],
       paidTimeConfirm: [
         '是否使用星云币时长进入游戏',
-        '使用星云币时长进入游戏',
-        '消耗星云币时长'
+        '使用星云币时长进入游戏'
       ],
       paidTimeDeclineButtons: [
         '暂不使用',
@@ -160,6 +162,19 @@
       agreementAcceptButtons: [
         '接受',
         '同意'
+      ],
+      queueExitConfirm: [
+        '退出排队后再次进入将重新排队'
+      ],
+      queueExitConfirmButtons: [
+        '确认退出',
+        '确定退出',
+        '确定',
+        '确认'
+      ],
+      queueExitCancelButtons: [
+        '继续排队',
+        '取消'
       ]
     }
   };
@@ -787,6 +802,52 @@
     };
   }
 
+  function isQueueSelectElement(el) {
+    var S = OFFICIAL_ADAPTER.selectors;
+    if (!el) {
+      return false;
+    }
+    if (el.matches && el.matches(S.queueSelectDialog)) {
+      return true;
+    }
+    if (el.closest && el.closest(S.queueSelectDialog)) {
+      return true;
+    }
+    if (queryOne(S.queueSelectDialog, el)) {
+      return true;
+    }
+    return false;
+  }
+
+  function isDialogSubElement(el) {
+    var S = OFFICIAL_ADAPTER.selectors;
+    var parent, cls;
+    if (!el) {
+      return false;
+    }
+    if (el.matches && el.matches(S.dialogRoots)) {
+      return false;
+    }
+    parent = el.parentElement || el.parentNode || el.parent || null;
+    if (parent && parent.closest && parent.closest(S.dialogRoots)) {
+      return true;
+    }
+    if (queryOne(S.dialogRoots, el)) {
+      return true;
+    }
+    cls = typeof el.className === 'string' ? el.className : '';
+    if (
+      cls &&
+      /(?:dialog|modal|popup)__(?:header|title|body|content|message|footer|close|btn|mask|overlay|wrap)/.test(cls) &&
+      parent &&
+      parent.closest &&
+      parent.closest(S.dialogContainers)
+    ) {
+      return true;
+    }
+    return false;
+  }
+
   function collectVisibleDialogs() {
     var S = OFFICIAL_ADAPTER.selectors;
     var all = queryAll(S.dialogContainers);
@@ -801,6 +862,9 @@
         continue;
       }
       if (queryOne(S.userAidFallback, el) || queryOne(S.gamePlayer, el)) {
+        continue;
+      }
+      if (isQueueSelectElement(el) || isDialogSubElement(el)) {
         continue;
       }
       out.push(el);
@@ -881,16 +945,24 @@
     }
 
     var hasAgreement = false;
+    var paidTimeConfirm = false;
+    var insufficientTime = false;
+    var dlgPaidConfirm;
     for (i = 0; i < visibleDialogs.length; i += 1) {
+      dlgPaidConfirm = containsAny(texts[i], K.paidTimeConfirm);
+      if (dlgPaidConfirm) {
+        paidTimeConfirm = true;
+      } else if (containsAny(texts[i], K.insufficientTime)) {
+        insufficientTime = true;
+      }
       if (containsAny(texts[i], K.agreementDialogs)) {
         hasAgreement = true;
-        break;
       }
     }
 
     return {
-      insufficientTime: containsAny(combined, K.insufficientTime),
-      paidTimeConfirm: containsAny(combined, K.paidTimeConfirm),
+      insufficientTime: insufficientTime,
+      paidTimeConfirm: paidTimeConfirm,
       compatibleModePrompt: compatibleModePrompt,
       disconnected: disconnected,
       browserUnsupported: containsAny(combined, K.browserUnsupported),
@@ -1657,8 +1729,13 @@
         items = queryAll(S.queueChoiceItem, dialog);
         if (!items.length && typeof dialog.getElementsByClassName === 'function') {
           items = Array.prototype.slice.call(
-            dialog.getElementsByClassName(S.queueChoiceItem.replace(/^\./, ''))
+            dialog.getElementsByClassName('coin-prior-choose-item')
           );
+          if (!items.length) {
+            items = Array.prototype.slice.call(
+              dialog.getElementsByClassName('coin-prior-choose-item-include-info')
+            );
+          }
         }
         target = items.length > queueIndex ? items[queueIndex] : null;
         if (!target || !isVisible(target) || typeof target.click !== 'function') {
@@ -1772,6 +1849,7 @@
           isProtected =
             containsAny(txt, K.insufficientTime) ||
             containsAny(txt, K.paidTimeConfirm) ||
+            containsAny(txt, K.queueExitConfirm) ||
             containsAny(txt, K.disconnectDuplicateLogin) ||
             containsAny(txt, K.disconnectKickedIdle) ||
             containsAny(txt, K.disconnectSessionEnded) ||
@@ -1802,6 +1880,98 @@
           ok: true,
           dismissed: actions.length,
           actions: actions,
+          bridgeVersion: BRIDGE_VERSION
+        };
+      });
+    },
+
+    leaveQueue: function () {
+      return runSafe(function () {
+        var S = OFFICIAL_ADAPTER.selectors;
+        var K = OFFICIAL_ADAPTER.dialogKeywords;
+        var dispatchStore = getStore(OFFICIAL_ADAPTER.stores.dispatch);
+        var confirmDialog, confirmBtn, quitBtn, queuing, queueRoots, candidates, i, j, txt;
+
+        confirmDialog = findDialogMatching(K.queueExitConfirm);
+        if (confirmDialog) {
+          confirmBtn = findButtonByText(
+            confirmDialog,
+            K.queueExitConfirmButtons,
+            K.queueExitCancelButtons
+          );
+          if (confirmBtn && typeof confirmBtn.click === 'function') {
+            confirmBtn.click();
+            return {
+              ok: true,
+              clicked: true,
+              action: 'confirm_leave_queue',
+              queuing: Boolean(hasVisible(S.waitingInQueue) || (dispatchStore && dispatchStore.isQueuing)),
+              bridgeVersion: BRIDGE_VERSION
+            };
+          }
+          throw mismatchError('queueExitConfirmButton', 'Queue exit confirmation button not found');
+        }
+
+        queuing = Boolean(hasVisible(S.waitingInQueue) || (dispatchStore && dispatchStore.isQueuing));
+        if (!queuing) {
+          return {
+            ok: true,
+            clicked: false,
+            action: 'not_queuing',
+            queuing: false,
+            bridgeVersion: BRIDGE_VERSION
+          };
+        }
+
+        quitBtn = findVisible(S.queueQuitBtn);
+        if (!quitBtn) {
+          queueRoots = queryAll(S.waitingInQueue);
+          for (i = 0; i < queueRoots.length && !quitBtn; i += 1) {
+            if (!isVisible(queueRoots[i])) {
+              continue;
+            }
+            candidates = queryAll('button, div, span', queueRoots[i]);
+            for (j = 0; j < candidates.length; j += 1) {
+              if (!isVisible(candidates[j])) {
+                continue;
+              }
+              txt = String(elementText(candidates[j])).replace(/\s+/g, '').trim();
+              if (txt === '退出排队') {
+                quitBtn = candidates[j];
+                break;
+              }
+            }
+          }
+        }
+        if (!quitBtn || typeof quitBtn.click !== 'function') {
+          throw mismatchError('queueQuitBtn', 'Queue quit button (.waiting-in-queue-footer) not found');
+        }
+        quitBtn.click();
+
+        confirmDialog = findDialogMatching(K.queueExitConfirm);
+        if (confirmDialog) {
+          confirmBtn = findButtonByText(
+            confirmDialog,
+            K.queueExitConfirmButtons,
+            K.queueExitCancelButtons
+          );
+          if (confirmBtn && typeof confirmBtn.click === 'function') {
+            confirmBtn.click();
+            return {
+              ok: true,
+              clicked: true,
+              action: 'clicked_and_confirmed',
+              queuing: Boolean(hasVisible(S.waitingInQueue) || (dispatchStore && dispatchStore.isQueuing)),
+              bridgeVersion: BRIDGE_VERSION
+            };
+          }
+        }
+
+        return {
+          ok: true,
+          clicked: true,
+          action: 'clicked_quit',
+          queuing: Boolean(hasVisible(S.waitingInQueue) || (dispatchStore && dispatchStore.isQueuing)),
           bridgeVersion: BRIDGE_VERSION
         };
       });

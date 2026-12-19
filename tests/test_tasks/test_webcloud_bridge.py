@@ -445,6 +445,34 @@ function createHarness(config) {
     };
   }
 
+  if (cfg.spawnQueueExitConfirmOnQuitClick) {
+    onClickHandlers.spawnQueueExitConfirm = () => {
+      addNode({
+        tagName: 'DIV',
+        className: 'van-popup van-dialog clg-confirm-dialog',
+        attrs: { role: 'dialog', 'aria-labelledby': '提示' },
+        children: [
+          { tagName: 'DIV', className: 'van-dialog__header', text: '提示' },
+          {
+            tagName: 'DIV',
+            className: 'van-dialog__content',
+            children: [
+              { tagName: 'DIV', className: 'van-dialog__message', text: '退出排队后再次进入将重新排队' },
+            ],
+          },
+          {
+            tagName: 'DIV',
+            className: 'van-dialog__footer',
+            children: [
+              { tagName: 'BUTTON', id: 'btn-keep-queue', className: 'van-dialog__cancel', text: '继续排队' },
+              { tagName: 'BUTTON', id: 'btn-confirm-exit-queue', className: 'van-dialog__confirm', text: '确认退出' },
+            ],
+          },
+        ],
+      }, body || root);
+    };
+  }
+
   function DocumentCtor() {}
   function ElementCtor() {}
   ElementCtor.prototype = MockElement.prototype;
@@ -2046,6 +2074,7 @@ const sandbox = {
       return {};
     },
   },
+  navigator: scenario.userAgent ? { userAgent: scenario.userAgent } : undefined,
   WebSocket: scenario.noWebSocket ? undefined : function WebSocket() {},
   RTCPeerConnection: scenario.noWebRTC ? undefined : FakeRTCPeerConnection,
   RTCDataChannel: scenario.noWebRTC ? undefined : FakeDataChannel,
@@ -2090,10 +2119,12 @@ def test_capability_check_html_syntax_and_all_probe_branches():
     assert "||=" not in script
     assert "=>" not in script
 
-    # 1. 全量支持场景
-    ok_res = _run_capability_probe_scenario({})
+    # 1. 全量支持场景（同时透传 navigator.userAgent 供厂商包解析真实 Chromium 主版本）
+    honor_ua = "Mozilla/5.0 (Linux; Android 14; PGT-AN10; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/116.0.5845.163 Mobile Safari/537.36"
+    ok_res = _run_capability_probe_scenario({"userAgent": honor_ua})
     p = ok_res["posted"]
     assert p is not None and p["ok"] is True
+    assert p["userAgent"] == honor_ua
     assert p["proxy"] is True
     assert p["webSocket"] is True
     assert p["rtcPeerConnection"] is True
@@ -2199,3 +2230,245 @@ def test_keyboard_location_and_mouse_modifier_forwarding():
     wheel_events = out["state"]["bodyEvents"]
     assert len(wheel_events) == 1
     assert wheel_events[0]["ctrlKey"] is True and wheel_events[0]["altKey"] is False
+
+
+def test_queue_select_dialog_official_dom_not_misclassified_as_paid_confirm():
+    """官方「请选择排队队列」弹窗含「消耗星云币时长」副文案且卡片可能为 hide-info，不得误判为付费确认或报改版。"""
+    official_queue_dom = [
+        {
+            "tagName": "DIV",
+            "className": "clg-custom-dialog__scroll-overlay",
+            "children": [
+                {
+                    "tagName": "DIV",
+                    "className": "van-popup van-dialog clg-confirm-dialog custom-dialog clg-coin-prior-choose-dialog",
+                    "attrs": {"role": "dialog", "aria-labelledby": "请选择排队队列"},
+                    "children": [
+                        {"tagName": "DIV", "className": "van-dialog__header", "text": "请选择排队队列"},
+                        {
+                            "tagName": "DIV",
+                            "className": "van-dialog__content",
+                            "children": [
+                                {
+                                    "tagName": "DIV",
+                                    "id": "fast-q",
+                                    "className": "coin-prior-choose-item coin-prior-choose-item-include-info choose-item",
+                                    "text": "加速排队 星云币时长快速通道队列 此队列仅能消耗星云币时长进入游戏 预计等待 <15 秒",
+                                },
+                                {
+                                    "tagName": "DIV",
+                                    "id": "normal-q",
+                                    "className": "coin-prior-choose-item coin-prior-choose-item-hide-info choose-item",
+                                    "text": "普通队列 此队列优先消耗免费时长进入游戏",
+                                },
+                            ],
+                        },
+                        {"tagName": "DIV", "className": "cutom-dialog-close-btn"},
+                    ],
+                }
+            ],
+        }
+    ]
+
+    # 1. probe() 识别为 select_queue，且不误报 paidTimeConfirm / insufficientTime
+    probed = _run_node_scenario(
+        config={"elements": official_queue_dom},
+        steps=[{"op": "call", "method": "probe"}],
+    )
+    p = probed["results"][0]
+    assert p["entryState"] == "select_queue"
+    assert p["dialogs"]["paidTimeConfirm"] is False
+    assert p["dialogs"]["insufficientTime"] is False
+
+    # 2. 关闭付费时长：点普通队列（hide-info 卡片），不误报 cloud_paid_time_disabled
+    sel_normal = _run_node_scenario(
+        config={
+            "elements": official_queue_dom,
+            "piniaStores": {"common": {"walletInfo": {"free_time": {"free_time": 416}, "coin": {"coin_num": 100}}}},
+        },
+        steps=[{"op": "call", "method": "selectQueue", "args": [False]}],
+    )
+    assert sel_normal["results"][0]["ok"] is True
+    assert sel_normal["results"][0]["queueIndex"] == 1
+    assert sel_normal["results"][0]["queueType"] == "normal"
+    assert sel_normal["state"]["clicks"] == ["normal-q"]
+
+    # 3. 开启付费时长且有星云币余额：点快速通道队列，不抛 Paid time confirmation button not found
+    sel_fast = _run_node_scenario(
+        config={
+            "elements": official_queue_dom,
+            "piniaStores": {"common": {"walletInfo": {"free_time": {"free_time": 600}, "coin": {"coin_num": 20}}}},
+        },
+        steps=[{"op": "call", "method": "selectQueue", "args": [True]}],
+    )
+    assert sel_fast["results"][0]["ok"] is True
+    assert sel_fast["results"][0]["queueIndex"] == 0
+    assert sel_fast["results"][0]["queueType"] == "fast"
+    assert sel_fast["state"]["clicks"] == ["fast-q"]
+
+    # 4. 仅凭 .clg-coin-prior-choose-dialog（无 aria-labelledby）也能兜底识别并点击
+    class_only_dom = [
+        {
+            "tagName": "DIV",
+            "className": "van-dialog clg-confirm-dialog clg-coin-prior-choose-dialog",
+            "attrs": {"role": "dialog"},
+            "children": [
+                {"tagName": "DIV", "id": "fast-only", "className": "coin-prior-choose-item coin-prior-choose-item-hide-info"},
+                {"tagName": "DIV", "id": "normal-only", "className": "coin-prior-choose-item coin-prior-choose-item-hide-info"},
+            ],
+        }
+    ]
+    cls_res = _run_node_scenario(
+        config={"elements": class_only_dom},
+        steps=[
+            {"op": "call", "method": "probe"},
+            {"op": "call", "method": "selectQueue", "args": [False]},
+        ],
+    )
+    assert cls_res["results"][0]["entryState"] == "select_queue"
+    assert cls_res["results"][1]["ok"] is True
+    assert cls_res["state"]["clicks"] == ["normal-only"]
+
+
+def test_paid_time_confirm_official_vant_dom_not_insufficient_and_finds_buttons():
+    """官方 Vant 付费二次确认弹窗含「无法消耗免费时长」和嵌套 header/content，应准确识别且找到确认/取消按钮。"""
+    vant_paid_confirm_dom = [
+        {
+            "tagName": "DIV",
+            "className": "van-popup van-dialog clg-confirm-dialog",
+            "attrs": {"role": "dialog", "aria-labelledby": "是否使用星云币时长进入游戏"},
+            "children": [
+                {"tagName": "DIV", "className": "van-dialog__header", "text": "是否使用星云币时长进入游戏"},
+                {
+                    "tagName": "DIV",
+                    "className": "van-dialog__content",
+                    "children": [
+                        {
+                            "tagName": "DIV",
+                            "className": "van-dialog__message",
+                            "text": "使用后可优先排队进入游戏，本次游戏仅可使用星云币时长，无法消耗免费时长",
+                        }
+                    ],
+                },
+                {
+                    "tagName": "DIV",
+                    "className": "van-dialog__footer",
+                    "children": [
+                        {"tagName": "BUTTON", "id": "btn-cancel", "className": "van-dialog__cancel", "text": "暂不使用"},
+                        {"tagName": "BUTTON", "id": "btn-ok", "className": "van-dialog__confirm", "text": "确认使用"},
+                    ],
+                },
+            ],
+        }
+    ]
+
+    probed = _run_node_scenario(
+        config={"elements": vant_paid_confirm_dom},
+        steps=[{"op": "call", "method": "probe"}],
+    )
+    dialogs = probed["results"][0]["dialogs"]
+    assert dialogs["paidTimeConfirm"] is True
+    assert dialogs["insufficientTime"] is False
+
+    confirm_res = _run_node_scenario(
+        config={"elements": vant_paid_confirm_dom},
+        steps=[{"op": "call", "method": "selectQueue", "args": [True]}],
+    )
+    assert confirm_res["results"][0]["ok"] is True
+    assert confirm_res["results"][0]["action"] == "confirm_paid_time"
+    assert confirm_res["state"]["clicks"] == ["btn-ok"]
+
+    decline_res = _run_node_scenario(
+        config={"elements": vant_paid_confirm_dom},
+        steps=[{"op": "call", "method": "selectQueue", "args": [False]}],
+    )
+    assert decline_res["results"][0]["ok"] is False
+    assert decline_res["results"][0]["code"] == "cloud_paid_time_disabled"
+    assert decline_res["results"][0]["declined"] is True
+    assert decline_res["state"]["clicks"] == ["btn-cancel"]
+
+
+def test_leave_queue_clicks_quit_and_confirms_vant_dialog():
+    """退出排队应点击 .waiting-in-queue-footer 并确认官方 Vant 弹窗「确认退出」，触发服务端 leaveDispatchQueue。"""
+    # 1. 不在排队时返回 not_queuing
+    idle = _run_node_scenario(
+        config={"elements": [{"tagName": "DIV", "className": "user-aid wel-card__aid"}]},
+        steps=[{"op": "call", "method": "leaveQueue"}],
+    )
+    assert idle["results"][0]["ok"] is True
+    assert idle["results"][0]["action"] == "not_queuing"
+    assert idle["results"][0]["queuing"] is False
+
+    # 2. 点击退出排队同步弹出确认弹窗 -> 一次完成两步点击
+    sync_out = _run_node_scenario(
+        config={
+            "spawnQueueExitConfirmOnQuitClick": True,
+            "elements": [
+                {
+                    "tagName": "DIV",
+                    "className": "waiting-in-queue",
+                    "children": [
+                        {
+                            "tagName": "DIV",
+                            "id": "queue-quit",
+                            "className": "waiting-in-queue-footer waiting-in-queue__bottom__footer",
+                            "text": "退出排队",
+                            "onClick": "spawnQueueExitConfirm",
+                        }
+                    ],
+                }
+            ],
+            "piniaStores": {"dispatch": {"isQueuing": True}},
+        },
+        steps=[{"op": "call", "method": "leaveQueue"}],
+    )
+    assert sync_out["results"][0]["ok"] is True
+    assert sync_out["results"][0]["action"] == "clicked_and_confirmed"
+    assert sync_out["state"]["clicks"] == ["queue-quit", "btn-confirm-exit-queue"]
+
+    # 3. 确认弹窗已打开时只点「确认退出」且不会被 dismissOverlays 误关
+    confirm_only_dom = [
+        {
+            "tagName": "DIV",
+            "className": "waiting-in-queue",
+            "children": [
+                {"tagName": "DIV", "id": "queue-quit", "className": "waiting-in-queue-footer", "text": "退出排队"}
+            ],
+        },
+        {
+            "tagName": "DIV",
+            "className": "van-popup van-dialog clg-confirm-dialog",
+            "attrs": {"role": "dialog", "aria-labelledby": "提示"},
+            "children": [
+                {"tagName": "DIV", "className": "van-dialog__header", "text": "提示"},
+                {
+                    "tagName": "DIV",
+                    "className": "van-dialog__content",
+                    "children": [
+                        {"tagName": "DIV", "className": "van-dialog__message", "text": "退出排队后再次进入将重新排队"}
+                    ],
+                },
+                {
+                    "tagName": "DIV",
+                    "className": "van-dialog__footer",
+                    "children": [
+                        {"tagName": "BUTTON", "id": "btn-keep", "className": "van-dialog__cancel", "text": "继续排队"},
+                        {"tagName": "BUTTON", "id": "btn-exit", "className": "van-dialog__confirm", "text": "确认退出"},
+                    ],
+                },
+            ],
+        },
+    ]
+    step2 = _run_node_scenario(
+        config={"elements": confirm_only_dom, "piniaStores": {"dispatch": {"isQueuing": True}}},
+        steps=[
+            {"op": "call", "method": "dismissOverlays"},
+            {"op": "call", "method": "leaveQueue"},
+        ],
+    )
+    assert step2["results"][0]["dismissed"] == 0
+    assert step2["results"][1]["ok"] is True
+    assert step2["results"][1]["action"] == "confirm_leave_queue"
+    assert step2["state"]["clicks"] == ["btn-exit"]
+
+

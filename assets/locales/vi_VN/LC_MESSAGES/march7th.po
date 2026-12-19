@@ -4146,7 +4146,8 @@ msgstr "Xóa lịch sử Bước Nhảy"
 
 #: app/warp_interface.py:351
 msgid "确定要清空抽卡记录吗？此操作不可撤销。"
-msgstr "Bạn có chắc muốn xóa lịch sử Bước Nhảy? Không thể hoàn tác thao tác này."
+msgstr ""
+"Bạn có chắc muốn xóa lịch sử Bước Nhảy? Không thể hoàn tác thao tác này."
 
 #: app/workflow_interface.py:86
 msgid "流程信息"
@@ -10778,8 +10779,8 @@ msgstr "Tên bản sao lưu nhập lịch sử Bước Nhảy không hợp lệ:
 #: module/gacha/store.py:115
 msgid "抽卡导入尚未完成，请在正常启动小助手后重试。"
 msgstr ""
-"Việc nhập lịch sử Bước Nhảy chưa hoàn tất, vui lòng khởi động trợ lý bình thường "
-"rồi thử lại."
+"Việc nhập lịch sử Bước Nhảy chưa hoàn tất, vui lòng khởi động trợ lý bình "
+"thường rồi thử lại."
 
 #: utils/gacha_transaction.py:28
 msgid "抽卡导入恢复记录无效：{path}"
@@ -10804,8 +10805,8 @@ msgstr "Đã xuất tệp nhưng không mở được thư mục chứa nó."
 #: module/gacha/store.py:131
 msgid "旧抽卡记录尚未合并，请先在抽卡页查看文件：{path}"
 msgstr ""
-"Lịch sử Bước Nhảy cũ chưa được gộp, vui lòng xem tệp ở trang lịch sử Bước Nhảy trước: "
-"{path}"
+"Lịch sử Bước Nhảy cũ chưa được gộp, vui lòng xem tệp ở trang lịch sử Bước "
+"Nhảy trước: {path}"
 
 #: module/gacha/update.py:50
 msgid "未知的更新方式。"
@@ -10834,8 +10835,8 @@ msgstr "Game không trả về lịch sử Bước Nhảy có UID."
 #: module/gacha/fetch.py:214
 msgid "记录分页没有前进，请重新打开游戏抽卡记录后重试。"
 msgstr ""
-"Không chuyển được sang trang bản ghi tiếp theo, vui lòng mở lại lịch sử Bước Nhảy"
-" trong game rồi thử lại."
+"Không chuyển được sang trang bản ghi tiếp theo, vui lòng mở lại lịch sử Bước"
+" Nhảy trong game rồi thử lại."
 
 #: module/gacha/transfer.py:28
 msgid "请选择 UIGF v4 格式的文件。"
@@ -10880,20 +10881,20 @@ msgstr "Chưa từng cập nhật lịch sử Bước Nhảy thành công."
 #: module/gacha/store.py:83
 msgid "抽卡记录文件无法解析，请检查文件或从备份恢复。"
 msgstr ""
-"Không đọc được tệp lịch sử Bước Nhảy, vui lòng kiểm tra tệp hoặc khôi phục từ bản"
-" sao lưu."
+"Không đọc được tệp lịch sử Bước Nhảy, vui lòng kiểm tra tệp hoặc khôi phục "
+"từ bản sao lưu."
 
 #: module/gacha/update.py:70
 msgid "游戏返回的抽卡记录不完整，请重新打开跃迁记录后重试。"
 msgstr ""
-"Lịch sử Bước Nhảy game trả về không đầy đủ, vui lòng mở lại lịch sử Bước Nhảy rồi thử "
-"lại."
+"Lịch sử Bước Nhảy game trả về không đầy đủ, vui lòng mở lại lịch sử Bước "
+"Nhảy rồi thử lại."
 
 #: utils/data_backup.py:151
 msgid "所选目录的抽卡导入尚未完成，请先在原安装中打开抽卡页。"
 msgstr ""
-"Việc nhập lịch sử Bước Nhảy ở thư mục đã chọn chưa hoàn tất, vui lòng mở trang "
-"lịch sử Bước Nhảy ở bản cài đặt gốc trước."
+"Việc nhập lịch sử Bước Nhảy ở thư mục đã chọn chưa hoàn tất, vui lòng mở "
+"trang lịch sử Bước Nhảy ở bản cài đặt gốc trước."
 
 #: app/gacha/cards.py:135
 msgid "当前保底"
@@ -11115,20 +11116,20 @@ msgstr "Chưa có lịch sử Bước Nhảy"
 #: app/gacha/empty.py:113
 msgid "小助手读取的是游戏里的跃迁记录页，不会改动游戏数据。三步就好："
 msgstr ""
-"Trợ lý đọc trang lịch sử Bước Nhảy trong game, không sửa dữ liệu game. Chỉ cần ba"
-" bước:"
+"Trợ lý đọc trang lịch sử Bước Nhảy trong game, không sửa dữ liệu game. Chỉ "
+"cần ba bước:"
 
 #: app/gacha/empty.py:115
 msgid "这台电脑上不能从游戏更新抽卡记录，可以导入其他工具导出的文件。"
 msgstr ""
-"Máy tính này không cập nhật được lịch sử Bước Nhảy từ game, có thể nhập tệp do "
-"công cụ khác xuất ra."
+"Máy tính này không cập nhật được lịch sử Bước Nhảy từ game, có thể nhập tệp "
+"do công cụ khác xuất ra."
 
 #: app/gacha/empty.py:116
 msgid "在游戏里打开「跃迁」→「查看详情」→「跃迁记录」，等记录页加载出来"
 msgstr ""
-"Trong game, mở \"Bước Nhảy\" → \"Xem chi tiết\" → \"Lịch sử Bước Nhảy\", chờ trang "
-"lịch sử tải xong"
+"Trong game, mở \"Bước Nhảy\" → \"Xem chi tiết\" → \"Lịch sử Bước Nhảy\", chờ"
+" trang lịch sử tải xong"
 
 #: app/gacha/empty.py:117
 msgid "回到这里点「更新记录」，第一次会读取全部历史，可能需要一两分钟"
@@ -11168,8 +11169,8 @@ msgstr "Chưa có dữ liệu"
 #: app/warp_interface.py:199
 msgid "有 {count} 个抽卡记录文件没能读取，记录暂时不会显示："
 msgstr ""
-"Có {count} tệp lịch sử Bước Nhảy không đọc được, tạm thời sẽ không hiển thị bản "
-"ghi của chúng:"
+"Có {count} tệp lịch sử Bước Nhảy không đọc được, tạm thời sẽ không hiển thị "
+"bản ghi của chúng:"
 
 #: app/warp_interface.py:202
 msgid "还有 {count} 个"
@@ -11456,8 +11457,8 @@ msgstr ""
 msgid "会删除它的登录快照、保存的密码、独立方案和完成状态。抽卡记录和运行记录不受影响，游戏账号本身也不受影响。"
 msgstr ""
 "Sẽ xóa ảnh chụp đăng nhập, mật khẩu đã lưu, phương án riêng và trạng thái "
-"hoàn thành của tài khoản này. Lịch sử Bước Nhảy, lịch sử chạy và bản thân tài "
-"khoản game không bị ảnh hưởng."
+"hoàn thành của tài khoản này. Lịch sử Bước Nhảy, lịch sử chạy và bản thân "
+"tài khoản game không bị ảnh hưởng."
 
 #: app/accounts/detail.py:246
 msgid "使用 Windows 加密保存在本机，仅当前 Windows 用户可以解密"
@@ -15610,6 +15611,15 @@ msgid "推荐选择系统内置（WebKit），无需额外下载；集成浏览�
 msgstr ""
 "Nên chọn Có sẵn trong hệ thống (WebKit), không cần tải thêm; trình duyệt "
 "tích hợp sẽ tự tải ở lần chạy đầu"
+
+msgid "无限制"
+msgstr ""
+
+msgid "排队超过该时间将停止本轮；调至“无限制”时不主动停止"
+msgstr ""
+
+msgid "排队超过了“最大排队等待时间”。可以错开高峰再运行，或在本页“云·星穹铁道”里调大这个时间或设为“无限制”。"
+msgstr ""
 
 #~ msgid "已打开截图工具"
 #~ msgstr "Đã mở công cụ chụp"

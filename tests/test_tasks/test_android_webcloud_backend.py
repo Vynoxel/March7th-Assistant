@@ -1202,12 +1202,25 @@ def test_finish_run_graceful_stop_and_unconfirmed(fast_controller):
     assert local_pause2.enabled is False
     assert local_pause2.stop_requested is False
 
-    # 3. 宿主未确认退出 -> 返回 False
+    # 3. 宿主未确认退出 -> 返回 False，但仍调用 resetSessionState 兜底重置浏览器状态
     host3 = FakeWebCloudHost()
     host3.exit_response = {"ok": False, "code": "cleanup_pending", "message": "timeout"}
+    reset_calls = []
+    host3.resetSessionState = lambda: (reset_calls.append("reset"), json.dumps({"ok": True}))[1]
     ctl3, _, _, _ = fast_controller(host=host3)
     assert ctl3.finish_run(graceful=True) is False
     assert host3.exit_calls == [8000]
+    assert reset_calls == ["reset"]
+
+    # 4. 排队中退出返回 leftQueue=True -> 确认退出并触发 resetSessionState
+    host4 = FakeWebCloudHost()
+    host4.exit_response = {"ok": True, "disconnected": True, "leftQueue": True}
+    reset_calls_4 = []
+    host4.resetSessionState = lambda: (reset_calls_4.append("reset"), json.dumps({"ok": True}))[1]
+    ctl4, _, _, _ = fast_controller(host=host4)
+    assert ctl4.finish_run(graceful=False) is True
+    assert host4.exit_calls == [8000]
+    assert reset_calls_4 == ["reset"]
 
 
 # ==================== 8. Android 平台控制器工厂分派 ====================
@@ -1432,6 +1445,41 @@ def test_fresh_startup_reloads_when_previous_run_left_disconnect_dialog(fast_con
     assert ctl._reconnect_attempts == 0
 
 
+@pytest.mark.parametrize("stale_probe", [
+    make_probe(entry_state="select_queue", logged_in=True, free_min=30, paid_min=20),
+    make_probe(entry_state="signed_in_lobby", logged_in=True, free_min=30, paid_confirm=True),
+    make_probe(entry_state="signed_in_lobby", logged_in=True, free_min=0, insufficient_time=True),
+    make_probe(entry_state="game_running", logged_in=True, disconnected="duplicate_login"),
+])
+def test_fresh_startup_reloads_when_previous_run_left_modal(fast_controller, stale_probe):
+    """新一轮开局若复用 WebView 仍残留队列选择、付费确认、时长不足或终态断线弹窗，应先重载回到干净大厅。"""
+    host = FakeWebCloudHost()
+    host.probe_responses = [
+        stale_probe,
+        make_probe(entry_state="signed_in_lobby", logged_in=True, free_min=30, paid_min=20),
+        make_probe(entry_state="game_running", logged_in=True, frame_ready=True, connected=True, started=True),
+    ]
+    ctl, _, _, _ = fast_controller(host=host)
+    assert ctl.enter_cloud_game() is True
+    assert host.viewport_modes == ["game_1080"]
+    assert ctl._reconnect_attempts == 0
+    assert any("clickEnter({signedInLobbyOnly:true})" in s for s in host.eval_scripts)
+
+
+def test_fresh_startup_persisting_insufficient_time_after_reload_still_raises(fast_controller):
+    """重载清理后若官方页仍弹出时长不足弹窗，应正常报 cloud_time_exhausted。"""
+    host = FakeWebCloudHost()
+    host.probe_responses = [
+        make_probe(entry_state="signed_in_lobby", logged_in=True, free_min=0, insufficient_time=True),
+        make_probe(entry_state="signed_in_lobby", logged_in=True, free_min=0, insufficient_time=True),
+    ]
+    ctl, _, _, _ = fast_controller(host=host)
+    with pytest.raises(WebCloudError) as exc:
+        ctl.enter_cloud_game()
+    assert exc.value.code == "cloud_time_exhausted"
+    assert host.viewport_modes == ["game_1080"]
+
+
 def test_frame_failure_offline_reconnect_lobby_timeout_reports_disconnected(fast_controller):
     """运行期取帧失败后断线重连，若离线卡在大厅超时也应归因 webview_disconnected。"""
     host = FakeWebCloudHost()
@@ -1541,3 +1589,32 @@ def test_stream_settings_reload_once_when_store_unavailable_and_storage_changed(
     assert ctl.enter_cloud_game() is True
     assert apply_calls == 2
     assert host.viewport_modes == ["game_1080"]
+
+
+def test_unlimited_queue_time_waits_without_timeout_until_game_ready(fast_controller, monkeypatch):
+    """cloud_game_max_queue_time=0 时（无限制）长时间排队不主动超时，进入游戏后正常完成启动。"""
+    clock = [100.0]
+    monkeypatch.setattr("module.game.android_cloud.time.monotonic", lambda: clock[0])
+    monkeypatch.setattr("module.game.android_cloud.time.sleep", lambda _s: None)
+
+    host = FakeWebCloudHost()
+    step = [0]
+
+    def next_probe():
+        step[0] += 1
+        if step[0] == 1:
+            return make_probe(entry_state="signed_in_lobby", logged_in=True, free_min=30)
+        if step[0] <= 4:
+            clock[0] += 3600.0  # 推进 3 小时（远超 120 分钟）
+            return make_probe(entry_state="in_queue", logged_in=True, queuing=True, wait_text="预计等待 30 分钟以上")
+        return make_probe(entry_state="game_running", logged_in=True, frame_ready=True, connected=True, started=True)
+
+    host.probe_responses = [next_probe]
+    ctl, _, bridge, _ = fast_controller(cfg_overrides={"cloud_game_max_queue_time": 0}, host=host)
+
+    assert ctl._get_max_queue_minutes() == 0.0
+    assert ctl.enter_cloud_game() is True
+    assert clock[0] > 10_000.0
+    assert ("queue", "预计等待 30 分钟以上") in bridge.cloud_states
+    assert ("game", None) in bridge.cloud_states
+

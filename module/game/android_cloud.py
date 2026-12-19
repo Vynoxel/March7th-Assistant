@@ -831,14 +831,16 @@ class AndroidWebCloudController(GameControllerBase):
         return True
 
     def _get_max_queue_minutes(self) -> float:
-        raw = getattr(self.cfg, "cloud_game_max_queue_time", 60)
+        raw = getattr(self.cfg, "cloud_game_max_queue_time", 0)
+        if isinstance(raw, bool):
+            return 0.0
         try:
             minutes = float(raw)
-            if math.isfinite(minutes) and minutes > 0:
+            if math.isfinite(minutes) and minutes >= 0:
                 return minutes
         except (TypeError, ValueError):
             pass
-        return 60.0
+        return 0.0
 
     def _inspect_probe_dialogs(self, probe: dict, *, allow_network_reconnect: bool = False) -> str | None:
         dialogs = probe.get("dialogs") or {}
@@ -886,7 +888,13 @@ class AndroidWebCloudController(GameControllerBase):
             raise WebCloudError("webview_disconnected", "云游戏网络连接已中断，请重新开始", detail=reason)
         return None
 
-    def _wait_initial_probe(self, *, respect_pause: bool = True, allow_network_reconnect: bool = False) -> dict:
+    def _wait_initial_probe(
+        self,
+        *,
+        respect_pause: bool = True,
+        allow_network_reconnect: bool = False,
+        defer_stale_dialogs: bool = False,
+    ) -> dict:
         active_start = self._active_now()
         hydrate_wait = min(max(0.0, float(self._login_hydrate_wait_s)), float(self._entry_ready_timeout_s))
         lobby_unhydrated_since: float | None = None
@@ -894,6 +902,17 @@ class AndroidWebCloudController(GameControllerBase):
             self._checkpoint(respect_pause=respect_pause)
             self._check_mobile_data_allowed()
             probe = self._probe_page(respect_pause=respect_pause)
+            dialogs = probe.get("dialogs") or {}
+            if defer_stale_dialogs:
+                if dialogs.get("browserUnsupported"):
+                    raise WebCloudError("webview_unsupported")
+                if (
+                    dialogs.get("disconnected")
+                    or dialogs.get("paidTimeConfirm")
+                    or dialogs.get("insufficientTime")
+                    or probe.get("entryState") == "select_queue"
+                ):
+                    return probe
             disc = self._inspect_probe_dialogs(probe, allow_network_reconnect=allow_network_reconnect)
             if disc is not None:
                 return probe
@@ -1073,13 +1092,28 @@ class AndroidWebCloudController(GameControllerBase):
         if not self._page_ready:
             self._ensure_page_ready(respect_pause=respect_pause)
 
+        fresh_startup = not disconnected and not self._started
         allow_net_reconnect = not disconnected and self._reconnect_attempts < 1
-        probe = self._wait_initial_probe(respect_pause=respect_pause, allow_network_reconnect=True)
+        probe = self._wait_initial_probe(
+            respect_pause=respect_pause,
+            allow_network_reconnect=True,
+            defer_stale_dialogs=fresh_startup,
+        )
 
-        # 若新一轮开局时复用 WebView 仍残留上一轮的断线/网络错误弹窗，先重载官方页清理残余模态框，不消耗本轮 1/1 重连额度。
+        # 若新一轮开局时复用 WebView 仍残留上一轮的断线、队列选择或计费弹窗，先重载官方页清理残余模态框，不消耗本轮 1/1 重连额度。
         dialogs = probe.get("dialogs") or {}
-        if not disconnected and not self._started and dialogs.get("disconnected"):
-            self.log_info(f"开局检测到上一轮残留断线弹窗（{dialogs.get('disconnected')}），重新加载官方页清理现场")
+        stale_reason = None
+        if fresh_startup:
+            if dialogs.get("disconnected"):
+                stale_reason = f"断线弹窗（{dialogs.get('disconnected')}）"
+            elif probe.get("entryState") == "select_queue":
+                stale_reason = "队列选择弹窗"
+            elif dialogs.get("paidTimeConfirm"):
+                stale_reason = "星云币时长确认弹窗"
+            elif dialogs.get("insufficientTime"):
+                stale_reason = "时长不足弹窗"
+        if stale_reason is not None:
+            self.log_info(f"开局检测到上一轮残留{stale_reason}，重新加载官方页清理现场")
             self._reload_official_page_for_reconnect(respect_pause=respect_pause)
             probe = self._wait_initial_probe(respect_pause=respect_pause, allow_network_reconnect=False)
             dialogs = probe.get("dialogs") or {}
@@ -1138,7 +1172,7 @@ class AndroidWebCloudController(GameControllerBase):
                 probe = None  # 点击进入后下一轮立即重新探测
 
         max_queue_minutes = self._get_max_queue_minutes()
-        max_queue_seconds = max_queue_minutes * 60.0
+        max_queue_seconds = math.inf if max_queue_minutes <= 0 else max_queue_minutes * 60.0
         queue_active_start: float | None = None
         lobby_wait_start: float | None = None
         lobby_retry_clicked = False
@@ -1200,7 +1234,7 @@ class AndroidWebCloudController(GameControllerBase):
                 if wait_text and wait_text != last_wait_text:
                     self.log_info(f"云游戏排队进度：{wait_text}")
                     last_wait_text = wait_text
-                if self._active_now() - queue_active_start >= max_queue_seconds:
+                if math.isfinite(max_queue_seconds) and self._active_now() - queue_active_start >= max_queue_seconds:
                     raise WebCloudError(
                         "cloud_queue_timeout",
                         f"云游戏排队已超过最长等待时间（{max_queue_minutes:g} 分钟）",
@@ -1405,13 +1439,23 @@ class AndroidWebCloudController(GameControllerBase):
             data = self._parse_host_json(host.exitCloudGame(int(self._exit_timeout_ms)), default_code="cleanup_pending")
             confirmed = data.get("ok") is True and data.get("disconnected") is True
             if confirmed:
-                self.log_info("网页云游戏串流已确认断开")
+                if data.get("leftQueue") is True:
+                    self.log_info("已退出云游戏排队并重置页面状态")
+                else:
+                    self.log_info("网页云游戏串流已确认断开")
             else:
                 self.log_warning(f"网页云游戏退出未确认：{data.get('code') or data.get('message')}")
             return confirmed
         except Exception as exc:
             self.log_warning(f"退出网页云游戏异常：{exc}")
             return False
+        finally:
+            reset_state = getattr(host, "resetSessionState", None)
+            if callable(reset_state):
+                try:
+                    reset_state()
+                except Exception as exc:
+                    self.log_debug(f"重置网页云游戏会话状态失败（可忽略）：{exc}")
 
     def finish_run(self, graceful: bool = True) -> bool:
         """任务收尾：先释放输入、解绑暂停控制，再确认串流已断开；返回是否确认退出。"""

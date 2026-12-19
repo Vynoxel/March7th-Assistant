@@ -3,6 +3,7 @@ from utils.game_options import game_option_enabled
 import atexit
 import os
 import json
+import math
 import psutil
 import platform
 import sys
@@ -78,7 +79,7 @@ class CloudGameController(GameControllerBase):
         const entryState = () => {
             if (hasVisible('.game-loading')) return "game_loading";
             if (hasVisible('.game-player')) return "game_running";
-            if (hasVisible("[aria-labelledby*='请选择排队队列']")) return "select_queue";
+            if (hasVisible("[aria-labelledby*='请选择排队队列'], .clg-coin-prior-choose-dialog")) return "select_queue";
             if (hasVisible("[class*='waiting-in-queue']")) return "in_queue";
             if (hasVisible('#mihoyo-login-platform-iframe')) return "login";
             const signedIn = hasVisible('div.user-aid.wel-card__aid');
@@ -973,9 +974,9 @@ class CloudGameController(GameControllerBase):
             client_config.timeout = previous_timeout
 
     def _wait_in_queue(self, timeout=600, *, resume_queue=False, waiting_state=None) -> bool:
-        """在同一等待期限内排队、加载并等待播放器出现。"""
+        """在同一等待期限内排队、加载并等待播放器出现。timeout 为 None 或 <= 0 表示无限制排队。"""
         if self._queue_deadline is None:
-            self._queue_deadline = time.monotonic() + timeout
+            self._queue_deadline = math.inf if (timeout is None or timeout <= 0) else time.monotonic() + timeout
 
         queue_states = self.QUEUE_STATES - {"select_queue"} if resume_queue else self.QUEUE_STATES
 
@@ -1068,9 +1069,12 @@ class CloudGameController(GameControllerBase):
                     # 入场成功可以接续选队列，选择回执丢失后只观察队列或播放器。
                     self._entry_request = "pending"
                 self.driver.execute_script("""
-                    const dialog = Array.from(document.querySelectorAll("[aria-labelledby*='请选择排队队列']"))
+                    const dialog = Array.from(document.querySelectorAll("[aria-labelledby*='请选择排队队列'], .clg-coin-prior-choose-dialog"))
                         .find(el => el.getClientRects().length && getComputedStyle(el).visibility === 'visible');
-                    dialog?.getElementsByClassName("coin-prior-choose-item-include-info")[arguments[0]]?.click();
+                    const items = dialog
+                        ? Array.from(dialog.querySelectorAll(".coin-prior-choose-item, .coin-prior-choose-item-include-info"))
+                        : [];
+                    items[arguments[0]]?.click();
                 """, queue_index)
                 time.sleep(min(2, remaining_queue_time()))
                 status = wait_for_queue_status(self.QUEUE_ENTRY_WAIT_TIMEOUT)
@@ -1133,12 +1137,16 @@ class CloudGameController(GameControllerBase):
         if not self.driver:
             return False
         try:
-            dialog = self.driver.find_elements(By.CSS_SELECTOR, "[aria-labelledby='温馨提示']")
-            if not dialog:
-                return False
-            content = dialog[0].text
-            if "星云币时长不足" in content or "无法消耗免费时长" in content:
-                return True
+            dialogs = self.driver.find_elements(By.CSS_SELECTOR, "[aria-labelledby='温馨提示']")
+            for dialog in dialogs:
+                is_displayed = getattr(dialog, "is_displayed", None)
+                if callable(is_displayed) and not is_displayed():
+                    continue
+                content = getattr(dialog, "text", "") or ""
+                if "是否使用星云币时长进入游戏" in content or "使用星云币时长进入游戏" in content:
+                    continue
+                if "星云币时长不足" in content or "无法消耗免费时长" in content:
+                    return True
             return False
         except Exception:
             return False
@@ -1831,8 +1839,18 @@ class CloudGameController(GameControllerBase):
             self.log_error(f"进入云游戏失败: {e}")
             return False
 
+    def _get_max_queue_seconds(self) -> float | None:
+        raw = getattr(self.cfg, "cloud_game_max_queue_time", 0)
+        if isinstance(raw, bool):
+            return None
+        try:
+            minutes = int(raw)
+        except (TypeError, ValueError, OverflowError):
+            return None
+        return None if minutes <= 0 else minutes * 60
+
     def _finish_cloud_entry(self, *, resume_queue=False, waiting_state=None) -> bool:
-        if not self._wait_in_queue(int(self.cfg.cloud_game_max_queue_time) * 60,
+        if not self._wait_in_queue(self._get_max_queue_seconds(),
                                    resume_queue=resume_queue, waiting_state=waiting_state):
             return False
         pause_ctl.checkpoint()
@@ -2362,6 +2380,110 @@ class CloudGameController(GameControllerBase):
         for k, v in ls.items():
             self.driver.execute_script(f"localStorage.setItem('{k}', arguments[0]);", v)
 
+    _LEAVE_QUEUE_STEP_SCRIPT = """
+        const visible = el => !!(el && el.isConnected && el.getClientRects().length && getComputedStyle(el).display !== 'none' && getComputedStyle(el).visibility !== 'hidden');
+        const norm = el => String((el && (el.innerText || el.textContent)) || '').replace(/\\s+/g, '').trim();
+        const isStoreQueuing = () => {
+            try {
+                const app = document.querySelector('#app');
+                const pinia = app && app.__vue_app__ && app.__vue_app__.config && app.__vue_app__.config.globalProperties && app.__vue_app__.config.globalProperties.$pinia;
+                const dispatch = pinia && pinia._s && pinia._s.get('dispatch');
+                return !!(dispatch && dispatch.isQueuing);
+            } catch (e) {
+                return false;
+            }
+        };
+        const isQueuingNow = () => Array.from(document.querySelectorAll("[class*='waiting-in-queue']")).some(visible) || isStoreQueuing();
+        const findConfirmExit = () => {
+            const dlgs = Array.from(document.querySelectorAll("[role='dialog'], [aria-modal='true'], .van-dialog, .clg-confirm-dialog, [class*='dialog'], [class*='modal']")).filter(visible);
+            let sawDialog = false;
+            for (const d of dlgs) {
+                if (!norm(d).includes('退出排队后再次进入将重新排队')) continue;
+                sawDialog = true;
+                const btns = Array.from(d.querySelectorAll("button, [role='button'], a, div[class*='btn'], span[class*='btn']")).filter(visible);
+                for (const b of btns) {
+                    const t = norm(b);
+                    if (!t || t.length > 24 || t.includes('继续排队') || t.includes('取消')) continue;
+                    if (t.includes('确认退出') || t.includes('确定退出') || t === '确定' || t === '确认') {
+                        return {sawDialog: true, btn: b};
+                    }
+                }
+            }
+            return {sawDialog: sawDialog, btn: null};
+        };
+        const c0 = findConfirmExit();
+        if (c0.sawDialog) {
+            if (c0.btn) {
+                c0.btn.click();
+                return {ok: true, action: 'confirm_leave_queue', queuing: isQueuingNow()};
+            }
+            return {ok: false, action: 'confirm_button_missing', queuing: isQueuingNow()};
+        }
+        if (!isQueuingNow()) {
+            return {ok: true, action: 'not_queuing', queuing: false};
+        }
+        let quitBtn = Array.from(document.querySelectorAll('.waiting-in-queue-footer, .waiting-in-queue__bottom__footer')).find(visible);
+        if (!quitBtn) {
+            const roots = Array.from(document.querySelectorAll("[class*='waiting-in-queue']")).filter(visible);
+            for (const r of roots) {
+                quitBtn = Array.from(r.querySelectorAll('button, div, span')).find(el => visible(el) && norm(el) === '退出排队');
+                if (quitBtn) break;
+            }
+        }
+        if (!quitBtn) {
+            return {ok: false, action: 'quit_button_missing', queuing: true};
+        }
+        quitBtn.click();
+        const c1 = findConfirmExit();
+        if (c1.btn) {
+            c1.btn.click();
+            return {ok: true, action: 'clicked_and_confirmed', queuing: isQueuingNow()};
+        }
+        return {ok: true, action: 'clicked_quit', queuing: isQueuingNow()};
+    """
+
+    def _leave_queue_if_needed(self, driver, *, timeout: float = 4.0) -> bool:
+        """关闭浏览器前若页面处于排队态，先通过官方「退出排队 → 确认退出」触发服务端 leaveDispatchQueue。"""
+        deadline = time.monotonic() + max(0.5, float(timeout))
+        confirmed_leave = False
+        saw_queue = False
+        while time.monotonic() < deadline:
+            try:
+                res = driver.execute_script(self._LEAVE_QUEUE_STEP_SCRIPT)
+            except Exception as exc:
+                self.log_debug(f"关闭浏览器前检查/退出云游戏排队失败（可忽略）: {exc}")
+                return False
+            if not isinstance(res, dict):
+                return False
+            action = res.get("action")
+            queuing = bool(res.get("queuing"))
+            if action == "not_queuing" and not queuing:
+                if saw_queue:
+                    if confirmed_leave:
+                        settle = min(0.7, max(0.0, deadline - time.monotonic()))
+                        if settle > 0:
+                            time.sleep(settle)
+                    self.log_info("已退出云游戏排队")
+                    return True
+                return False
+            saw_queue = True
+            if action in ("confirm_leave_queue", "clicked_and_confirmed"):
+                confirmed_leave = True
+                if not queuing:
+                    settle = min(0.7, max(0.0, deadline - time.monotonic()))
+                    if settle > 0:
+                        time.sleep(settle)
+                    self.log_info("已退出云游戏排队")
+                    return True
+            if res.get("ok") is False:
+                self.log_debug(f"退出云游戏排队未找到目标按钮（{action}），将继续关闭浏览器")
+                return False
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                break
+            time.sleep(min(0.2, remaining))
+        return False
+
     def stop_game(self) -> bool:
         """退出游戏，关闭浏览器"""
         if self._use_webkit():
@@ -2379,8 +2501,10 @@ class CloudGameController(GameControllerBase):
             driver = self.driver
             client_config = driver.command_executor._client_config
             previous_timeout = client_config.timeout
-            client_config.timeout = min(previous_timeout, 15) if previous_timeout is not None else 15
             try:
+                client_config.timeout = min(previous_timeout, 3) if previous_timeout is not None else 3
+                self._leave_queue_if_needed(driver, timeout=4.0)
+                client_config.timeout = min(previous_timeout, 15) if previous_timeout is not None else 15
                 try:
                     driver.execute(Command.CLOSE)
                     self.log_info("关闭浏览器成功")
@@ -2393,6 +2517,8 @@ class CloudGameController(GameControllerBase):
             finally:
                 client_config.timeout = previous_timeout
                 self.driver = None
+
+        self.reset_queue_wait()
 
         # 清理所有未正常退出的浏览器
         try:
