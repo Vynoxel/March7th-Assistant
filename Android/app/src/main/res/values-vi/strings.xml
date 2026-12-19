@@ -858,4 +858,5 @@
     <string name="feedback_code_copy_failed">Sao chép thất bại, hãy thử lại trong lịch sử báo cáo.</string>
     <string name="settings_save_failed">Không lưu được cài đặt. Hãy chắc nhiệm vụ đã kết thúc, kiểm tra các tùy chọn rồi thử lại.</string>
     <string name="settings_load_fallback">Không đọc được cài đặt đã lưu, đã dùng cài đặt mặc định. Hãy kiểm tra cài đặt và tùy chọn nhiệm vụ trước khi chạy.</string>
+    <string name="game_choice_vn_detail">Máy chủ Việt Nam (3T Online), ngôn ngữ chữ trong game phải là Tiếng Trung giản thể</string>
 </resources>

@@ -55,6 +55,7 @@ internal enum class GameChoice(val client: GameClient?) {
     CN(GameClient.CN),
     BILIBILI(GameClient.BILIBILI),
     GLOBAL(GameClient.GLOBAL),
+    VN(GameClient.VN),
     CLOUD_APP(GameClient.CLOUD);
 
     companion object {
@@ -94,6 +95,7 @@ internal val GameChoice.detail: Int?
     get() = when (this) {
         GameChoice.WEB -> R.string.run_mode_web_detail
         GameChoice.GLOBAL -> R.string.game_choice_global_detail
+        GameChoice.VN -> R.string.game_choice_vn_detail
         GameChoice.CLOUD_APP -> R.string.game_choice_cloud_app_detail
         else -> null
     }

@@ -203,6 +203,12 @@ EDITS = {
         ('get() = if (this == GLOBAL) "global" else "cn"',
          'get() = if (this == GLOBAL || this == VN) "global" else "cn"'),
     ],
+    # "Which game" picker (GameChoice) lists the phone clients; add the VN one after Global.
+    UI + "WebCloudUi.kt": [
+        ("    GLOBAL(GameClient.GLOBAL),\n", "    GLOBAL(GameClient.GLOBAL),\n    VN(GameClient.VN),\n"),
+        ("        GameChoice.GLOBAL -> R.string.game_choice_global_detail\n",
+         "        GameChoice.GLOBAL -> R.string.game_choice_global_detail\n        GameChoice.VN -> R.string.game_choice_vn_detail\n"),
+    ],
     UI + "Texts.kt": [
         ("    if (type != InstanceType.CRIMSON_CALYX) return name\n"
          "    val bud = catalog.instances[type].orEmpty().firstOrNull { it.id == name }?.detail ?: return name\n"
@@ -266,7 +272,8 @@ EDITS = {
          '    <string name="settings_vi_project_summary">github.com/Vynoxel/March7th-Assistant</string>\n'),
         ('    <string name="client_global">国际服</string>\n',
          '    <string name="client_global">国际服</string>\n'
-         '    <string name="client_vn">越南服</string>\n'),
+         '    <string name="client_vn">越南服</string>\n'
+         '    <string name="game_choice_vn_detail">越南服（3T Online），游戏语言需为简体中文</string>\n'),
     ],
     "Android/app/src/main/python/android_task.py": [
         ('        self.bridge.log(time_ms, level, "TASK", message, title is not None)\n',
