@@ -19,6 +19,7 @@ on:
       - 'Android/**'
       - 'assets/locales/**'
       - '.github/CHANGELOG_VIETHOA.md'
+      - 'assets/docs/Changelog_vi_VN.md'
 
 permissions:
   contents: write
@@ -61,6 +62,12 @@ jobs:
           latest=$(gh release view -R "$GITHUB_REPOSITORY" --json tagName -q .tagName 2>/dev/null || true)
           base=$(< assets/config/version.txt)
           if [[ "${{ inputs.from_sync }}" == true && ( "$latest" == "$base."* || "$latest" == "$base-"* ) ]]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif [[ "${{ github.event_name }}" == push || "${{ inputs.from_sync }}" == true ]] \
+              && ! grep -qx "## $base" assets/docs/Changelog_vi_VN.md; then
+            # New upstream version: wait for its Vietnamese changelog so users get one release, not two.
+            # A manual run still releases.
+            echo "::notice::Changelog_vi_VN.md chưa có mục $base, chờ dịch xong mới phát hành"
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
