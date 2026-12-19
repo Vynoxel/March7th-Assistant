@@ -14,6 +14,7 @@ on:
 permissions:
   contents: write
   actions: write  # start the Vietnamese build after a sync
+  issues: write   # open an issue when syncing keeps failing, so the owner gets notified
 
 concurrency:
   group: sync-upstream
@@ -47,6 +48,7 @@ jobs:
               set +e
               (
                 set -e
+                exec > >(tee "$RUNNER_TEMP/sync.log") 2>&1
                 git pull -q --rebase origin main  # pick up Vietnamese commits pushed meanwhile
                 bash .github/sync/sync_upstream.sh
                 if ! git diff --cached --quiet; then
@@ -66,7 +68,17 @@ jobs:
                 git fetch -q origin main || true
                 git reset -q --hard origin/main && git clean -fdq
                 # A sync that keeps failing (e.g. upstream changed code the patch scripts edit) needs a person.
-                (( fails < 3 )) || { echo "::error::Sync failed 3 times in a row"; exit 1; }
+                if (( fails >= 3 )); then
+                  echo "::error::Sync failed 3 times in a row"
+                  title="Đồng bộ bản gốc bị lỗi"
+                  if [[ -z "$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "in:title $title" --json number -q '.[].number')" ]]; then
+                    { echo "Đồng bộ với bản gốc thất bại 3 lần liền (commit bản gốc \`$head\`), repo sẽ không tự cập nhật cho tới khi sửa."
+                      echo; echo "Lượt chạy: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+                      echo; echo '```'; tail -n 40 "$RUNNER_TEMP/sync.log"; echo '```'; } > "$RUNNER_TEMP/issue.md"
+                    gh issue create -R "$GITHUB_REPOSITORY" --title "$title" --body-file "$RUNNER_TEMP/issue.md" || true
+                  fi
+                  exit 1
+                fi
               fi
             fi
             sleep 300
