@@ -1,6 +1,39 @@
 # Nhật ký cập nhật
 
-> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.16. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.19. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+
+## v2026.12.19
+
+Người dùng **v2026.12.5 ～ v2026.12.7** gặp thông báo "更新被阻塞" (cập nhật bị chặn), vui lòng xem [Cách xử lý khi nâng cấp từ bản cũ](https://m7a.top/docs/#/assets/docs/UpdateBlocked) (tiếng Trung).
+
+***
+
+Nhà Khai Phá ơi Nhà Khai Phá! Còn nhớ lần trước bản cô nương lén tiết lộ bản cập nhật lớn cho Android không? Hì hì, **đáp án cuối cùng cũng lộ diện rồi!** 🎉✨
+
+Tèn ten — **"Bản web" hoàn toàn mới cho Android chính thức ra mắt!** Lần này không cần Shizuku! Không cần Root! Thậm chí không cần tải game về máy! Chỉ cần mở trợ lý, đăng nhập Cloud Star Rail máy chủ chính thức là bắt đầu chuyến phiêu lưu tự động ngay!
+
+Mà mà, lần này đâu chỉ đơn giản là tiêu thể lực với làm nhiệm vụ hằng ngày đâu nhé! **Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Forgotten Hall, Vùng Không Biết…** cùng rất rất nhiều nhiệm vụ khác giờ đều tự chạy được trên điện thoại rồi! Hừm hừm, ai bảo bản cô nương trên điện thoại chỉ làm được mấy việc đơn giản? 😤
+
+À đúng rồi! Bản cô nương còn lặng lẽ đổi sang bộ nhận diện chữ thông minh hơn, đọc chữ nhanh hơn mà tốn ít bộ nhớ hơn! Trang nhiệm vụ cũng được sắp xếp lại, lúc chọn nhân vật cuối cùng cũng thấy ảnh đại diện luôn!
+
+Tất nhiên bản máy tính cũng được tối ưu một chút, mấy con Bug không nghe lời trong game đám mây và Bustling Kitchen trước đây cũng đã bị dọn dẹp đàng hoàng!
+
+Hì hì, sao nào? Bất ngờ lần này đủ lớn chưa? **Sau này lúc không có máy tính, bản cô nương vẫn lo được nhiều việc hằng ngày cho bạn!**
+
+Rồi rồi, mau đi thử đi! Đây là chiêu lớn bản cô nương ấp ủ lâu lắm đó! 📸💕
+
+- Android thêm cách chạy "Bản web" không cần cấp quyền: không cần Shizuku, không cần Root, cũng không cần tải game, đăng nhập Cloud Star Rail máy chủ chính thức ngay trong app là chạy được, hỗ trợ đổi tài khoản, chế độ tương thích và xem toàn màn hình
+- Bản web trên Android mở thêm nhiều nhiệm vụ: chạy toàn bộ, Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Treasures Lightward (Hồi Ức Hỗn Độn, Chuyện Hư Cấu, Ảo Ảnh Tận Thế), Vũ Trụ Mô Phỏng: Vùng Không Biết, cùng sự kiện, quản lý tài sản và dọn di vật hằng tuần
+- Android sắp xếp lại trang nhiệm vụ và lối chọn "Dùng game nào", chọn nhân vật và xem trước đội hình có hiện ảnh nhân vật
+- Android mặc định dùng bộ nhận diện chữ mới, nhận diện nhanh hơn và tốn ít bộ nhớ hơn, gặp lỗi tự quay về bộ cũ
+- Bản máy tính chuyển trang mượt hơn, sửa lỗi khựng khi chuyển sang trang tài khoản
+- Thống nhất biểu tượng thông báo giữa hai bản, sửa mức độ thông báo cho các thao tác như chụp màn hình quy trình, khởi động công cụ và mã đổi thưởng [#1628](https://github.com/moesnow/March7thAssistant/pull/1628) @Oc8369
+- Sửa lỗi game đám mây có thể bị kẹt khi hiện hộp thoại xác nhận thoát [#1618](https://github.com/moesnow/March7thAssistant/pull/1618) @RxinnotRstar
+- Sửa lỗi game đám mây thỉnh thoảng bị ngắt do quá thời gian khi đang xếp hàng vào game
+- Sửa lỗi Bustling Kitchen tải chậm dễ bị nhầm là quá thời gian rồi thoát
+- Bustling Kitchen mặc định chỉ giữ ảnh chụp màn hình khi có lỗi, giảm dung lượng ổ đĩa [#1627](https://github.com/moesnow/March7thAssistant/pull/1627) @23swccp
+- Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
+- [Hãy theo dõi tài khoản Bilibili của chúng tôi để nhận tin tức và hướng dẫn mới nhất](https://space.bilibili.com/3706960664857075)
 
 ## v2026.12.16
 
