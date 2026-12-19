@@ -192,9 +192,9 @@ Nhóm "Vũ Trụ Mô Phỏng (công cụ ngoài, đã ngừng bảo trì)" thư�
 - "Vận Mệnh", "Độ khó" và "Bật tăng tốc GPU cho Vũ Trụ Mô Phỏng", đều chỉ có hiệu lực với Vũ Trụ Mô Phỏng. Tăng tốc GPU lỗi hoặc không ổn định thì hãy tắt.
 - "Thời gian chờ tối đa Vũ Trụ Mô Phỏng/Vũ Trụ Sai Phân": quá số giờ đặt ra thì buộc dừng.
 
-### Treasures Lightward
+### Ánh Sáng Kho Báu
 
-Treasures Lightward chia làm ba loại khiêu chiến: `Hồi Ức Hỗn Độn`, `Kể Chuyện Hư Cấu` và `Ảo Ảnh Tận Thế`. Mỗi loại đều bật riêng được, và cấu hình riêng phạm vi ải và đội hình. Chạy toàn bộ sẽ xử lý lần lượt theo công tắc và cấu hình của bạn sau khi nội dung hằng tuần làm mới. Chỉ muốn đánh riêng một loại thì chọn khiêu chiến tương ứng ở "Chạy một mục" của Tổng quan là được.
+Ánh Sáng Kho Báu chia làm ba loại khiêu chiến: `Hồi Ức Hỗn Độn`, `Kể Chuyện Hư Cấu` và `Ảo Ảnh Tận Thế`. Mỗi loại đều bật riêng được, và cấu hình riêng phạm vi ải và đội hình. Chạy toàn bộ sẽ xử lý lần lượt theo công tắc và cấu hình của bạn sau khi nội dung hằng tuần làm mới. Chỉ muốn đánh riêng một loại thì chọn khiêu chiến tương ứng ở "Chạy một mục" của Tổng quan là được.
 
 Nên xếp đội hình trước, rồi mới để Chạy toàn bộ tiếp quản nội dung hằng tuần.
 
@@ -263,16 +263,16 @@ Quy tắc kích hoạt:
 
 Khi cần treo máy lâu dài, có thể kiểm tra giờ chạy tiếp theo ở đây.
 
-## Lịch sử Warp
+## Lịch sử Bước Nhảy
 
-Trợ lý đọc trang lịch sử Warp trong game, không thay đổi dữ liệu game.
+Trợ lý đọc trang lịch sử Bước Nhảy trong game, không thay đổi dữ liệu game.
 
-1. Trong game mở "Warp" → "Xem chi tiết" → "Lịch sử Warp", chờ trang lịch sử tải xong.
-2. Quay về trang "Lịch sử Warp" bấm "Cập nhật lịch sử". Lần đầu sẽ đọc toàn bộ lịch sử, có thể mất một hai phút.
+1. Trong game mở "Bước Nhảy" → "Xem chi tiết" → "Lịch sử Bước Nhảy", chờ trang lịch sử tải xong.
+2. Quay về trang "Lịch sử Bước Nhảy" bấm "Cập nhật lịch sử". Lần đầu sẽ đọc toàn bộ lịch sử, có thể mất một hai phút.
 
-Trang hiển thị riêng theo tài khoản (UID) tiến độ bảo hiểm của từng banner, phân bố ra 5 sao, tỉ lệ ra và bảng chi tiết. Menu "Nhập / Xuất" có thể nhập tệp UIGF / SRGF, xuất UIGF, SRGF hoặc Excel. Trong "Thêm thao tác" có thể sao chép liên kết Warp, mở thư mục dữ liệu, hoặc xóa lịch sử của một UID. Liên kết Warp có chứa thông tin đăng nhập tạm thời, chỉ gửi cho công cụ bạn tin tưởng.
+Trang hiển thị riêng theo tài khoản (UID) tiến độ bảo hiểm của từng banner, phân bố ra 5 sao, tỉ lệ ra và bảng chi tiết. Menu "Nhập / Xuất" có thể nhập tệp UIGF / SRGF, xuất UIGF, SRGF hoặc Excel. Trong "Thêm thao tác" có thể sao chép liên kết Bước Nhảy, mở thư mục dữ liệu, hoặc xóa lịch sử của một UID. Liên kết Bước Nhảy có chứa thông tin đăng nhập tạm thời, chỉ gửi cho công cụ bạn tin tưởng.
 
-Lịch sử Warp được lưu riêng theo tài khoản ở `userdata/gacha/<UID>.json`. Khi dùng thư mục dữ liệu tùy chỉnh, vị trí là `gacha/<UID>.json` trong thư mục đó; khi giữ bố cục cũ, vị trí là `logs/gacha/<UID>.json` trong thư mục chương trình. Lần đầu mở "Lịch sử Warp" sẽ sắp xếp `warp.json` cũ theo UID, và giữ bản sao lưu `.bak` của tệp gốc cạnh bản ghi mới. Khi tệp cũ bị hỏng hoặc nội dung xung đột, trang sẽ báo lý do, và có nút mở thư mục chứa tệp.
+Lịch sử Bước Nhảy được lưu riêng theo tài khoản ở `userdata/gacha/<UID>.json`. Khi dùng thư mục dữ liệu tùy chỉnh, vị trí là `gacha/<UID>.json` trong thư mục đó; khi giữ bố cục cũ, vị trí là `logs/gacha/<UID>.json` trong thư mục chương trình. Lần đầu mở "Lịch sử Bước Nhảy" sẽ sắp xếp `warp.json` cũ theo UID, và giữ bản sao lưu `.bak` của tệp gốc cạnh bản ghi mới. Khi tệp cũ bị hỏng hoặc nội dung xung đột, trang sẽ báo lý do, và có nút mở thư mục chứa tệp.
 
 ## Hộp công cụ
 
@@ -387,7 +387,7 @@ Client game và cổng được nhận tự động, không cần tự điền. 
 
 **Phím trong game**
 
-"Tự nhận diện phím game" sẽ đọc cài đặt phím của client cục bộ trên Windows, không đọc được thì dùng các phím dưới đây: tương tác, chi tiết nhân vật trong chiến đấu, Bí kỹ, bản đồ, Warp, tin nhắn và tự động chiến đấu. Trong đó "Bí kỹ" chỉ có hiệu lực với các nhiệm vụ tích hợp như Tiêu thể lực và Treasures Lightward. Phím của Vũ Trụ Mô Phỏng và càn quét bản đồ, hãy xem tài liệu và tệp cấu hình riêng của dự án bên thứ ba tương ứng.
+"Tự nhận diện phím game" sẽ đọc cài đặt phím của client cục bộ trên Windows, không đọc được thì dùng các phím dưới đây: tương tác, chi tiết nhân vật trong chiến đấu, Bí kỹ, bản đồ, Bước Nhảy, tin nhắn và tự động chiến đấu. Trong đó "Bí kỹ" chỉ có hiệu lực với các nhiệm vụ tích hợp như Tiêu thể lực và Ánh Sáng Kho Báu. Phím của Vũ Trụ Mô Phỏng và càn quét bản đồ, hãy xem tài liệu và tệp cấu hình riêng của dự án bên thứ ba tương ứng.
 
 ### Sau khi xong nhiệm vụ
 
@@ -441,7 +441,7 @@ Các phím tắt toàn cục ở đây dùng được cả khi game hoặc trợ
 - "Tạm dừng/Tiếp tục nhiệm vụ (phím tắt toàn cục, hỗ trợ nền)": mặc định `F8`, chỉ có hiệu lực với nhiệm vụ tích hợp.
 - "Tự động hội thoại (phím tắt toàn cục, hỗ trợ nền)": mặc định `F9`.
 
-Các phím trong game như Bí kỹ, bản đồ, Warp ở "Cài đặt → Game và khởi động → Phím trong game".
+Các phím trong game như Bí kỹ, bản đồ, Bước Nhảy ở "Cài đặt → Game và khởi động → Phím trong game".
 
 ### Giao diện và cửa sổ
 
@@ -478,7 +478,7 @@ Muốn tự chuyển sang vị trí mới, trước tiên dừng trợ lý, ché
 
 Muốn dùng riêng một thư mục dữ liệu khác, có thể chỉ định `--data-dir "D:\M7A-data"` (macOS như `--data-dir ~/M7A-data`) hoặc đặt biến môi trường `M7A_DATA_DIR`. Với bản cài macOS, đường dẫn tương đối được tính từ `~/Library/Application Support/March7thAssistant`, và không được trỏ vào bên trong gói `.app`. Thư mục chỉ định rõ ràng sẽ được dùng ngay, dữ liệu cũ có thể chép sang qua "Nhập từ thư mục bản cũ".
 
-Vị trí lưu Lịch sử Warp xem mục "Lịch sử Warp" ở trên.
+Vị trí lưu Lịch sử Bước Nhảy xem mục "Lịch sử Bước Nhảy" ở trên.
 
 #### Sao lưu, khôi phục và gói chẩn đoán
 

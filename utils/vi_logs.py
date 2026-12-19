@@ -859,7 +859,7 @@ _TABLE = {
     # module/gacha/fetch.py
     '[gacha] 未发现游戏数据目录': '[gacha] Không tìm thấy thư mục dữ liệu game',
     '[gacha] 缓存目录数={p1} 唯一候选={p2} 首选版本={p3} 来源={p4} 时间={p5} 块={p6} 路径={p7}': '[gacha] Số thư mục cache={p1} ứng viên duy nhất={p2} phiên bản ưu tiên={p3} nguồn={p4} thời gian={p5} khối={p6} đường dẫn={p7}',
-    '[gacha] 扫描 {p1} 个游戏目录后未找到跃迁缓存链接': '[gacha] Đã quét {p1} thư mục game mà không tìm thấy liên kết cache Warp',
+    '[gacha] 扫描 {p1} 个游戏目录后未找到跃迁缓存链接': '[gacha] Đã quét {p1} thư mục game mà không tìm thấy liên kết cache Bước Nhảy',
     '[gacha] 接口返回非零状态 retcode={p1} pool={p2} page={p3} message={p4}': '[gacha] Máy chủ trả trạng thái khác 0 retcode={p1} pool={p2} page={p3} message={p4}',
 
     # module/gacha/stats.py

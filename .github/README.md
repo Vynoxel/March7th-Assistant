@@ -48,7 +48,7 @@ Gặp sự cố, hãy xem trước khi hỏi: [Câu hỏi thường gặp](../as
 - **Bản Android**: cài thẳng lên điện thoại, game chạy trong màn hình ảo ở nền, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và Nhận thưởng, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md)
 - **PlayCover (macOS, thử nghiệm)**: chạy bản game iOS trên Mac chip Apple Silicon, không chiếm chuột, xem [PlayCover (macOS)](../assets/docs/PlayCover_vi_VN.md)
 - **Luân phiên nhiều tài khoản**: bản Windows chạy client trên máy có thể thêm nhiều tài khoản và làm nhiệm vụ lần lượt theo thứ tự; máy chủ chính thức Trung Quốc đổi tài khoản ngay trong khung đăng nhập của game, lịch hẹn giờ và `m7a.exe --account` cũng chạy được theo tài khoản, xem [Chi tiết tính năng và cài đặt](../assets/docs/Reference_vi_VN.md)
-- **Xuất lịch sử Warp**: hỗ trợ chuẩn [UIGF](https://uigf.org/zh/standards/uigf.html)/[SRGF](https://uigf.org/zh/standards/srgf.html)
+- **Xuất lịch sử Bước Nhảy**: hỗ trợ chuẩn [UIGF](https://uigf.org/zh/standards/uigf.html)/[SRGF](https://uigf.org/zh/standards/srgf.html)
 - **Hộp công cụ**: tự động hội thoại, mở khóa FPS, mã đổi quà, chế độ cảm ứng
 - **Gửi thông báo** về tình trạng hoàn thành Huấn luyện hằng ngày và các nhiệm vụ khác
 - **Tự khởi động** khi nhiệm vụ làm mới hoặc thể lực hồi tới mức chỉ định

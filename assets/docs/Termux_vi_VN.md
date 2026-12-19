@@ -63,7 +63,7 @@ termux-wake-lock
 
 ### 3. Tạo thư mục dự án và tải tệp cấu hình
 
-Các lệnh dưới đây dành cho bản cài mới. Bản cài cũ chỉ có cấu hình ở `~/march7thassistant/config.yaml` có thể tiếp tục dùng cách gắn cũ; muốn chuyển sang `userdata`, hãy dừng trợ lý trong Termux và sao lưu `~/march7thassistant` trước. Trong thư mục này, sao chép cấu hình cũ thành `userdata/config.yaml`, rồi sao chép nội dung trong `logs/` và `3rdparty/WebBrowser/UserProfile/` lần lượt vào `userdata/logs/` và `userdata/browser/`. Nếu trước đây có lịch sử Warp, còn phải sao chép `<UID>.json` và bản sao lưu `.bak` trong `logs/gacha/` vào `userdata/gacha/`. Sao chép xong thì chạy `start-m7a.sh` bản mới, nó sẽ gắn `userdata` đã chuẩn bị.
+Các lệnh dưới đây dành cho bản cài mới. Bản cài cũ chỉ có cấu hình ở `~/march7thassistant/config.yaml` có thể tiếp tục dùng cách gắn cũ; muốn chuyển sang `userdata`, hãy dừng trợ lý trong Termux và sao lưu `~/march7thassistant` trước. Trong thư mục này, sao chép cấu hình cũ thành `userdata/config.yaml`, rồi sao chép nội dung trong `logs/` và `3rdparty/WebBrowser/UserProfile/` lần lượt vào `userdata/logs/` và `userdata/browser/`. Nếu trước đây có lịch sử Bước Nhảy, còn phải sao chép `<UID>.json` và bản sao lưu `.bak` trong `logs/gacha/` vào `userdata/gacha/`. Sao chép xong thì chạy `start-m7a.sh` bản mới, nó sẽ gắn `userdata` đã chuẩn bị.
 
 ```bash
 mkdir -p march7thassistant/userdata

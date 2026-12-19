@@ -96,7 +96,7 @@ Bên trái cửa sổ chính là thanh bên, các trang hay dùng đều ở đ�
 | Tổng quan | Trang chủ. Xem Sức Mạnh Khai Phá và hôm nay đã làm gì, bấm "Bắt đầu Chạy toàn bộ" |
 | Nhiệm vụ | Quyết định từng nhiệm vụ có làm không, làm thế nào, ví dụ Tiêu thể lực cày phó bản nào |
 | Chạy | Xem đang làm bước nào, lịch sử chạy trước đây, thêm lịch hẹn giờ |
-| Lịch sử Warp | Xem, nhập và xuất lịch sử Warp |
+| Lịch sử Bước Nhảy | Xem, nhập và xuất lịch sử Bước Nhảy |
 | Hộp công cụ | Các công cụ nhỏ dùng riêng như tự động hội thoại, ảnh chụp game, mã đổi quà |
 | Quy trình | Tự ghép các bước tự động hóa, thường không cần dùng |
 | Trợ giúp | Chính là tài liệu bạn đang đọc |
@@ -168,7 +168,7 @@ Nội dung hằng tuần mặc định không bật hết. Muốn Chạy toàn b
 
 - **Chiến Tranh Tiền Tệ**: sau khi bật "Nhiệm vụ → Chiến Tranh Tiền Tệ → Đưa vào Chạy toàn bộ", Chạy toàn bộ sẽ tự đi đánh khi phần thưởng điểm tuần này chưa nhận đủ. Mặc định dùng Ván cờ ép xung và cấp bậc thấp nhất, Ván cờ ép xung phải mở khóa trong game trước. Muốn cày điểm thăng cấp hoặc leo cấp bậc, chọn trong "Cấu hình nhanh" cùng trang. Chỉ hỗ trợ client PC Tiếng Trung giản thể.
 - **Vũ Trụ Sai Phân**: sau khi bật "Nhiệm vụ → Vũ Trụ Sai Phân → Đưa vào Chạy toàn bộ", mỗi tuần tự nhận phần thưởng điểm.
-- **Treasures Lightward**: trong "Nhiệm vụ → Treasures Lightward" bật riêng Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu và Ảo Ảnh Tận Thế, rồi sắp xếp đội hình cần dùng. Nên xếp đội hình trước rồi mới giao cho Chạy toàn bộ.
+- **Ánh Sáng Kho Báu**: trong "Nhiệm vụ → Ánh Sáng Kho Báu" bật riêng Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu và Ảo Ảnh Tận Thế, rồi sắp xếp đội hình cần dùng. Nên xếp đội hình trước rồi mới giao cho Chạy toàn bộ.
 - **Dư Âm Chiến Đấu**: sau khi bật "Nhiệm vụ → Dư Âm Chiến Đấu", ba lượt Dư Âm Chiến Đấu mỗi tuần sẽ được ưu tiên dùng Sức Mạnh Khai Phá để hoàn thành. Có thể chọn đánh boss nào, bắt đầu đánh từ thứ mấy.
 - **Càn quét bản đồ**: bật ở "Nhiệm vụ → Càn quét bản đồ". Trước khi dùng hãy mở hết các điểm neo cần thiết, hoàn thành các nhiệm vụ gây cản trở dịch chuyển và tìm đường, và đặt FPS game là 60.
 

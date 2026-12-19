@@ -879,13 +879,13 @@
     <string name="task_group_special">Chuyên đề</string>
     <string name="task_group_special_note">Nhận hết thưởng thì không cần chạy nữa</string>
     <string name="task_home_tag">Trang chủ</string>
-    <string name="tasks_more_in_web">Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Treasures Lightward, Vùng Không Biết và các nhiệm vụ khác chỉ có ở bản web, có thể đổi sang bản web ở «Cài đặt → Dùng game nào».</string>
+    <string name="tasks_more_in_web">Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Ánh Sáng Kho Báu, Vùng Không Biết và các nhiệm vụ khác chỉ có ở bản web, có thể đổi sang bản web ở «Cài đặt → Dùng game nào».</string>
     <string name="task_brief_nothing">Hiện chưa làm gì cả, bấm vào để bật việc cần làm</string>
     <string name="task_main_same">Hiện giống Hằng ngày, chưa thêm việc hằng tuần, hằng tháng</string>
     <string name="task_main_brief">Hằng ngày, thêm %1$s</string>
     <string name="brief_pair">%1$s · %2$s</string>
     <string name="task_routine_chain">Lượt này: %1$s</string>
-    <string name="task_challenge">Treasures Lightward</string>
+    <string name="task_challenge">Ánh Sáng Kho Báu</string>
     <string name="task_assets">Quản lý tài sản</string>
     <string name="status_done_today">Hôm nay đã xong</string>
     <string name="status_done_week">Tuần này đã xong</string>
@@ -928,7 +928,7 @@
     <string name="daily_intro">Làm bù nhiệm vụ huấn luyện chưa xong, nhận điểm hoạt động và hộp quà.</string>
     <string name="daily_group_memory_one">Làm bù nhiệm vụ huấn luyện bằng «Hồi Ức I»</string>
     <string name="option_memory_one">Hoàn thành nhiệm vụ bằng «Hồi Ức I»</string>
-    <string name="option_memory_one_summary">Khi Huấn luyện có nhiệm vụ như tiêu diệt kẻ địch, phá điểm yếu, hoàn thành Forgotten Hall, sẽ dùng đội bên dưới đánh «Hồi Ức I» để hoàn thành. Cần mở khóa Hồi Ức Hỗn Độn trong game trước.</string>
+    <string name="option_memory_one_summary">Khi Huấn luyện có nhiệm vụ như tiêu diệt kẻ địch, phá điểm yếu, hoàn thành Sảnh Đường Lãng Quên, sẽ dùng đội bên dưới đánh «Hồi Ức I» để hoàn thành. Cần mở khóa Hồi Ức Hỗn Độn trong game trước.</string>
     <string name="option_memory_one_team">Đội «Hồi Ức I»</string>
     <string name="option_memory_one_team_summary">Bấm để sửa nhân vật và Bí kỹ</string>
     <string name="power_include">Thêm vào Hằng ngày</string>
@@ -1150,7 +1150,7 @@
     <string name="game_choice_cloud_app">App Cloud Star Rail</string>
     <string name="game_choice_cloud_app_detail">Không cần tải game, có thể phải xếp hàng</string>
     <string name="game_choice_global_detail">Ngôn ngữ chữ trong game phải là Tiếng Trung giản thể</string>
-    <string name="game_choice_web_short">Hỗ trợ thêm Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Treasures Lightward…; không cần tải game, khi chạy phải ở trong trợ lý</string>
+    <string name="game_choice_web_short">Hỗ trợ thêm Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Ánh Sáng Kho Báu…; không cần tải game, khi chạy phải ở trong trợ lý</string>
     <string name="game_choice_more">Còn %1$d game khác không thấy trên điện thoại</string>
     <string name="game_choice_expand">Mở rộng</string>
     <string name="game_choice_collapse">Thu gọn</string>
@@ -1158,7 +1158,7 @@
     <string name="game_choice_summary">%1$s · %2$s</string>
     <string name="run_mode_locked">Không đổi game được trong lúc nhiệm vụ đang chạy.</string>
     <string name="run_mode_web">Bản web</string>
-    <string name="run_mode_web_detail">Hỗ trợ nhiều nhiệm vụ hơn game trên điện thoại: Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Treasures Lightward, Vùng Không Biết… Mở trang web Cloud Star Rail ngay trong trợ lý, không cần tải.</string>
+    <string name="run_mode_web_detail">Hỗ trợ nhiều nhiệm vụ hơn game trên điện thoại: Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Ánh Sáng Kho Báu, Vùng Không Biết… Mở trang web Cloud Star Rail ngay trong trợ lý, không cần tải.</string>
     <string name="run_mode_tag_no_grant">Không cần cấp quyền</string>
     <string name="run_mode_tag_more_tasks">Hỗ trợ nhiều nhiệm vụ hơn</string>
     <string name="run_mode_tag_foreground">Khi chạy phải ở trong trợ lý</string>

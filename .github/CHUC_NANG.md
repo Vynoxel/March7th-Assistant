@@ -19,7 +19,7 @@ Hằng tuần
 Công cụ
 - Tự động hội thoại (tự bấm thoại, bỏ qua, chọn đáp án)
 - Mở khóa FPS, chế độ cảm ứng
-- Xuất lịch sử Warp (UIGF/SRGF)
+- Xuất lịch sử Bước Nhảy (UIGF/SRGF)
 
 Khác
 - Luân phiên nhiều tài khoản

@@ -104,7 +104,7 @@ Sau `--report` có thể ghi mã lần chạy để chỉ định báo cáo lầ
 
 Chạy `m7a.exe --status` để tra thư mục dữ liệu `data_dir`, tệp cấu hình `config_file` và thư mục nhật ký `logs_dir`. Mỗi lần chạy để lại bản ghi trong thư mục mà `runs_dir` chỉ tới: `<mã lần chạy>.log` là toàn bộ đầu ra, `<mã lần chạy>.json` là trạng thái, lý do, lỗi và ảnh chụp lúc thất bại.
 
-Lịch sử Warp được lưu thành tệp riêng theo UID. Thư mục dữ liệu mặc định hoặc tùy chỉnh dùng `<data_dir>/gacha/<UID>.json`, bố cục cũ dùng `<logs_dir>/gacha/<UID>.json`. Ở trang "Lịch sử Warp" của bản desktop, mở "Thêm thao tác" để tìm thư mục dữ liệu hiện tại.
+Lịch sử Bước Nhảy được lưu thành tệp riêng theo UID. Thư mục dữ liệu mặc định hoặc tùy chỉnh dùng `<data_dir>/gacha/<UID>.json`, bố cục cũ dùng `<logs_dir>/gacha/<UID>.json`. Ở trang "Lịch sử Bước Nhảy" của bản desktop, mở "Thêm thao tác" để tìm thư mục dữ liệu hiện tại.
 
 ### Chỉ định tài khoản và luân phiên
 

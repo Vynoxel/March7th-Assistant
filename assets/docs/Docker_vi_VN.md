@@ -193,9 +193,9 @@ services:
 
 ## Lưu dữ liệu lâu dài
 
-Bản mới chỉ cần gắn `./userdata:/m7a/userdata`. Trên máy chủ, cài đặt nằm ở `userdata/config.yaml`, nhật ký ở `userdata/logs/`, trạng thái đăng nhập game đám mây ở `userdata/browser/`. Lịch sử Warp của từng tài khoản lưu ở `userdata/gacha/<UID>.json`.
+Bản mới chỉ cần gắn `./userdata:/m7a/userdata`. Trên máy chủ, cài đặt nằm ở `userdata/config.yaml`, nhật ký ở `userdata/logs/`, trạng thái đăng nhập game đám mây ở `userdata/browser/`. Lịch sử Bước Nhảy của từng tài khoản lưu ở `userdata/gacha/<UID>.json`.
 
-Các bản triển khai đã gắn riêng `config.yaml`, `logs`, `3rdparty/WebBrowser/UserProfile` có thể tiếp tục dùng tệp Compose cũ. Với bố cục này, lịch sử Warp và bản sao lưu của từng tài khoản đều lưu ở `logs/gacha/` trên máy chủ.
+Các bản triển khai đã gắn riêng `config.yaml`, `logs`, `3rdparty/WebBrowser/UserProfile` có thể tiếp tục dùng tệp Compose cũ. Với bố cục này, lịch sử Bước Nhảy và bản sao lưu của từng tài khoản đều lưu ở `logs/gacha/` trên máy chủ.
 
 Muốn chuyển sang gắn một volume, hãy dừng container và sao lưu trước. Trên máy chủ, sao chép `config.yaml` cũ thành `userdata/config.yaml`, sao chép nhật ký và cấu hình trình duyệt lần lượt vào `userdata/logs/` và `userdata/browser/`. Rồi sao chép `<UID>.json` và bản sao lưu `.bak` trong `logs/gacha/` cũ vào `userdata/gacha/`. Nếu bản ghi cũ vẫn nằm ở `/m7a/warp.json` trong container, phải sao chép nó ra `userdata/gacha/warp.json` trên máy chủ trước khi dựng lại container. Xong thì sửa phần gắn trong Compose rồi khởi động.
 

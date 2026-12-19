@@ -1052,7 +1052,7 @@ msgstr "Trang chủ"
 
 #: app/main_window.py:300
 msgid "抽卡记录"
-msgstr "Lịch sử Warp"
+msgstr "Lịch sử Bước Nhảy"
 
 #: app/main_window.py:301
 msgid "工具箱"
@@ -2186,7 +2186,7 @@ msgstr ""
 
 #: app/setting_interface.py:870
 msgid "逐光捡金"
-msgstr "Treasures Lightward"
+msgstr "Ánh Sáng Kho Báu"
 
 #: app/setting_interface.py:875
 msgid "启用混沌回忆"
@@ -3404,7 +3404,7 @@ msgstr "Đổi phím"
 
 #: app/setting_interface.py:2520
 msgid "配置秘技、地图、跃迁、停止任务等按键设置"
-msgstr "Cấu hình phím cho bí kỹ, bản đồ, Warp, dừng nhiệm vụ..."
+msgstr "Cấu hình phím cho bí kỹ, bản đồ, Bước Nhảy, dừng nhiệm vụ..."
 
 #: app/setting_interface.py:2523
 msgid "关于"
@@ -3771,7 +3771,7 @@ msgstr "Tên tài khoản không được để trống"
 
 #: app/sub_interfaces/hotkey_interface.py:20
 msgid "秘技（只对清体力和逐光捡金场景生效）"
-msgstr "Bí kỹ (chỉ có hiệu lực khi tiêu thể lực và Treasures Lightward)"
+msgstr "Bí kỹ (chỉ có hiệu lực khi tiêu thể lực và Ánh Sáng Kho Báu)"
 
 #: app/sub_interfaces/hotkey_interface.py:21
 msgid "地图"
@@ -3779,7 +3779,7 @@ msgstr "Bản đồ"
 
 #: app/sub_interfaces/hotkey_interface.py:22
 msgid "跃迁"
-msgstr "Warp"
+msgstr "Bước Nhảy"
 
 #: app/sub_interfaces/hotkey_interface.py:23
 msgid "自动战斗"
@@ -3860,27 +3860,27 @@ msgstr ""
 
 #: app/tools/warp_export.py:117
 msgid "角色活动跃迁"
-msgstr "Warp Sự Kiện Nhân Vật"
+msgstr "Bước Nhảy Sự Kiện Nhân Vật"
 
 #: app/tools/warp_export.py:118
 msgid "光锥活动跃迁"
-msgstr "Warp Sự Kiện Nón Ánh Sáng"
+msgstr "Bước Nhảy Sự Kiện Nón Ánh Sáng"
 
 #: app/tools/warp_export.py:119
 msgid "Fate[UBW]角色联动跃迁"
-msgstr "Warp Hợp Tác Nhân Vật Fate[UBW]"
+msgstr "Bước Nhảy Hợp Tác Nhân Vật Fate[UBW]"
 
 #: app/tools/warp_export.py:120
 msgid "Fate[UBW]光锥联动跃迁"
-msgstr "Warp Hợp Tác Nón Ánh Sáng Fate[UBW]"
+msgstr "Bước Nhảy Hợp Tác Nón Ánh Sáng Fate[UBW]"
 
 #: app/tools/warp_export.py:121
 msgid "常驻跃迁"
-msgstr "Warp Thường Trực"
+msgstr "Bước Nhảy Thường Trực"
 
 #: app/tools/warp_export.py:122
 msgid "新手跃迁"
-msgstr "Warp Tân Thủ"
+msgstr "Bước Nhảy Tân Thủ"
 
 #: app/tools/warp_export.py:193
 msgid "抽"
@@ -3888,7 +3888,7 @@ msgstr "lượt"
 
 #: app/tools/warp_export.py:318
 msgid "请重新打开游戏抽卡记录"
-msgstr "Vui lòng mở lại lịch sử Warp trong game"
+msgstr "Vui lòng mở lại lịch sử Bước Nhảy trong game"
 
 #: app/tools/warp_export.py:318
 msgid "身份认证已过期"
@@ -3920,7 +3920,7 @@ msgstr "Múi giờ không khớp với dữ liệu gốc"
 
 #: app/tools/warp_export.py:473
 msgid "请确认是否已打开游戏抽卡记录"
-msgstr "Vui lòng xác nhận đã mở lịch sử Warp trong game"
+msgstr "Vui lòng xác nhận đã mở lịch sử Bước Nhảy trong game"
 
 #: app/tools/warp_export.py:473
 msgid "未找到URL"
@@ -3928,7 +3928,7 @@ msgstr "Không tìm thấy URL"
 
 #: app/tools/warp_export.py:499
 msgid "跃迁数据获取失败(´▔∀▔`)"
-msgstr "Lấy dữ liệu Warp thất bại (´▔∀▔`)"
+msgstr "Lấy dữ liệu Bước Nhảy thất bại (´▔∀▔`)"
 
 #: app/tools_interface.py:36
 msgid "自动对话"
@@ -4094,7 +4094,7 @@ msgstr "Đã tắt Tự động hội thoại"
 
 #: app/warp_interface.py:117
 msgid "导入抽卡记录"
-msgstr "Nhập lịch sử Warp"
+msgstr "Nhập lịch sử Bước Nhảy"
 
 #: app/warp_interface.py:117
 msgid "UIGF / SRGF 格式 (*.json)"
@@ -4102,7 +4102,7 @@ msgstr "Định dạng UIGF / SRGF (*.json)"
 
 #: app/warp_interface.py:173
 msgid "导出抽卡记录"
-msgstr "Xuất lịch sử Warp"
+msgstr "Xuất lịch sử Bước Nhảy"
 
 #: app/warp_interface.py:182
 msgid "UIGF 格式 (*.json)"
@@ -4142,11 +4142,11 @@ msgstr "Lượt trong bảo hiểm"
 
 #: app/warp_interface.py:350
 msgid "清空抽卡记录"
-msgstr "Xóa lịch sử Warp"
+msgstr "Xóa lịch sử Bước Nhảy"
 
 #: app/warp_interface.py:351
 msgid "确定要清空抽卡记录吗？此操作不可撤销。"
-msgstr "Bạn có chắc muốn xóa lịch sử Warp? Không thể hoàn tác thao tác này."
+msgstr "Bạn có chắc muốn xóa lịch sử Bước Nhảy? Không thể hoàn tác thao tác này."
 
 #: app/workflow_interface.py:86
 msgid "流程信息"
@@ -7942,7 +7942,7 @@ msgstr "Đã xóa thông tin đăng nhập và cài đặt game"
 
 #: app/tools/warp_import.py:20
 msgid "抽卡记录格式无效。"
-msgstr "Định dạng lịch sử Warp không hợp lệ."
+msgstr "Định dạng lịch sử Bước Nhảy không hợp lệ."
 
 #: app/tools/warp_import.py:25
 msgid "仅支持单账号导入，请导出只包含一个星铁账号的文件。"
@@ -7956,15 +7956,15 @@ msgstr "Tệp thiếu UID tài khoản hợp lệ, không thể nhập an toàn.
 
 #: app/tools/warp_import.py:42
 msgid "抽卡记录时区无效，无法安全合并。"
-msgstr "Múi giờ của lịch sử Warp không hợp lệ, không thể gộp an toàn."
+msgstr "Múi giờ của lịch sử Bước Nhảy không hợp lệ, không thể gộp an toàn."
 
 #: app/tools/warp_import.py:50
 msgid "抽卡记录缺少有效 ID 或必要字段。"
-msgstr "Lịch sử Warp thiếu ID hợp lệ hoặc trường bắt buộc."
+msgstr "Lịch sử Bước Nhảy thiếu ID hợp lệ hoặc trường bắt buộc."
 
 #: app/tools/warp_import.py:53
 msgid "抽卡记录包含不支持的卡池或星级。"
-msgstr "Lịch sử Warp chứa banner hoặc số sao không được hỗ trợ."
+msgstr "Lịch sử Bước Nhảy chứa banner hoặc số sao không được hỗ trợ."
 
 #: app/tools/warp_import.py:55
 msgid "记录中的账号与文件账号不一致，已停止导入。"
@@ -7973,7 +7973,7 @@ msgstr ""
 
 #: app/tools/warp_import.py:61
 msgid "抽卡记录时间无效。"
-msgstr "Thời gian trong lịch sử Warp không hợp lệ."
+msgstr "Thời gian trong lịch sử Bước Nhảy không hợp lệ."
 
 #: app/tools/warp_import.py:73
 msgid "相同记录 ID 的内容不一致，已停止导入。"
@@ -8006,7 +8006,7 @@ msgstr "Kiểm tra bản sao lưu thất bại, bản ghi gốc không bị thay
 
 #: app/warp_interface.py:143
 msgid "确认导入抽卡记录"
-msgstr "Xác nhận nhập lịch sử Warp"
+msgstr "Xác nhận nhập lịch sử Bước Nhảy"
 
 #: app/warp_interface.py:150
 msgid "确认合并"
@@ -8036,7 +8036,7 @@ msgstr "Tiếp"
 
 #: app/warp_interface.py:167
 msgid "警告：替换现有抽卡记录"
-msgstr "Cảnh báo: thay thế lịch sử Warp hiện có"
+msgstr "Cảnh báo: thay thế lịch sử Bước Nhảy hiện có"
 
 #: app/warp_interface.py:173
 msgid "确认替换"
@@ -9905,7 +9905,7 @@ msgstr "Đặt phím mở tin nhắn"
 
 #: module/search/setting_text.py:3
 msgid "设置打开跃迁的按键"
-msgstr "Đặt phím mở Warp"
+msgstr "Đặt phím mở Bước Nhảy"
 
 #: module/search/setting_text.py:3
 msgid "设置暂停/继续任务的全局快捷键（支持后台，仅内置任务有效）"
@@ -10069,7 +10069,7 @@ msgstr "Dữ liệu được lưu ở đâu"
 
 #: module/search/setting_text.py:216
 msgid "查看、导入和导出跃迁记录。"
-msgstr "Xem, nhập và xuất lịch sử Warp."
+msgstr "Xem, nhập và xuất lịch sử Bước Nhảy."
 
 #: module/search/setting_text.py:216
 msgid "查看各版本的改动。"
@@ -10310,7 +10310,7 @@ msgstr ""
 "thể chạy riêng ngay"
 
 msgid "抽卡"
-msgstr "Warp"
+msgstr "Bước Nhảy"
 
 msgid "挂机"
 msgstr "Treo máy"
@@ -10749,7 +10749,7 @@ msgstr "Cập nhật hôm qua lúc {time}"
 
 #: module/gacha/update.py:22
 msgid "从游戏更新抽卡记录仅支持 Windows。"
-msgstr "Cập nhật lịch sử Warp từ game chỉ hỗ trợ Windows."
+msgstr "Cập nhật lịch sử Bước Nhảy từ game chỉ hỗ trợ Windows."
 
 #: utils/gacha_transaction.py:33
 msgid "导入中断后文件又发生了变化，请核对原件与备份：{path}"
@@ -10769,25 +10769,25 @@ msgstr ""
 
 #: module/gacha/store.py:102
 msgid "当前以只读方式运行，无法修改抽卡记录。"
-msgstr "Đang chạy ở chế độ chỉ đọc, không thể sửa lịch sử Warp."
+msgstr "Đang chạy ở chế độ chỉ đọc, không thể sửa lịch sử Bước Nhảy."
 
 #: utils/gacha_transaction.py:39
 msgid "抽卡导入备份名称无效：{path}"
-msgstr "Tên bản sao lưu nhập lịch sử Warp không hợp lệ: {path}"
+msgstr "Tên bản sao lưu nhập lịch sử Bước Nhảy không hợp lệ: {path}"
 
 #: module/gacha/store.py:115
 msgid "抽卡导入尚未完成，请在正常启动小助手后重试。"
 msgstr ""
-"Việc nhập lịch sử Warp chưa hoàn tất, vui lòng khởi động trợ lý bình thường "
+"Việc nhập lịch sử Bước Nhảy chưa hoàn tất, vui lòng khởi động trợ lý bình thường "
 "rồi thử lại."
 
 #: utils/gacha_transaction.py:28
 msgid "抽卡导入恢复记录无效：{path}"
-msgstr "Bản ghi khôi phục nhập lịch sử Warp không hợp lệ: {path}"
+msgstr "Bản ghi khôi phục nhập lịch sử Bước Nhảy không hợp lệ: {path}"
 
 #: utils/gacha_transaction.py:43
 msgid "抽卡记录备份校验失败：{path}"
-msgstr "Kiểm tra bản sao lưu lịch sử Warp thất bại: {path}"
+msgstr "Kiểm tra bản sao lưu lịch sử Bước Nhảy thất bại: {path}"
 
 #: module/gacha/transfer.py:25
 msgid "文件中没有可导入的星铁账号。"
@@ -10804,7 +10804,7 @@ msgstr "Đã xuất tệp nhưng không mở được thư mục chứa nó."
 #: module/gacha/store.py:131
 msgid "旧抽卡记录尚未合并，请先在抽卡页查看文件：{path}"
 msgstr ""
-"Lịch sử Warp cũ chưa được gộp, vui lòng xem tệp ở trang lịch sử Warp trước: "
+"Lịch sử Bước Nhảy cũ chưa được gộp, vui lòng xem tệp ở trang lịch sử Bước Nhảy trước: "
 "{path}"
 
 #: module/gacha/update.py:50
@@ -10825,16 +10825,16 @@ msgstr ""
 
 #: module/gacha/transfer.py:155
 msgid "没有可导出的抽卡记录。"
-msgstr "Không có lịch sử Warp nào để xuất."
+msgstr "Không có lịch sử Bước Nhảy nào để xuất."
 
 #: module/gacha/update.py:58
 msgid "游戏未返回含 UID 的抽卡记录。"
-msgstr "Game không trả về lịch sử Warp có UID."
+msgstr "Game không trả về lịch sử Bước Nhảy có UID."
 
 #: module/gacha/fetch.py:214
 msgid "记录分页没有前进，请重新打开游戏抽卡记录后重试。"
 msgstr ""
-"Không chuyển được sang trang bản ghi tiếp theo, vui lòng mở lại lịch sử Warp"
+"Không chuyển được sang trang bản ghi tiếp theo, vui lòng mở lại lịch sử Bước Nhảy"
 " trong game rồi thử lại."
 
 #: module/gacha/transfer.py:28
@@ -10843,7 +10843,7 @@ msgstr "Vui lòng chọn tệp định dạng UIGF v4."
 
 #: module/gacha/transfer.py:143
 msgid "请选择抽卡记录数据目录以外的位置导出。"
-msgstr "Vui lòng chọn vị trí xuất ngoài thư mục dữ liệu lịch sử Warp."
+msgstr "Vui lòng chọn vị trí xuất ngoài thư mục dữ liệu lịch sử Bước Nhảy."
 
 #: module/gacha/transfer.py:145
 msgid "请选择要导出的格式和 UID。"
@@ -10875,25 +10875,25 @@ msgstr ""
 
 #: app/content/gacha_update.py:71
 msgid "还没有成功更新过抽卡记录。"
-msgstr "Chưa từng cập nhật lịch sử Warp thành công."
+msgstr "Chưa từng cập nhật lịch sử Bước Nhảy thành công."
 
 #: module/gacha/store.py:83
 msgid "抽卡记录文件无法解析，请检查文件或从备份恢复。"
 msgstr ""
-"Không đọc được tệp lịch sử Warp, vui lòng kiểm tra tệp hoặc khôi phục từ bản"
+"Không đọc được tệp lịch sử Bước Nhảy, vui lòng kiểm tra tệp hoặc khôi phục từ bản"
 " sao lưu."
 
 #: module/gacha/update.py:70
 msgid "游戏返回的抽卡记录不完整，请重新打开跃迁记录后重试。"
 msgstr ""
-"Lịch sử Warp game trả về không đầy đủ, vui lòng mở lại lịch sử Warp rồi thử "
+"Lịch sử Bước Nhảy game trả về không đầy đủ, vui lòng mở lại lịch sử Bước Nhảy rồi thử "
 "lại."
 
 #: utils/data_backup.py:151
 msgid "所选目录的抽卡导入尚未完成，请先在原安装中打开抽卡页。"
 msgstr ""
-"Việc nhập lịch sử Warp ở thư mục đã chọn chưa hoàn tất, vui lòng mở trang "
-"lịch sử Warp ở bản cài đặt gốc trước."
+"Việc nhập lịch sử Bước Nhảy ở thư mục đã chọn chưa hoàn tất, vui lòng mở trang "
+"lịch sử Bước Nhảy ở bản cài đặt gốc trước."
 
 #: app/gacha/cards.py:135
 msgid "当前保底"
@@ -10913,7 +10913,7 @@ msgstr "lượt · đã kết thúc"
 
 #: app/gacha/cards.py:142
 msgid "新手跃迁最多 {limit} 抽，已经抽完"
-msgstr "Warp tân thủ tối đa {limit} lượt, đã dùng hết"
+msgstr "Bước Nhảy tân thủ tối đa {limit} lượt, đã dùng hết"
 
 #: app/gacha/cards.py:146
 msgid "抽 · 已获得五星"
@@ -11110,24 +11110,24 @@ msgstr "Lọc ra {count} / {total} bản ghi"
 
 #: app/gacha/empty.py:111
 msgid "还没有抽卡记录"
-msgstr "Chưa có lịch sử Warp"
+msgstr "Chưa có lịch sử Bước Nhảy"
 
 #: app/gacha/empty.py:113
 msgid "小助手读取的是游戏里的跃迁记录页，不会改动游戏数据。三步就好："
 msgstr ""
-"Trợ lý đọc trang lịch sử Warp trong game, không sửa dữ liệu game. Chỉ cần ba"
+"Trợ lý đọc trang lịch sử Bước Nhảy trong game, không sửa dữ liệu game. Chỉ cần ba"
 " bước:"
 
 #: app/gacha/empty.py:115
 msgid "这台电脑上不能从游戏更新抽卡记录，可以导入其他工具导出的文件。"
 msgstr ""
-"Máy tính này không cập nhật được lịch sử Warp từ game, có thể nhập tệp do "
+"Máy tính này không cập nhật được lịch sử Bước Nhảy từ game, có thể nhập tệp do "
 "công cụ khác xuất ra."
 
 #: app/gacha/empty.py:116
 msgid "在游戏里打开「跃迁」→「查看详情」→「跃迁记录」，等记录页加载出来"
 msgstr ""
-"Trong game, mở \"Warp\" → \"Xem chi tiết\" → \"Lịch sử Warp\", chờ trang "
+"Trong game, mở \"Bước Nhảy\" → \"Xem chi tiết\" → \"Lịch sử Bước Nhảy\", chờ trang "
 "lịch sử tải xong"
 
 #: app/gacha/empty.py:117
@@ -11168,7 +11168,7 @@ msgstr "Chưa có dữ liệu"
 #: app/warp_interface.py:199
 msgid "有 {count} 个抽卡记录文件没能读取，记录暂时不会显示："
 msgstr ""
-"Có {count} tệp lịch sử Warp không đọc được, tạm thời sẽ không hiển thị bản "
+"Có {count} tệp lịch sử Bước Nhảy không đọc được, tạm thời sẽ không hiển thị bản "
 "ghi của chúng:"
 
 #: app/warp_interface.py:202
@@ -11209,7 +11209,7 @@ msgstr "Xuất Excel"
 
 #: app/warp_interface.py:242
 msgid "复制抽卡链接"
-msgstr "Sao chép liên kết lịch sử Warp"
+msgstr "Sao chép liên kết lịch sử Bước Nhảy"
 
 #: app/warp_interface.py:245
 msgid "更新一次记录后可以复制"
@@ -11237,7 +11237,7 @@ msgstr "Đang cập nhật…"
 
 #: app/warp_interface.py:289
 msgid "正在获取跃迁记录…"
-msgstr "Đang lấy lịch sử Warp…"
+msgstr "Đang lấy lịch sử Bước Nhảy…"
 
 #: app/warp_interface.py:295
 msgid "{title}：{text}"
@@ -11253,7 +11253,7 @@ msgstr "UID {uid} không có bản ghi mới"
 
 #: app/warp_interface.py:304
 msgid "抽卡记录已更新"
-msgstr "Đã cập nhật lịch sử Warp"
+msgstr "Đã cập nhật lịch sử Bước Nhảy"
 
 #: app/warp_interface.py:315
 msgid "导入成功"
@@ -11283,7 +11283,7 @@ msgstr "Sao chép thất bại"
 
 #: app/warp_interface.py:350
 msgid "已复制抽卡链接"
-msgstr "Đã sao chép liên kết lịch sử Warp"
+msgstr "Đã sao chép liên kết lịch sử Bước Nhảy"
 
 #: app/warp_interface.py:350
 msgid "链接里有临时登录凭据，只发给你信任的工具"
@@ -11456,7 +11456,7 @@ msgstr ""
 msgid "会删除它的登录快照、保存的密码、独立方案和完成状态。抽卡记录和运行记录不受影响，游戏账号本身也不受影响。"
 msgstr ""
 "Sẽ xóa ảnh chụp đăng nhập, mật khẩu đã lưu, phương án riêng và trạng thái "
-"hoàn thành của tài khoản này. Lịch sử Warp, lịch sử chạy và bản thân tài "
+"hoàn thành của tài khoản này. Lịch sử Bước Nhảy, lịch sử chạy và bản thân tài "
 "khoản game không bị ảnh hưởng."
 
 #: app/accounts/detail.py:246
@@ -13691,12 +13691,12 @@ msgstr ""
 
 #: app/tools_interface.py:135
 msgid "欢闹厨房"
-msgstr "Bustling Kitchen"
+msgstr "Nhà Bếp Vui Nhộn"
 
 #: app/tools_interface.py:136
 msgid "自动完成「剧场版绒绒号：欢闹厨房」：升级店铺、营业到终局，再到神的甜品店营业一轮。"
 msgstr ""
-"Tự động hoàn thành sự kiện \"Bustling Kitchen\": nâng cấp cửa hàng, kinh "
+"Tự động hoàn thành sự kiện \"Nhà Bếp Vui Nhộn\": nâng cấp cửa hàng, kinh "
 "doanh đến cuối, rồi kinh doanh một lượt ở God's Dessert Shop."
 
 #: module/docs/catalog.py:19

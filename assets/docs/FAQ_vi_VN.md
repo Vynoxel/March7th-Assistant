@@ -57,7 +57,7 @@ Lưu ý: chỉ cần xóa thuộc tính cách ly của riêng ứng dụng này,
 
 A: Bản cài macOS (hệ thống tiếng Trung hiện "三月七小助手", đường dẫn thật là `/Applications/March7th Assistant.app`) hỗ trợ tự cập nhật trong app qua **GitHub** hoặc **Mirror酱**: khi có bản mới bấm "Cập nhật ngay", chương trình tự tải và kiểm tra tính toàn vẹn của gói cài, thoát rồi thay `.app` tại chỗ và mở bản mới (nếu ứng dụng ở thư mục cần quyền quản trị, sẽ hiện hộp cấp quyền của macOS). Cũng có thể tự tải `.dmg` mới, đóng trợ lý rồi kéo vào "Applications" chọn "Replace".
 
-Cấu hình, lịch sử chạy, lịch sử Warp, nhật ký và các dữ liệu người dùng khác đều lưu tại:
+Cấu hình, lịch sử chạy, lịch sử Bước Nhảy, nhật ký và các dữ liệu người dùng khác đều lưu tại:
 
 ```text
 ~/Library/Application Support/March7thAssistant/userdata
@@ -170,7 +170,7 @@ Nội dung đã hoàn thành hoặc chưa làm mới sẽ tự bỏ qua. Mặc �
 
 A: Hãy kiểm tra xem đã đặt ngôn ngữ trong game là Tiếng Trung giản thể chưa.
 
-### Q: Thiếu phó bản mới thêm? Treasures Lightward thiếu nhân vật mới?
+### Q: Thiếu phó bản mới thêm? Ánh Sáng Kho Báu thiếu nhân vật mới?
 
 A: Trước tiên hãy đảm bảo đang dùng bản mới nhất, nếu vẫn thiếu phó bản, sửa tệp `assets\config\instance_names.json` để tự thêm.
 
