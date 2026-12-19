@@ -173,7 +173,6 @@
     <string name="tasks_title">Nhiệm vụ</string>
     <string name="tasks_subtitle">Chọn một nhiệm vụ, quay lại trang chủ bấm «Bắt đầu»</string>
     <string name="tasks_locked">Không thể đổi nhiệm vụ hay sửa tùy chọn khi nhiệm vụ đang chạy.</string>
-    <string name="tasks_pick">Nhiệm vụ cần thực hiện</string>
     <string name="task_recommended">Đề xuất</string>
     <string name="task_routine_brief">Làm một lượt: %1$s</string>
     <string name="task_step_disabled">%1$s (chưa bật)</string>
@@ -213,11 +212,6 @@
     <string name="task_power_uses_fuel">Sẽ dùng Nhiên Liệu</string>
     <string name="task_power_uses_both">Sẽ dùng Sức Mạnh Khai Phá Dự Bị và Nhiên Liệu</string>
     <string name="sentence_join">%1$s. %2$s</string>
-    <string name="tasks_idle_warning">Nhiệm vụ đã chọn hiện tại sẽ không làm gì cả. Hãy bật việc cần làm trong phần cài đặt bên dưới, hoặc đổi nhiệm vụ khác.</string>
-    <string name="tasks_settings">Cài đặt</string>
-    <string name="tasks_settings_shared">Dùng chung cho Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, chỉnh một lần là đủ</string>
-    <string name="tasks_order_note">«Hằng ngày» chạy theo thứ tự: Mã đổi quà, Đọc mục tiêu bồi dưỡng, Dư Âm Chiến Đấu, Tiêu thể lực, Nhận thưởng, Huấn luyện hằng ngày. Một bước chưa xong thì các bước sau vẫn tiếp tục bình thường.</string>
-    <string name="tasks_scope_note">Các nhiệm vụ khác như Chiến Tranh Tiền Tệ và Vũ Trụ Sai Phân chưa được hỗ trợ, vui lòng dùng bản máy tính.</string>
     <string name="task_expand">Mở rộng tùy chọn</string>
     <string name="task_collapse">Thu gọn tùy chọn</string>
     <string name="state_expanded">Đã mở rộng</string>
@@ -227,8 +221,6 @@
     <string name="stepper_range">Chọn từ %1$d–%2$d</string>
 
     <!-- Cài đặt Tiêu thể lực -->
-    <string name="option_power_enable">Bật Tiêu thể lực</string>
-    <string name="option_power_enable_summary">Khi tắt, «Hằng ngày» sẽ bỏ qua Đọc mục tiêu bồi dưỡng, Dư Âm Chiến Đấu và Tiêu thể lực. Chạy riêng «Tiêu thể lực» không bị ảnh hưởng.</string>
     <string name="option_plan">Kế hoạch thể lực</string>
     <string name="option_plan_summary">Muốn đánh phó bản khác vài lần trước thì thêm vào đây.</string>
     <string name="plan_none">Không có kế hoạch</string>
@@ -290,7 +282,6 @@
     <string name="option_echo_day">Bắt đầu từ thứ mấy</string>
     <string name="option_echo_day_summary">Trước ngày này sẽ không đánh.</string>
     <string name="option_echo_done">Lần cuối hoàn thành Dư Âm Chiến Đấu</string>
-    <string name="option_more">Cài đặt khác</string>
     <string name="option_fuel">Dùng Nhiên Liệu</string>
     <string name="option_fuel_summary">Chỉ dùng Nhiên Liệu khi Sức Mạnh Khai Phá Dự Bị đã hết, mỗi lần dùng số lượng tối đa mà cửa sổ trong game cho phép.</string>
     <string name="fuel_confirm_title">Chắc chắn muốn dùng Nhiên Liệu?</string>
@@ -407,7 +398,6 @@
     <string name="guide_grant_pending">Shizuku chạy rồi mới cấp quyền</string>
     <string name="guide_grant_done">Đã cấp quyền</string>
     <string name="guide_grant_detail">Bấm nút bên dưới, trong cửa sổ bật lên chọn «Luôn cho phép».</string>
-    <string name="guide_grant_hint">Không thấy cửa sổ? Vào phần quản lý cấp quyền của dịch vụ đang dùng và cho phép March7th Assistant.</string>
     <string name="guide_root_check_title">Kiểm tra và cấp quyền Root</string>
     <string name="guide_root_unchecked">Bấm «Kiểm tra Root» để xác nhận máy đã cấp quyền chưa.</string>
     <string name="guide_root_denied">Cho phép trợ lý dùng Root trong ứng dụng quản lý Root (như Magisk), rồi kiểm tra lại.</string>
@@ -445,7 +435,6 @@
     <string name="status_where_waiting">Đã tạo màn hình ảo, đang chờ game khởi động.</string>
     <string name="status_where_virtual">Game đang ở màn hình ảo ở nền, bạn vẫn dùng màn hình điện thoại bình thường.</string>
     <string name="status_where_virtual_panel_off">Game đang ở màn hình ảo ở nền. Màn hình điện thoại đã tắt, sẽ tự sáng lại khi nhiệm vụ kết thúc.</string>
-    <string name="status_where_login">Game đang dừng ở màn hình đăng nhập, bạn cần đăng nhập trên màn hình điện thoại.</string>
     <string name="status_details">Chi tiết</string>
     <string name="status_service">Dịch vụ trên thiết bị</string>
     <string name="service_idle">Chưa khởi động</string>
@@ -691,19 +680,11 @@
     <string name="settings_title">Cài đặt</string>
     <string name="settings_run">Quyền và chạy</string>
     <string name="settings_game">Game</string>
-    <string name="game_client">Phiên bản game</string>
-    <string name="game_client_summary">%1$s · %2$s</string>
-    <string name="game_client_detail">%1$s · %2$s</string>
     <string name="client_cn">Máy chủ chính thức (CN)</string>
-    <string name="client_cn_detail">Bản chính thức Honkai: Star Rail (Trung Quốc)</string>
     <string name="client_cloud">Cloud Star Rail</string>
-    <string name="client_cloud_detail">Ứng dụng cloud game, không cần tải game, có thể phải xếp hàng</string>
     <string name="client_bilibili">Máy chủ Bilibili</string>
-    <string name="client_bilibili_detail">Bản Bilibili của Honkai: Star Rail</string>
     <string name="client_global">Máy chủ quốc tế</string>
-    <string name="client_global_detail">Honkai: Star Rail bản quốc tế, ngôn ngữ game cần là Tiếng Trung giản thể</string>
     <string name="client_vn">Máy chủ Việt Nam</string>
-    <string name="client_vn_detail">Honkai: Star Rail bản Việt Nam (3T Online), ngôn ngữ game cần là Tiếng Trung giản thể</string>
     <string name="client_unsupported">Chưa hỗ trợ</string>
     <string name="client_installed">Đã cài đặt</string>
     <string name="client_not_installed">Không tìm thấy trên điện thoại</string>
@@ -778,7 +759,6 @@
     <string name="update_check">Kiểm tra cập nhật</string>
     <string name="update_checking">Đang kiểm tra cập nhật…</string>
     <string name="update_check_failed">Kiểm tra cập nhật thất bại, vui lòng thử lại sau.</string>
-    <string name="update_check_failed_cached">Kiểm tra cập nhật thất bại. Lần trước phát hiện phiên bản mới %1$s.</string>
     <string name="update_no_android_release">Kênh này chưa có gói phát hành Android.</string>
     <string name="update_download_failed">Tải thất bại, có thể thử lại hoặc đổi nguồn tải.</string>
     <string name="update_bad_package">Kiểm tra gói cài thất bại, vui lòng tải lại.</string>

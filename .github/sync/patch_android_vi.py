@@ -44,7 +44,8 @@ VI_DISCLAIMER = (
 EDITS = {
     # The Vietnamese log table (utils/vi_logs.py) is shared by the APK and the desktop run log.
     "Android/app/build.gradle": [
-        ("        include 'utils/date.py'\n", "        include 'utils/date.py', 'utils/vi_logs.py'\n"),
+        # Anchor on the start of a line upstream rarely edits, so new files it adds to these lists don't break it.
+        ("        include 'utils/paths.py'", "        include 'utils/vi_logs.py'\n        include 'utils/paths.py'"),
     ],
     # Divergent Universe station names are shown raw (no tr() upstream).
     "app/card/stationprioritysettingcard.py": [
@@ -212,8 +213,6 @@ EDITS = {
          "    return tr(R.string.option_instance_summary, item.title, bud)\n"),
         ("        GameClient.GLOBAL -> R.string.client_global\n",
          "        GameClient.GLOBAL -> R.string.client_global\n        GameClient.VN -> R.string.client_vn\n"),
-        ("        GameClient.GLOBAL -> R.string.client_global_detail\n",
-         "        GameClient.GLOBAL -> R.string.client_global_detail\n        GameClient.VN -> R.string.client_vn_detail\n"),
     ],
     UI + "SettingsScreen.kt": [
         ("import androidx.compose.ui.platform.LocalDensity\n",
@@ -265,10 +264,9 @@ EDITS = {
          '    <string name="settings_project_summary">github.com/moesnow/March7thAssistant</string>\n'
          '    <string name="settings_vi_project">越南语汉化</string>\n'
          '    <string name="settings_vi_project_summary">github.com/Vynoxel/March7th-Assistant</string>\n'),
-        ('    <string name="client_global_detail">《崩坏：星穹铁道》国际服，游戏语言需为简体中文</string>\n',
-         '    <string name="client_global_detail">《崩坏：星穹铁道》国际服，游戏语言需为简体中文</string>\n'
-         '    <string name="client_vn">越南服</string>\n'
-         '    <string name="client_vn_detail">《崩坏：星穹铁道》越南服（3T Online），游戏语言需为简体中文</string>\n'),
+        ('    <string name="client_global">国际服</string>\n',
+         '    <string name="client_global">国际服</string>\n'
+         '    <string name="client_vn">越南服</string>\n'),
     ],
     "Android/app/src/main/python/android_task.py": [
         ('        self.bridge.log(time_ms, level, "TASK", message, title is not None)\n',
