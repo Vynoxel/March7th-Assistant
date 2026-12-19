@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Dịch 2 dòng mới trên trang chủ Android (gợi ý đổi sang bản web)
 - Android: dịch giao diện mới của bản gốc (trang Nhiệm vụ làm lại, «Dùng game nào», bản web Cloud Star Rail, Chiến Tranh Tiền Tệ/Vũ Trụ Sai Phân/Vùng Không Biết/Treasures Lightward trên Android) — 431 câu mới, 58 dòng log; thêm lại client VN vào «Dùng game nào»
 - Sửa script đồng bộ: bản gốc đổi build.gradle và bỏ mô tả client game làm đồng bộ dừng 2 ngày
 - Dịch changelog bản gốc v2026.12.16; sửa link tải Mirror酱 theo bản gốc

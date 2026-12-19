@@ -1164,6 +1164,8 @@
     <string name="run_mode_tag_foreground">Khi chạy phải ở trong trợ lý</string>
     <string name="run_mode_tag_cloud_time">Dùng thời lượng game đám mây</string>
     <string name="home_setup_choose_detail">Cần cấp quyền Shizuku một lần để điều khiển game ở chế độ nền. Không muốn cấp quyền hoặc muốn chạy nhiều nhiệm vụ hơn thì chọn «Bản web» bên dưới.</string>
+    <string name="home_game_choice_web_tag">Có thể đổi sang bản web</string>
+    <string name="home_game_choice_web_hint">Bản web không cần cấp quyền, làm được thêm Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân và các nhiệm vụ khác</string>
     <string name="webview_provider_system">Android System WebView</string>
     <string name="webview_provider_chrome">Chrome</string>
     <string name="web_webview">WebView hệ thống</string>
