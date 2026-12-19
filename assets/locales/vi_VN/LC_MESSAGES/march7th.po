@@ -614,11 +614,11 @@ msgstr "Lấy mã đổi quà mới nhất thất bại"
 
 #: app/toolbox/redemption.py:105
 msgid "内置列表中也没有可用的兑换码"
-msgstr ""
+msgstr "Danh sách có sẵn cũng không có mã đổi quà dùng được"
 
 #: app/toolbox/redemption.py:112
 msgid "在线获取失败，已使用内置兑换码列表"
-msgstr ""
+msgstr "Lấy trực tuyến thất bại, đã dùng danh sách mã đổi quà có sẵn"
 
 #: app/card/pushsettingcard1.py:379
 msgid "未获取到兑换码"
@@ -4062,7 +4062,7 @@ msgstr "Vui lòng cấu hình đúng đường dẫn game trong \"Cài đặt\" 
 
 #: app/tools_interface.py:248
 msgid "触屏工具已启动，但命令复制失败"
-msgstr ""
+msgstr "Đã mở công cụ cảm ứng, nhưng sao chép lệnh thất bại"
 
 #: app/tools_interface.py:251
 msgid "已将命令复制到剪贴板"
@@ -4541,6 +4541,8 @@ msgstr "Đã mở cửa sổ chụp, hãy khoanh vùng rồi lưu làm tư liệ
 #: app/workflow_interface.py:1282
 msgid "截图窗口打开后，请框选并保存为流程素材"
 msgstr ""
+"Sau khi cửa sổ chụp màn hình mở ra, hãy khoanh vùng và lưu làm tư liệu cho "
+"Quy trình"
 
 #: module/automation/background_input.py:471
 msgid "正在短暂保护鼠标，键盘和暂停热键仍可用"
@@ -4918,7 +4920,7 @@ msgstr "Tệp ảnh không tồn tại, vui lòng chọn lại"
 
 #: tasks/tool/__init__.py:124
 msgid "无法打开截图窗口，请重试"
-msgstr ""
+msgstr "Không mở được cửa sổ chụp màn hình, vui lòng thử lại"
 
 #: tasks/tool/__init__.py:132
 msgid "截图失败(╥╯﹏╰╥)"

@@ -2,6 +2,8 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Android: dịch giao diện mới của bản gốc (trang Nhiệm vụ làm lại, «Dùng game nào», bản web Cloud Star Rail, Chiến Tranh Tiền Tệ/Vũ Trụ Sai Phân/Vùng Không Biết/Treasures Lightward trên Android) — 431 câu mới, 58 dòng log; thêm lại client VN vào «Dùng game nào»
+- Sửa script đồng bộ: bản gốc đổi build.gradle và bỏ mô tả client game làm đồng bộ dừng 2 ngày
 - Dịch changelog bản gốc v2026.12.16; sửa link tải Mirror酱 theo bản gốc
 - Thêm bản macOS tiếng Việt (`March7thAssistant_full_macos_arm64.dmg`, Mac chip Apple Silicon, macOS 15+), tự cập nhật trong app từ repo này
 - Dịch phần mới của bản gốc: bản macOS chính thức (gói .dmg, tự cập nhật, WebKit cho game đám mây) — 60 câu giao diện, 14 dòng log, tài liệu Hướng dẫn/Câu hỏi thường gặp/Tài liệu chi tiết/Trợ lý AI/Chạy nền/PlayCover
