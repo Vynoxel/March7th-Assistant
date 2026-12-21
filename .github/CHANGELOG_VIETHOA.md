@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Dịch bản gốc v2026.12.20: changelog, mức xếp hàng "Không giới hạn", tên WebView Honor/Huawei/Xiaomi/vivo/Samsung, log thoát hàng chờ game đám mây
 - Đổi tên tiếng Anh sang thuật ngữ tiếng Việt: Warp → Bước Nhảy, Forgotten Hall → Sảnh Đường Lãng Quên, Treasures Lightward → Ánh Sáng Kho Báu, Bustling Kitchen → Nhà Bếp Vui Nhộn, Chuyện Hư Cấu → Kể Chuyện Hư Cấu
 - Dịch changelog bản gốc v2026.12.19
 - Dịch 2 dòng mới trên trang chủ Android (gợi ý đổi sang bản web)

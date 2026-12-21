@@ -1292,4 +1292,20 @@
     <string name="error_web_time_unreadable_title">Không đọc được thời lượng game đám mây</string>
     <string name="error_web_time_unreadable_advice">Đã đăng nhập bản web Cloud Star Rail nhưng không đọc được thời lượng còn lại. Kiểm tra mạng rồi bắt đầu lại; nếu lặp lại nhiều lần, bấm «Báo cáo sự cố».</string>
     <string name="error_locked_web_advice">Mở khóa điện thoại rồi bắt đầu. Bản web khi chạy phải giữ màn hình sáng, khóa màn hình thì nhiệm vụ tạm dừng.</string>
+    <string name="home_cloud_queue_unlimited">Không giới hạn thời gian xếp hàng, sẽ chờ tới khi vào được game, có thể đổi trong cài đặt.</string>
+    <string name="home_cloud_launching_detail_unlimited">Đang mở Cloud Star Rail. Có thể phải xếp hàng, sẽ chờ tới khi vào được game.</string>
+    <string name="cloud_queue_minutes_unlimited_summary">Không giới hạn thời gian xếp hàng, chờ tới khi vào game hoặc tự dừng tay.</string>
+    <string name="cloud_queue_unlimited">Không giới hạn</string>
+    <string name="webview_provider_honor">WebView hệ thống Honor</string>
+    <string name="webview_provider_huawei">WebView hệ thống Huawei</string>
+    <string name="webview_provider_xiaomi">WebView hệ thống Xiaomi</string>
+    <string name="webview_provider_vendor">WebView hệ thống</string>
+    <string name="webview_provider_vivo">WebView hệ thống vivo</string>
+    <string name="webview_provider_samsung">WebView hệ thống Samsung</string>
+    <string name="web_webview_version_with_core">%1$s (lõi %2$d)</string>
+    <string name="web_webview_core_only">Lõi %1$d</string>
+    <string name="web_update_version_with_core">Lõi WebView của máy này là bản %1$d (phiên bản thành phần %2$s), bản web cần ít nhất bản %3$d.</string>
+    <string name="web_update_version_core_only">Lõi WebView của máy này là bản %1$d, bản web cần ít nhất bản %2$d.</string>
+    <string name="web_run_queue_unlimited">Thời gian xếp hàng: không giới hạn</string>
+    <string name="home_web_lobby_detail_unlimited">Đang vào sảnh game đám mây. Đông người thì phải xếp hàng, sẽ chờ tới khi vào được game.</string>
 </resources>

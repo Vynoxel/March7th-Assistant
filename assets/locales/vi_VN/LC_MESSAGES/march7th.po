@@ -15613,13 +15613,18 @@ msgstr ""
 "tích hợp sẽ tự tải ở lần chạy đầu"
 
 msgid "无限制"
-msgstr ""
+msgstr "Không giới hạn"
 
 msgid "排队超过该时间将停止本轮；调至“无限制”时不主动停止"
 msgstr ""
+"Xếp hàng quá thời gian này sẽ dừng lượt chạy; chọn “Không giới hạn” thì "
+"không tự dừng"
 
 msgid "排队超过了“最大排队等待时间”。可以错开高峰再运行，或在本页“云·星穹铁道”里调大这个时间或设为“无限制”。"
 msgstr ""
+"Đã xếp hàng quá “Thời gian chờ xếp hàng tối đa”. Có thể chạy lại ngoài giờ "
+"cao điểm, hoặc tăng thời gian này ở mục “Cloud Star Rail” trên trang này hay"
+" đặt thành “Không giới hạn”."
 
 #~ msgid "已打开截图工具"
 #~ msgstr "Đã mở công cụ chụp"

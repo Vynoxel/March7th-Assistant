@@ -1,6 +1,19 @@
 # Nhật ký cập nhật
 
-> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.19. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.20. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+
+## v2026.12.20
+
+Người dùng **v2026.12.5 ～ v2026.12.7** gặp thông báo "更新被阻塞" (cập nhật bị chặn), vui lòng xem [Cách xử lý khi nâng cấp từ bản cũ](https://m7a.top/docs/#/assets/docs/UpdateBlocked) (tiếng Trung).
+
+***
+
+- Thời gian xếp hàng tối đa của game đám mây thêm mức "Không giới hạn" và đặt làm mặc định, thời gian người dùng cũ đã lưu không bị ảnh hưởng
+- Sửa lỗi WebView có sẵn trên máy Honor, Huawei… bị nhầm là phiên bản quá thấp do định dạng số phiên bản thành phần khác
+- Sửa lỗi khi xếp hàng game đám mây, cửa sổ chọn hàng chờ bị nhầm là xác nhận trả phí hoặc trang web đổi giao diện, và cửa sổ bị sót lại
+- Sửa lỗi thoát nhiệm vụ game đám mây mà chưa thực sự rời hàng chờ, giờ kết thúc nhiệm vụ sẽ tự thoát hàng chờ và đặt lại trạng thái trang
+- Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
+- [Hãy theo dõi tài khoản Bilibili của chúng tôi để nhận tin tức và hướng dẫn mới nhất](https://space.bilibili.com/3706960664857075)
 
 ## v2026.12.19
 
