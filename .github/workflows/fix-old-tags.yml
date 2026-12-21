@@ -1,0 +1,41 @@
+# Chạy tay một lần: chuyển 11 tag phát hành cũ (còn trỏ vào commit trước khi viết lại lịch sử)
+# sang commit có nội dung giống hệt trên main, để GitHub không còn tính tác giả cũ là người đóng góp.
+# Bản phát hành gắn theo tên tag nên không bị ảnh hưởng. Chạy xong có thể xóa file này.
+name: Sửa tag cũ (một lần)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  retag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Chuyển tag sang commit giống hệt trên main
+        run: |
+          set -eu
+          git fetch -q --tags --force origin
+          while read -r tag sha; do
+            git merge-base --is-ancestor "$sha" origin/main
+            git diff --quiet "$tag" "$sha"   # cùng nội dung file
+            git tag -f "$tag" "$sha"
+            git push -f origin "refs/tags/$tag"
+            echo "$tag -> $sha"
+          done <<'MAP'
+          v2026.12.10-10 b8ab0fcdfa04c8ef01f3335da356b72f096cc004
+          v2026.12.10-11 08eeb02307603bc02f67d25e57eab25e9441caa9
+          v2026.12.10-12 6352724076886d70205b7a426c866b01f42ab0c4
+          v2026.12.10-14 ea871a0a4fa7e6b582e3439d9976ed74c43f3b0a
+          v2026.12.10-16 1d70ef86a30fa943db2ba09f6f564b03eeae351f
+          v2026.12.10-18 0aa916df04da029cc53db7e9373b336a551f6fde
+          v2026.12.10-7 7bb6e4d19116c855d2bd6811415bb5298d560b8b
+          v2026.12.10.1 42f1cd4de542f672046e95f1bb59abe621805e62
+          v2026.12.10.2 b838d283b0b2c6de9ea99c17c7138f8efcdcac03
+          v2026.12.10.3 fdb98fae56b103845d882d137df5001eceb8cbb0
+          v2026.12.10.4 3132ff48b0fb89118fed608b217a0093813c6959
+          MAP
