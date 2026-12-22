@@ -69,6 +69,16 @@ EDITS = {
          "            parts = [translate_line(line) for line in parts]\n"
          "        for line in parts:\n            self._lines.append(line)\n"),
     ],
+    # Notification setup guides are plain Chinese HTML upstream, outside the gettext catalog.
+    "module/channel_catalog.py": [
+        ('        return TUTORIALS.get(self.id, "")\n',
+         '        html = TUTORIALS.get(self.id, "")\n'
+         '        from module.localization import get_current_language\n'
+         '        if get_current_language() == "vi_VN":\n'
+         '            from module.vi_channel_tutorials import translate\n'
+         '            html = translate(html)\n'
+         '        return html\n'),
+    ],
     "module/overview/run_log.py": [
         ("        if final and self.box is not None:\n            entries.extend(self._close_box())\n        return entries\n",
          "        if final and self.box is not None:\n            entries.extend(self._close_box())\n"

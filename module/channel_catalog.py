@@ -30,7 +30,12 @@ class Channel:
 
     @property
     def tutorial(self):
-        return TUTORIALS.get(self.id, "")
+        html = TUTORIALS.get(self.id, "")
+        from module.localization import get_current_language
+        if get_current_language() == "vi_VN":
+            from module.vi_channel_tutorials import translate
+            html = translate(html)
+        return html
 
 
 CHANNELS = (
