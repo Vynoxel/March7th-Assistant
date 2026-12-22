@@ -16,6 +16,12 @@ private val runResults = mapOf(
 )
 
 private val rules: List<Pair<Regex, (MatchResult) -> String>> = listOf(
+    Regex("""检测到非官方签名安装包(?:（(.*)）)?；安装包可能因下载损坏后重新签名或被二次打包""") to { m ->
+        val detail = m.groupValues[1].replace("签名 ", "chữ ký ").replace("大小 ", "dung lượng ").replace(" 字节", " byte").replace("，", ", ")
+        "Phát hiện bản cài có chữ ký không chính thức" + (if (detail.isEmpty()) "" else " ($detail)") +
+            "; file cài đặt có thể bị hỏng khi tải rồi ký lại, hoặc bị đóng gói lại"
+    },
+    Regex("""未能读取当前安装包签名证书""") to { _ -> "Không đọc được chứng chỉ chữ ký của bản đang cài" },
     Regex("""Python 启动与资源准备耗时 (\d+) ms""") to { m -> "Khởi động Python và chuẩn bị tài nguyên mất ${m.groupValues[1]} ms" },
     Regex("""设备端服务启动耗时 (\d+) ms""") to { m -> "Khởi động dịch vụ trên thiết bị mất ${m.groupValues[1]} ms" },
     Regex("""网页云游戏任务已恢复继续执行""") to { _ -> "Nhiệm vụ game đám mây bản web đã tiếp tục chạy" },

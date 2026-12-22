@@ -404,6 +404,7 @@ Bật "Bật thông báo đẩy" rồi, ở "Thêm kênh" chọn kênh và đi�
 - Thông báo gốc Windows
 - Telegram
 - Matrix
+- Server酱 Max
 - Server酱·Turbo 版
 - Server酱³
 - Bark

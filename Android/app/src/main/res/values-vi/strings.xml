@@ -1237,7 +1237,7 @@
     <string name="web_paused_background">Vừa chuyển sang ứng dụng khác, nhiệm vụ đã tạm dừng, các phím đang giữ đã được nhả.</string>
     <string name="web_paused_locked">Vừa khóa màn hình, nhiệm vụ đã tạm dừng, các phím đang giữ đã được nhả.</string>
     <string name="web_paused_user">Nhiệm vụ đã tạm dừng.</string>
-    <string name="web_paused_hint">Xem hình có bình thường không rồi bấm «Tiếp tục nhiệm vụ».</string>
+    <string name="web_paused_hint">Xem hình có bình thường không rồi bấm «Tiếp tục nhiệm vụ». Tạm dừng quá %1$d phút sẽ tự dừng lượt này.</string>
     <string name="web_resume">Tiếp tục nhiệm vụ</string>
     <string name="web_resuming">Đang kiểm tra kết nối</string>
     <string name="web_stop_task">Dừng nhiệm vụ</string>
@@ -1308,4 +1308,10 @@
     <string name="web_update_version_core_only">Lõi WebView của máy này là bản %1$d, bản web cần ít nhất bản %2$d.</string>
     <string name="web_run_queue_unlimited">Thời gian xếp hàng: không giới hạn</string>
     <string name="home_web_lobby_detail_unlimited">Đang vào sảnh game đám mây. Đông người thì phải xếp hàng, sẽ chờ tới khi vào được game.</string>
+    <string name="open_official_download">Đến trang tải bản Việt hóa</string>
+    <string name="error_apk_corrupted_title">File cài đặt bị hỏng</string>
+    <string name="error_apk_corrupted_advice">Kiểm tra thư viện chạy đi kèm thất bại, bản đang cài có thể bị thiếu hoặc hỏng (thường do tải bị ngắt giữa chừng rồi tự ký lại, hoặc cài bản do bên thứ ba đóng gói lại).\nHãy gỡ bản hiện tại rồi tải lại file cài đặt đầy đủ từ trang phát hành bản Việt hóa; nếu lúc cài hệ thống báo «chưa ký» hoặc «chữ ký không hợp lệ» thì file tải về đã hỏng, hãy tải lại, đừng tự ký lại.</string>
+    <string name="unofficial_signature_dialog_title">Phát hiện bản cài có chữ ký không chính thức</string>
+    <string name="unofficial_signature_dialog_body">Chữ ký của March7th Assistant đang cài không khớp với bản chính thức.\n\nThường là do file cài đặt bị hỏng khi tải khiến hệ thống báo «chưa ký» rồi bị tự ký lại, hoặc do cài bản bên thứ ba đóng gói lại. Việc này có thể khiến nhận diện chữ không khởi tạo được, chạy lỗi hoặc gây rủi ro bảo mật.\n\nHãy gỡ bản hiện tại rồi tải lại trực tiếp từ kênh chính thức, đừng tự ký lại file cài đặt bị báo «chưa ký».</string>
+    <string name="unofficial_signature_dialog_continue">Đã hiểu, tiếp tục dùng</string>
 </resources>

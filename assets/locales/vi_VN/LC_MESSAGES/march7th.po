@@ -15627,38 +15627,41 @@ msgstr ""
 " đặt thành “Không giới hạn”."
 
 msgid "Server酱 Max"
-msgstr ""
+msgstr "Server酱 Max"
 
 msgid "Server酱 Max APP 推送"
-msgstr ""
+msgstr "Thông báo qua ứng dụng Server酱 Max"
 
 msgid "启用 Server酱 Max 通知"
-msgstr ""
+msgstr "Bật thông báo Server酱 Max"
 
 msgid "在 https://max.ft07.com/keys 获取的 SendKey"
-msgstr ""
+msgstr "SendKey lấy tại https://max.ft07.com/keys"
 
 msgid "通知栏摘要"
-msgstr ""
+msgstr "Tóm tắt trên thanh thông báo"
 
 msgid "可选参数，通知栏显示的预览摘要"
-msgstr ""
+msgstr "Không bắt buộc, đoạn xem trước hiện trên thanh thông báo"
 
 msgid "标签"
-msgstr ""
+msgstr "Thẻ"
 
 msgid "可选参数，多个标签用 | 分隔"
-msgstr ""
+msgstr "Không bắt buộc, nhiều thẻ cách nhau bằng |"
 
 msgid "隐藏来源 IP"
-msgstr ""
+msgstr "Ẩn IP nguồn"
 
 msgid "可选参数，是否在消息详情中隐藏请求方来源 IP"
 msgstr ""
+"Không bắt buộc, có ẩn IP của bên gửi trong chi tiết tin nhắn hay không"
 
 #: module/game/adb_ready.py:626 module/game/adb_sdk.py:388
 msgid "B 服隐私政策提示未能自动同意，任务已中断，请在设备屏幕上处理后重新运行"
 msgstr ""
+"Không tự đồng ý được hộp chính sách quyền riêng tư của máy chủ Bilibili, "
+"nhiệm vụ đã dừng, hãy xử lý trên màn hình thiết bị rồi chạy lại"
 
 #~ msgid "已打开截图工具"
 #~ msgstr "Đã mở công cụ chụp"
