@@ -63,7 +63,7 @@ Tạm dừng, dừng sẽ nhả phím và chuột mà phần xử lý đang gi�
 
 ### Hạn chế đã biết
 
-- Trình khởi chạy cùng các chương trình chạy độc lập như càn quét bản đồ, Vũ Trụ Mô Phỏng bên thứ ba sẽ không vì vậy mà chạy nền được, vẫn phải chạy ở cửa sổ chính theo yêu cầu của các chương trình đó.
+- Các chương trình chạy độc lập như càn quét bản đồ, Vũ Trụ Mô Phỏng bên thứ ba sẽ không vì vậy mà chạy nền được, vẫn phải chạy ở cửa sổ chính theo yêu cầu của các chương trình đó. Riêng việc tự cập nhật, tải trước qua trình khởi chạy miHoYo / HoYoPlay và khởi động bản Epic đều đọc nút và bấm ở chế độ nền, không chiếm cửa sổ chính hay chuột (lần đầu mở, cửa sổ trình khởi chạy có thể hiện lên một lần, sau đó bị che hay thu nhỏ vẫn thao tác được).
 - Khi bạn dùng chuột liên tục, các bước cần bấm sẽ cứ chờ chuột rảnh; bảo vệ chuột chỉ chặn chuột vật lý, không đảm bảo bấm được khi bạn thao tác liên tục.
 - Nhập văn bản sẽ bấm lại ô nhập vừa định vị gần nhất trong cùng phiên kích hoạt rồi mới gửi ký tự; không hỗ trợ ô gợi ý của bộ gõ, cũng không hỗ trợ nhập thêm vào trình soạn thảo bất kỳ.
 - Bóng phần thưởng của Chiến Tranh Tiền Tệ dùng các đoạn quét ngắn, hết mỗi đoạn thì nhả chuột; bước nào chưa hoàn thành thì giữ giai đoạn hiện tại, lượt sau kiểm tra lại, không vào thẳng mua hoặc xuất trận.

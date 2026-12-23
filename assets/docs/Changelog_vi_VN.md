@@ -1,6 +1,39 @@
 # Nhật ký cập nhật
 
-> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.20. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.23. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+
+## v2026.12.23
+
+Người dùng **v2026.12.5 ～ v2026.12.7** gặp thông báo "更新被阻塞" (cập nhật bị chặn), vui lòng xem [Cách xử lý khi nâng cấp từ bản cũ](https://m7a.top/docs/#/assets/docs/UpdateBlocked) (tiếng Trung).
+
+***
+
+Nhà Khai Phá ơi Nhà Khai Phá! **Phiên bản 4.8 và màn hợp tác với Zenless Zone Zero đều tới rồi!** 🎉✨
+
+Khoan khoan! Lần này có bạn mới ghé đoàn tàu chơi nè! Ellen cũng đã gia nhập đội phiêu lưu của bản cô nương! Còn một tin vui nữa — đăng nhập game là nhận miễn phí **Astra Yao**! Bản cô nương cũng học được cách tự nhận giúp mọi người rồi, cả màn giới thiệu lẫn cửa sổ quà nâng cấp phía sau cũng xử lý luôn, tuyệt đối không để bạn bị một loạt cửa sổ quấn lấy! 🤣
+
+Còn nữa còn nữa! Việc cập nhật và tải trước qua trình khởi chạy game trên Windows giờ lặng lẽ chạy nền được rồi, không còn tự dưng nhảy ra giành chuột của bạn nữa! Bản Android cũng thêm tự kiểm tra cập nhật và kiểm tra file cài đặt, giúp mọi người bớt gặp mấy lỗi kỳ quặc!
+
+Tất nhiên, mấy trục trặc nhỏ không nghe lời trong Chiến Tranh Tiền Tệ, game đám mây và Quy trình cũng lần lượt được dọn dẹp xong!
+
+**Rồi! Phiên bản mới, bạn mới, bất ngờ mới!** Nhà Khai Phá, lần này đừng mải đón bạn mới mà bỏ quên bản cô nương đấy nhé! Hừm hừm! 😤💕
+
+- Hỗ trợ nhân vật mới "Ellen", "Astra Yao", trang phục "Yao Guang: Fleeting Glow" và phần mô tả nhân vật phù hợp của Hư Ảnh Ngưng Đọng trong Star Rail 4.8
+- Hỗ trợ cửa sổ tặng nhân vật "Giai điệu đan xen" khi đăng nhập lần đầu ở Star Rail 4.8, bản máy tính và Android đều tự nhận rồi đóng màn giới thiệu và cửa sổ quà nâng cấp phía sau
+- Bản máy tính: tự cập nhật, tải trước qua trình khởi chạy và khởi động bản Epic chuyển sang thao tác nền, không còn ép cửa sổ lên trước và giành chuột
+- Thêm kênh thông báo Server酱 Max [#1665](https://github.com/moesnow/March7thAssistant/pull/1665) @dreaminLee
+- Android hỗ trợ tự kiểm tra cập nhật khi quay lại app (cách nhau 1 giờ)
+- Android thêm kiểm tra ngoại tuyến chữ ký file cài đặt và nhận biết file hỏng, có thông báo rõ khi gặp chữ ký không chính thức hoặc file cài đặt bị thiếu
+- Sửa lỗi trên hệ thống không dùng tiếng Trung giản thể, bản web Android và game đám mây WebKit trên macOS chuyển sang giao diện phồn thể khiến không nhận diện được
+- Sửa lỗi Android bị kẹt vì hiện hộp chính sách quyền riêng tư khi mở game máy chủ Bilibili, giờ tự bấm đồng ý
+- Sửa lỗi Quy trình không xoay được góc nhìn khi đang khám phá [#1328](https://github.com/moesnow/March7thAssistant/pull/1328) @XX3121
+- Sửa lỗi Chiến Tranh Tiền Tệ chạy không mãi khi màn tổng kết lâu không chuyển, giờ kẹt 3 phút sẽ tự thoát [#1663](https://github.com/moesnow/March7thAssistant/pull/1663) @chuncui24
+- Thống nhất mức độ thông báo và biểu tượng cho biểu mẫu, đổi tài khoản, sao chép ảnh chụp trên bản máy tính và trạng thái chạy, mã đổi thưởng trên Android [#1654](https://github.com/moesnow/March7thAssistant/pull/1654) @Oc8369
+- Sửa lỗi búp bê ở trang chủ bản máy tính bị tụt thêm lần nữa sau khi thả tay [#1655](https://github.com/moesnow/March7thAssistant/pull/1655) @Oc8369
+- Sửa lỗi chạy qua nửa đêm mà log vẫn ghi vào file ngày hôm trước, giờ tự chuyển sang file log của ngày mới [#1649](https://github.com/moesnow/March7thAssistant/pull/1649) @23swccp
+- Sửa lỗi thông báo lỗi gốc bị che mất khi nhận diện chữ và phương án dự phòng thất bại, dễ tìm nguyên nhân hơn [#1648](https://github.com/moesnow/March7thAssistant/pull/1648) @23swccp
+- Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
+- [Hãy theo dõi tài khoản Bilibili của chúng tôi để nhận tin tức và hướng dẫn mới nhất](https://space.bilibili.com/3706960664857075)
 
 ## v2026.12.20
 

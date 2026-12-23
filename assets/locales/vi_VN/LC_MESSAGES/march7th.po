@@ -15665,15 +15665,15 @@ msgstr ""
 
 #: assets/config/character_names.json
 msgid "艾莲"
-msgstr ""
+msgstr "Ellen"
 
 #: assets/config/character_names.json
 msgid "耀嘉音"
-msgstr ""
+msgstr "Astra Yao"
 
 #: assets/config/character_names.json
 msgid "爻光·时若浮光"
-msgstr ""
+msgstr "Yao Guang: Fleeting Glow"
 
 #~ msgid "已打开截图工具"
 #~ msgstr "Đã mở công cụ chụp"
