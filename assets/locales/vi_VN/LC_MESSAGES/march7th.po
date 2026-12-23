@@ -15663,6 +15663,18 @@ msgstr ""
 "Không tự đồng ý được hộp chính sách quyền riêng tư của máy chủ Bilibili, "
 "nhiệm vụ đã dừng, hãy xử lý trên màn hình thiết bị rồi chạy lại"
 
+#: assets/config/character_names.json
+msgid "艾莲"
+msgstr ""
+
+#: assets/config/character_names.json
+msgid "耀嘉音"
+msgstr ""
+
+#: assets/config/character_names.json
+msgid "爻光·时若浮光"
+msgstr ""
+
 #~ msgid "已打开截图工具"
 #~ msgstr "Đã mở công cụ chụp"
 
