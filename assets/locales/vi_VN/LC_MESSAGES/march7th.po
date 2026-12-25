@@ -15675,6 +15675,10 @@ msgstr "Astra Yao"
 msgid "爻光·时若浮光"
 msgstr "Yao Guang: Fleeting Glow"
 
+#: app/overview/ornament.py:42
+msgid "摇一摇圣诞挂饰"
+msgstr ""
+
 #~ msgid "已打开截图工具"
 #~ msgstr "Đã mở công cụ chụp"
 
