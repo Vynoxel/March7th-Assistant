@@ -1,10 +1,10 @@
 # Vũ Trụ Mô Phỏng: Vùng Không Biết
 
-Tự động khiêu chiến "Vùng Không Biết" của Vũ Trụ Mô Phỏng: Fractal Archive vượt ải theo độ khó và số lần bạn chọn, Commonfolk Anthology đánh hết sáu ải theo thứ tự. Đây là chế độ chơi nhận hết phần thưởng rồi thì không cần mở nữa, nên không thuộc Chạy toàn bộ, chạy riêng ở trang "Nhiệm vụ chuyên đề" trên thanh bên.
+Tự động khiêu chiến "Vùng Không Biết" của Vũ Trụ Mô Phỏng: Fractal Archive vượt ải theo độ khó và số lần bạn chọn, Commonfolk Anthology đánh hết sáu ải theo thứ tự. Đây là chế độ chơi nhận hết phần thưởng rồi thì không cần mở nữa, nên không thuộc Chạy toàn bộ, chạy riêng ở trang "Nhiệm vụ chuyên đề" trên thanh bên. Bản Android chọn "Bản web" cũng chạy được, điểm khác với bản máy tính xem mục "Bản Android (bản web)" bên dưới.
 
 ## Chuẩn bị trước khi chạy
 
-- Dùng cách chạy "Client cục bộ" hoặc "Cloud Star Rail" trên Windows, game dùng giao diện bản PC, ngôn ngữ chọn Tiếng Trung giản thể. Client cục bộ cũng hỗ trợ Phân thân màn hình; game đám mây xoay góc nhìn bằng cách gửi độ dịch chuyển tương đối qua trình duyệt, không chiếm chuột hệ thống.
+- Trên máy tính, dùng cách chạy "Client cục bộ" hoặc "Cloud Star Rail" trên Windows, game dùng giao diện bản PC, ngôn ngữ chọn Tiếng Trung giản thể. Client cục bộ cũng hỗ trợ Phân thân màn hình; game đám mây xoay góc nhìn bằng cách gửi độ dịch chuyển tương đối qua trình duyệt, không chiếm chuột hệ thống.
 - Khi client cục bộ dùng chế độ nền, xoay góc nhìn sẽ tạm chuyển sang game, xong thì tự chuyển về cửa sổ cũ; nếu trong lúc đó bạn chủ động chuyển cửa sổ, cửa sổ chính mới sẽ được giữ lại.
 - Khuyên đặt nhân vật dáng thiếu nữ đánh thường tầm xa ở vị trí 1. Khi tất cả ô nhân vật đều trống, sẽ tải đội chọn trong "Đội hình đặt sẵn"; đã có nhân vật thì giữ đội hình hiện tại.
 - Commonfolk Anthology yêu cầu hoàn thành cốt truyện "Chaos Ripple" trong game trước. Nhiệm vụ gặp đoạn cốt truyện này sẽ dừng lại và giữ tiến độ, gửi một thông báo nhắc, chờ bạn tự đánh xong rồi chạy lại.
@@ -19,6 +19,15 @@ Mở "Nhiệm vụ chuyên đề" ở thanh bên, chọn "Vũ Trụ Mô Phỏng:
 - Nhận hết phần thưởng rồi thì bấm "Đánh dấu đã nhận hết", mục này sẽ được chuyển xuống cuối danh sách; muốn chạy lại thì cứ mở ra, cũng có thể "Khôi phục về đang tiến hành".
 
 Khởi động nhanh và lịch hẹn giờ cũng chọn được "Vũ Trụ Mô Phỏng: Vùng Không Biết". Khi bật nhiều tài khoản, nó chạy theo tài khoản đang chọn, không tham gia luân phiên nhiều tài khoản; "Đã nhận hết" cũng được ghi riêng theo tài khoản.
+
+## Bản Android (bản web)
+
+Trong [bản Android](/assets/docs/Android_vi_VN.md), chọn "Bản web" ở "Dùng game nào", mở "Nhiệm vụ", vào "Nhiệm vụ chuyên đề", bấm "Vũ Trụ Mô Phỏng: Vùng Không Biết" rồi bắt đầu. Cài đặt giống bản máy tính, có vài điểm khác:
+
+- Không có "Tiếp quản giữa chừng". Lần nào cũng bắt đầu từ lúc vào game đám mây, ván dở lần trước sẽ tự được đánh tiếp.
+- Trong trợ lý không bấm được vào hình ảnh game. Nếu chưa mở khóa "Someone's Mausoleum" hoặc gặp cốt truyện "Chaos Ripple", nhiệm vụ sẽ dừng; hãy dùng game trên điện thoại, máy tính hoặc app Cloud Star Rail đăng nhập đúng tài khoản đó để tự đánh, rồi quay lại bấm "Mở khóa rồi, bắt đầu" hoặc "Đánh xong rồi, tiếp tục".
+- Trong lúc chạy phải ở lại trong trợ lý và để màn hình sáng, sẽ tốn thời lượng game đám mây. Đến thời gian giới hạn mỗi ván, nhiệm vụ dừng và giữ lại ván đó, bấm "Đánh tiếp" là chạy tiếp.
+- Cần điện thoại khá mạnh, máy cấu hình thấp có thể gặp lỗi.
 
 ## Giải thích cài đặt
 

@@ -1,6 +1,35 @@
 # Nhật ký cập nhật
 
-> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.23. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.25. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+
+## v2026.12.25
+
+🎄 Nhà Khai Phá, Giáng sinh vui vẻ!
+
+Hả? Bạn hỏi lần này bản cô nương cập nhật tính năng gì á?
+
+……Bản cô nương đội mũ mới rồi, thế chưa đủ sao? 😤
+
+Rồi rồi, không trêu bạn nữa~ Lần này còn mang tới cho Nhà Khai Phá phần hỗ trợ sự kiện mới được mong chờ bấy lâu "Bangboo đại chiến zombie"! Cứ coi như món quà bản cô nương lén nhét vào chiếc tất Giáng sinh của bạn nhé! 🎁
+
+- Nhiệm vụ chuyên đề thêm sự kiện giới hạn "Planarcadia Reverie": bản máy tính và bản web Android đều tự đánh ải cốt truyện, vô tận, xem chuyện vặt ở căn cứ, bài đăng 狸狸情报网 và nhận thưởng, dừng giữa chừng thì chạy tiếp được; bản máy tính chọn được có bỏ qua cốt truyện hay không
+- Trang nhiệm vụ của bản web Android thêm mục "Nhiệm vụ chuyên đề", trang chủ hiện sự kiện giới hạn chưa xong và lời nhắc chờ bạn xử lý, bổ sung phần cần biết trước khi chạy cho "Vũ Trụ Mô Phỏng: Vùng Không Biết"
+- Cả ba chủ đề sáng, tối và Trường Dạ của bản máy tính và Android có thêm giao diện Giáng sinh giới hạn (tự bật từ 24 đến 27/12 hằng năm theo giờ địa phương) [#1685](https://github.com/moesnow/March7thAssistant/pull/1685) @Oc8369
+- Ánh Sáng Kho Báu (Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế) dùng được thẳng đội hình đặt sẵn trong game và tự đọc để đồng bộ thông tin đội hình, vẫn đặt được thứ tự Bí kỹ theo vị trí, thêm nút "Chạy toàn bộ Ánh Sáng Kho Báu" [#1491](https://github.com/moesnow/March7thAssistant/pull/1491) @qluoluo
+- Vũ Trụ Sai Phân thêm tùy chọn "Tự áp dụng hướng dẫn trong ván" và đội hình đề xuất, tối ưu thứ tự ưu tiên chọn phương trình, chúc phúc, kỳ vật và kỳ tích (tùy chỉnh được theo ý thích) [#1629](https://github.com/moesnow/March7thAssistant/pull/1629) @c0d805e15c550432
+- Tự loại bỏ Di Vật dùng được bộ lọc loại bỏ thông minh và phương án tùy chỉnh của game, đổi được vật phẩm nhận khi phân giải Di Vật 5 sao, thêm tùy chọn tự loại bỏ thông minh khi đầy túi [#1615](https://github.com/moesnow/March7thAssistant/pull/1615) @vintcessun
+- Bản máy tính thêm tùy chọn phông chữ giao diện và phông chữ mã ở "Cài đặt → Giao diện và cửa sổ" [#1664](https://github.com/moesnow/March7thAssistant/pull/1664) @ZekaiShi
+- Game đám mây (bản máy tính và bản web Android) tự lấy UID nhân vật và đặt tốc độ chiến đấu x2 trước lần khởi động đầu tiên và khi đổi tài khoản, không cần khởi động lần hai mới có hiệu lực
+- Game đám mây (bản máy tính và bản web Android) gửi tín hiệu giữ kết nối định kỳ khi chạy, tránh bị máy chủ tự ngắt vì lâu không thao tác
+- Thêm ghi chẩn đoán khi RAM thấp và khi không xin được bộ nhớ, bổ sung lời nhắc về RAM khi nhiệm vụ lỗi hoặc game thoát bất ngờ [#1675](https://github.com/moesnow/March7thAssistant/pull/1675) @23swccp
+- Thêm giới hạn dung lượng chung 5 GiB cho log chẩn đoán và ảnh chụp, vượt quá thì tự xóa file cũ trước, tránh chiếm quá nhiều ổ đĩa [#1676](https://github.com/moesnow/March7thAssistant/pull/1676) @23swccp
+- Trang cài đặt bản máy tính phản hồi nhanh hơn khi đổi cách chạy và dựng lại trang
+- Sửa và bật lại chức năng tự cộng dồn Nón Ánh Sáng 3 sao, thêm giới hạn quét và nhận diện chữ dự phòng, tránh lặp vô hạn hoặc bấm nhầm vùng chi tiết bên phải [#1614](https://github.com/moesnow/March7thAssistant/pull/1614) @vintcessun
+- Sửa lỗi Ánh Sáng Kho Báu (Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế) không vào được trận sau khi chờ mở trận hoặc dùng Bí kỹ, thêm cơ chế áp sát đánh bù và thoát an toàn khi gặp màn hình tạm dừng hoặc tổng kết bất thường [#1671](https://github.com/moesnow/March7thAssistant/pull/1671) @vintcessun
+- Sửa các lỗi khi xuất bảng nhân vật: Di Vật đọc lại còn sót chữ cũ, khung hình đầu nhận diện trống, số liệu Di Vật +0 bị cắt, báo nhầm dòng xem trước chưa kích hoạt và nhiễu biểu tượng; thêm bước tự đọc bù ở cuối [#1657](https://github.com/moesnow/March7thAssistant/pull/1657) @chuncui24
+- Sửa lỗi mã đổi quà báo "đã dùng mã cùng loại" bị nhầm là quá thời gian rồi thử lại nhiều lần
+- Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
+- [Hãy theo dõi tài khoản Bilibili của chúng tôi để nhận tin tức và hướng dẫn mới nhất](https://space.bilibili.com/3706960664857075)
 
 ## v2026.12.23
 

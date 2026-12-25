@@ -448,6 +448,8 @@ Các phím trong game như Bí kỹ, bản đồ, Bước Nhảy ở "Cài đặ
 
 - "Ngôn ngữ giao diện": đổi xong có hiệu lực ngay.
 - "Chủ đề giao diện": theo hệ thống, sáng hoặc tối.
+- "Phông chữ giao diện": chọn phông chữ cho giao diện hoặc theo hệ thống; khởi động lại mới có hiệu lực.
+- "Phông chữ mã": chọn phông chữ cho nhật ký, khối mã trong phần trợ giúp và thông báo khi chạy, hoặc theo hệ thống; khởi động lại mới có hiệu lực.
 - "Ảnh nền khu chào hỏi": ảnh nền tự chọn cho khu chào hỏi ở Tổng quan, để trống thì dùng quỹ đạo sao của chủ đề hiện tại.
 - "Hiển thị nhân vật chibi": hiển thị nhân vật chibi ở khu chào hỏi của Tổng quan.
 - "Khi đóng cửa sổ": hỏi, thu nhỏ xuống khay hoặc đóng chương trình. Khi cần lịch hẹn giờ chạy đúng giờ, hãy chọn thu nhỏ xuống khay.

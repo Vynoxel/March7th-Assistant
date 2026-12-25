@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Dịch bản gốc v2026.12.25: changelog, sự kiện Planarcadia Reverie, đội hình đặt sẵn, trang Nhiệm vụ chuyên đề trên Android, 230 dòng log
 - Dịch bản gốc v2026.12.23: changelog, nhân vật Ellen và Astra Yao, tài liệu chạy nền, 47 dòng log
 - Dịch 23 bài hướng dẫn cấu hình kênh thông báo trên bản máy tính (Telegram, Discord, SMTP, Bark…)
 - Dịch phần mới của bản gốc: kênh thông báo Server酱 Max, cảnh báo file cài đặt hỏng/chữ ký lạ trên Android, 22 dòng log
