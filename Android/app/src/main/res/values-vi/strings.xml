@@ -994,7 +994,7 @@
     <string name="cw_preset_weekly">Cày điểm tuần</string>
     <string name="cw_preset_promotion">Cày điểm thăng hạng</string>
     <string name="cw_preset_rank">Leo cấp bậc</string>
-    <string name="cw_preset_weekly_detail">Ván cờ ép xung, cấp bậc thấp nhất, chiến lược mặc định, bật chế độ đánh nhanh</string>
+    <string name="cw_preset_weekly_detail">Ván cờ ép xung, cấp bậc thấp nhất, chiến lược chung, bật chế độ đánh nhanh</string>
     <string name="cw_preset_promotion_detail">Ván cờ ép xung, mức trần điểm thăng hạng, Anaxa liên kích</string>
     <string name="cw_preset_rank_detail">Ván cờ tiêu chuẩn, cấp bậc cao nhất, Anaxa liên kích</string>
     <string name="cw_preset_custom">Hiện là cài đặt tùy chỉnh, bấm một mục ở trên để áp dụng</string>
@@ -1008,7 +1008,7 @@
     <string name="cw_difficulty_highest">Cấp bậc cao nhất</string>
     <string name="cw_difficulty_promotion_cap">Mức trần điểm thăng hạng</string>
     <string name="cw_strategy">Chiến lược Chiến Tranh Tiền Tệ</string>
-    <string name="cw_strategy_default">Mặc định</string>
+    <string name="cw_strategy_default">Chiến lược chung (chỉ nên dùng ở độ khó thấp nhất)</string>
     <string name="cw_strategy_anaxa_high">Anaxa liên kích</string>
     <string name="cw_strategy_anaxa_a820">Anaxa (A820)</string>
     <string name="cw_inmatch_guide">Bật tự động dùng đội hình gợi ý trong trận</string>
@@ -1412,4 +1412,17 @@
     <string name="handoff_time_stopped">Đã tới thời gian giới hạn mỗi ván</string>
     <string name="time_day">%2$d/%1$d</string>
     <string name="hours_value">%1$d giờ</string>
+    <string name="cw_strategy_default_detail">Chỉ nên dùng ở độ khó thấp nhất; muốn đánh độ khó cao hơn, hãy dùng «Cấu hình nhanh» hoặc đổi chiến lược đội hình</string>
+    <string name="cw_strategy_anaxa_high_detail">Đội hình Anaxa liên kích, hợp để cày điểm thăng hạng, leo cấp bậc và các độ khó cao</string>
+    <string name="cw_strategy_anaxa_a820_detail">Đội hình riêng cho độ khó cao A820; Ván cờ ép xung sẽ tự đổi sang Anaxa liên kích</string>
+    <string name="cw_high_difficulty_default_notice">Độ khó cấp bậc hiện tại vẫn đang dùng chiến lược chung, có thể không qua được. Nên dùng cấu hình nhanh cho độ khó cao hoặc đổi chiến lược đội hình.</string>
+    <string name="cw_strategy_guide_title">Đổi luôn chiến lược đội hình nhé?</string>
+    <string name="cw_strategy_guide_body">Bạn đang dùng chiến lược chung, chủ yếu hợp với độ khó thấp nhất.\nDùng nó ở độ khó cao hơn có thể không qua được.\n\nMarch 7th đã chuẩn bị sẵn cấu hình nhanh hợp hơn cho độ khó cao, muốn thử không?</string>
+    <string name="cw_keep_strategy">Giữ chiến lược hiện tại</string>
+    <string name="cw_view_presets">Xem cấu hình nhanh</string>
+    <string name="settings_holiday_theme">Giao diện ngày lễ</string>
+    <string name="settings_holiday_theme_summary">Tự đổi giao diện theo ngày lễ, cũng có thể tự chọn hoặc tắt</string>
+    <string name="holiday_auto">Theo ngày lễ</string>
+    <string name="holiday_off">Tắt</string>
+    <string name="holiday_christmas">Giáng sinh</string>
 </resources>

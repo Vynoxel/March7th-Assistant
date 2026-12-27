@@ -163,9 +163,9 @@ Cấu hình thường dùng:
 - "Ván chưa xong": khi gặp ván chưa đánh xong, chọn kết toán rồi bắt đầu ván mới, hoặc tiếp tục tiến độ theo chiến lược hiện tại.
 - "Bật chế độ speedrun" trong "Chiến đấu và nâng cao" chỉ xử lý trang bị ở nút boss; "Tổng thời gian giới hạn" là số phút của một lần chạy, 0 nghĩa là không giới hạn.
 
-"Chiến lược Chiến Tranh Tiền Tệ" có thể chọn "Mặc định" hoặc "Anaxa liên kích":
+"Chiến lược Chiến Tranh Tiền Tệ" có thể chọn "Chiến lược chung (chỉ nên dùng ở độ khó thấp nhất)", "Anaxa liên kích" hoặc "Anaxa (A820)":
 
-- **Mặc định**: hợp để cày điểm tuần ở cấp bậc thấp nhất. Ưu tiên cho nhân vật giá cao ra trận, cùng giá thì ưu tiên sao cao, đầu tư ưu tiên bách khoa cố định. Ở 1-1 nhận xong phần thưởng miễn phí mà vẫn thiếu hàng trước, có thể mua thêm một nhân vật hàng trước từ cửa hàng. Bổ sung thất bại thì thử bỏ cuộc và kết toán, tối đa chơi lại hai lần.
+- **Chiến lược chung (chỉ nên dùng ở độ khó thấp nhất)**: chỉ nên dùng để cày điểm tuần ở độ khó thấp nhất; muốn đánh độ khó cao hơn, hãy dùng "Cấu hình nhanh" hoặc đổi chiến lược đội hình. Ưu tiên cho nhân vật giá cao ra trận, cùng giá thì ưu tiên sao cao, đầu tư ưu tiên bách khoa cố định. Ở 1-1 nhận xong phần thưởng miễn phí mà vẫn thiếu hàng trước, có thể mua thêm một nhân vật hàng trước từ cửa hàng. Bổ sung thất bại thì thử bỏ cuộc và kết toán, tối đa chơi lại hai lần.
 - **Anaxa liên kích**: xếp đội theo hướng dẫn Anaxa trong mộng, hướng tới độ khó cao, cũng dùng được cho độ khó thấp. Nhân vật ngoài đội hình không chiếm ghế dự bị, Vị diện thứ nhất chỉ giữ một thẻ nhân vật chuyển tiếp. Khi Anaxa 2 sao (từ Vị diện thứ hai trở đi 1 sao là được), Sparkle và bốn liên kích đã đủ, sẽ không làm mới cửa hàng liên tục để lên sao nữa, ưu tiên tăng dân số và bổ sung hỗ trợ quan trọng. Khi chưa có Anaxa, mỗi nút làm mới cửa hàng tối đa hai lần; sau cấp 9 chỉ làm mới cửa hàng để lên 3 sao khi còn thiếu trong vòng hai thẻ. Trang bị ưu tiên cho Anaxa, Cyrene và Castorice, Anaxa mặc đủ ba món rồi, các nhân vật khác để tới nút cuối hoặc khi máu đội dưới 90 mới trang bị.
 
 Các chiến lược khác của bản cũ không còn trong danh sách. Nếu cấu hình vẫn là chiến lược cũ, trang sẽ báo "Vui lòng cập nhật chiến lược Chiến Tranh Tiền Tệ", có thể đổi thẳng sang Anaxa liên kích; chạy thẳng Chiến Tranh Tiền Tệ cũng sẽ tự đổi sang Anaxa liên kích.

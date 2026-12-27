@@ -16054,27 +16054,35 @@ msgstr ""
 
 #: module/search/setting_text.py:209
 msgid "通用策略（仅推荐最低难度）"
-msgstr ""
+msgstr "Chiến lược chung (chỉ nên dùng ở độ khó thấp nhất)"
 
 #: app/content/tasks/currencywars.py:26
 msgid "仅推荐最低难度使用；挑战较高难度请使用「快捷配置」或改选阵容策略"
 msgstr ""
+"Chỉ nên dùng ở độ khó thấp nhất; muốn đánh độ khó cao hơn, hãy dùng \"Cấu "
+"hình nhanh\" hoặc đổi chiến lược đội hình"
 
 #: app/content/tasks/currencywars.py:28
 msgid "连击那刻夏阵容，适合刷晋升点、冲职级等较高难度"
 msgstr ""
+"Đội hình Anaxa Combo, hợp để cày điểm thăng hạng, leo cấp bậc và các độ khó "
+"cao"
 
 #: app/content/tasks/currencywars.py:30
 msgid "A820 高难专用阵容；超频博弈时自动切换为连击那刻夏"
 msgstr ""
+"Đội hình riêng cho độ khó cao A820; Ván cờ ép xung sẽ tự đổi sang Anaxa "
+"Combo"
 
 #: app/content/tasks/currencywars.py:31
 msgid "实验性策略；如需常规高难阵容可使用「快捷配置」"
 msgstr ""
+"Chiến lược thử nghiệm; cần đội hình độ khó cao thông thường thì dùng \"Cấu "
+"hình nhanh\""
 
 #: app/content/tasks/currencywars.py:37
 msgid "要一起调整阵容策略吗？"
-msgstr ""
+msgstr "Đổi luôn chiến lược đội hình nhé?"
 
 #: app/content/tasks/currencywars.py:38
 msgid ""
@@ -16083,39 +16091,45 @@ msgid ""
 "\n"
 "小三月已经为你准备好了更适合高难度的快捷配置，要试试看吗？"
 msgstr ""
+"Bạn đang dùng chiến lược chung, chủ yếu hợp với độ khó thấp nhất.\n"
+"Dùng nó ở độ khó cao hơn có thể không qua được.\n"
+"\n"
+"March 7th đã chuẩn bị sẵn cấu hình nhanh hợp hơn cho độ khó cao, muốn thử không?"
 
 #: app/content/tasks/currencywars.py:44
 msgid "保持当前策略"
-msgstr ""
+msgstr "Giữ chiến lược hiện tại"
 
 #: app/content/tasks/currencywars.py:43
 msgid "查看快捷配置"
-msgstr ""
+msgstr "Xem cấu hình nhanh"
 
 #: app/content/task_model.py:194
 msgid "当前职级难度下仍在使用通用策略，可能会导致通关失败。建议改用高难度快捷配置或更换阵容策略。"
 msgstr ""
+"Độ khó cấp bậc hiện tại vẫn đang dùng chiến lược chung, có thể không qua "
+"được. Nên dùng cấu hình nhanh cho độ khó cao hoặc đổi chiến lược đội hình."
 
 #: app/card/comboboxsettingcard2.py:136
 msgid "节日限定外观"
-msgstr ""
+msgstr "Giao diện ngày lễ"
 
 #: app/card/comboboxsettingcard2.py:137
 msgid "按日期自动切换节日外观，也可手动指定或关闭"
-msgstr ""
+msgstr "Tự đổi giao diện theo ngày lễ, cũng có thể tự chọn hoặc tắt"
 
 #: utils/holiday.py:19
 msgid "跟随节日"
-msgstr ""
+msgstr "Theo ngày lễ"
 
 #: app/card/comboboxsettingcard2.py:128
 msgctxt "holiday_theme"
 msgid "关闭"
-msgstr ""
+msgstr "Tắt"
 
 #: utils/christmas.py:8
 msgid "圣诞节"
-msgstr ""
+msgstr "Giáng sinh"
 
 #~ msgid "已打开截图工具"
 #~ msgstr "Đã mở công cụ chụp"

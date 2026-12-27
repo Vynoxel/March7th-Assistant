@@ -1,6 +1,29 @@
 # Nhật ký cập nhật
 
-> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.25. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+> Tài liệu này do AI dịch từ bản Tiếng Trung giản thể, gồm toàn bộ các phiên bản tới v2026.12.26. Thay đổi mới hơn (nếu có) vui lòng xem [bản Tiếng Trung giản thể](https://m7a.top/#/assets/docs/Changelog).
+
+## v2026.12.26
+
+Nhà Khai Phá ơi…… xin lỗi nha! 🥺
+
+Hôm qua mải khoe mũ mới với mọi người, phần Bangboo còn chưa kiểm tra xong mà bản cô nương đã vội chạy tới tặng quà Giáng sinh rồi……
+
+Kết quả là có Nhà Khai Phá bị thùng giấy chặn đường, có người đánh không lại Bangboo Răng Cá Mập, còn có người cứ nhảy qua nhảy lại ở màn hình chính, mãi không vào được chế độ vô tận…… Hu hu, đều là lỗi của bản cô nương! 😭
+
+Thế nên bản cô nương đã vội về thi lại rồi! Lần này đến cả đoạn đường đầu phải tự chạy, bản cô nương cũng học được cách tự đi luôn! Dịch chuyển, xem tin nhắn, qua cầu, tìm người nói chuyện, cứ giao hết cho bản cô nương~
+
+Còn nữa còn nữa, mũ Giáng sinh cũng tiện tay sửa một chút……
+
+……Nhìn bản cô nương kiểu đó làm gì! Lần này thật sự có kiểm tra sự kiện đàng hoàng mà! 😤
+
+- "Planarcadia Reverie" thêm tự làm nhiệm vụ mở đầu "『嗯呢』乐园交响·序奏": tự dịch chuyển, xem tin nhắn, qua cầu kích hoạt cốt truyện và tương tác ở 异容所, thất bại thì vẫn nhắc bạn tự làm
+- "Planarcadia Reverie" ổn định hơn ở khu thứ hai (nhận diện thùng giấy và kẻ địch, cách ra thẻ và tích lũy đầu trận) và trận boss Bangboo Răng Cá Mập ở khu thứ ba (nhận diện số sao, xếp đội, chiến thuật giai đoạn hai)
+- Sửa lỗi "Planarcadia Reverie" cứ quay về màn hình chính lặp vô hạn vì không vào được trang chi tiết khu vực sau khi mở chế độ vô tận
+- Sửa lỗi "Planarcadia Reverie" không trừ đủ thời gian tạm dừng, tiếp tục lại dễ bị nhầm là quá thời gian [#1717](https://github.com/moesnow/March7thAssistant/pull/1717) @chuncui24
+- Sửa lỗi "Planarcadia Reverie" bấm đi bấm lại cửa sổ tin nhắn sau trận, quá thời gian khi về màn hình chính sau đoạn cốt truyện dài, và bản web Android không nhận ra thế giới mở trước khi vào sự kiện
+- Thống nhất phản hồi khi bấm món đồ trang trí Giáng sinh giữa bản máy tính và Android, sửa lỗi bị tối khi giữ và nhấp nháy khi bấm liên tục, bổ sung tuyết trên Ký Ức Linh ở thanh tiêu đề các trang trong chủ đề Trường Dạ trên Android [#1709](https://github.com/moesnow/March7thAssistant/pull/1709) @Oc8369
+- Tối ưu hiệu năng, độ ổn định và sửa một số lỗi đã biết
+- [Hãy theo dõi tài khoản Bilibili của chúng tôi để nhận tin tức và hướng dẫn mới nhất](https://space.bilibili.com/3706960664857075)
 
 ## v2026.12.25
 
