@@ -1180,6 +1180,10 @@
     <string name="settings_project">项目主页</string>
     <string name="settings_project_summary">github.com/moesnow/March7thAssistant</string>
     <string name="settings_vi_project">越南语汉化</string>
+    <string name="settings_vi_language">应用语言</string>
+    <string name="settings_vi_language_summary">切换后应用会自动重启</string>
+    <string name="settings_vi_language_busy">任务运行期间不能切换</string>
+    <string name="settings_vi_language_system">跟随系统</string>
     <string name="settings_vi_project_summary">github.com/Vynoxel/March7th-Assistant</string>
     <string name="settings_manual_summary">按手机品牌讲解配对、启动和排错</string>
     <string name="settings_telemetry">匿名使用数据收集</string>

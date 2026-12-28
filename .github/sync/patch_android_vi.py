@@ -247,6 +247,19 @@ EDITS = {
          "                onClick = { uriHandler.openUri(\"https://github.com/Vynoxel/March7th-Assistant\") },\n"
          "                trailing = { Icon(M7Icons.OpenInNew, null, Modifier.size(20.dp), tint = scheme.outline) },\n"
          "            )\n"),
+        # In-app language picker (ViLanguage.kt, ui/ViLanguageRow.kt).
+        ("            HolidayThemeRow(appearance)\n",
+         "            HolidayThemeRow(appearance)\n            RowDivider()\n            ViLanguageRow(state.busy)\n"),
+    ],
+    "Android/app/src/main/kotlin/top/m7a/MainActivity.kt": [
+        ("class MainActivity : ComponentActivity() {\n",
+         "class MainActivity : ComponentActivity() {\n"
+         "    override fun attachBaseContext(newBase: Context) = super.attachBaseContext(newBase.withAppLanguage())\n\n"),
+    ],
+    "Android/app/src/main/kotlin/top/m7a/TaskRunnerService.kt": [
+        ("class TaskRunnerService : Service() {\n",
+         "class TaskRunnerService : Service() {\n"
+         "    override fun attachBaseContext(newBase: Context) = super.attachBaseContext(newBase.withAppLanguage())\n\n"),
     ],
     # Desktop updater: this repo's releases on GitHub (MirrorChyan serves the official build).
     "module/update/version_check.py": [
@@ -269,6 +282,7 @@ EDITS = {
         ('        <package android:name="com.HoYoverse.hkrpgoversea" />\n',
          '        <package android:name="com.HoYoverse.hkrpgoversea" />\n'
          '        <package android:name="com.HoYoverse.hkrpgvn" />\n'),
+        ('    <application\n', '    <application\n        android:name=".ViApplication"\n'),
         # Launcher keeps "March7th Assistant"; app_name (shown inside the app) is translated.
         ('        android:label="@string/app_name"\n', '        android:label="@string/launcher_name"\n'),
     ],
@@ -279,6 +293,10 @@ EDITS = {
         ('    <string name="settings_project_summary">github.com/moesnow/March7thAssistant</string>\n',
          '    <string name="settings_project_summary">github.com/moesnow/March7thAssistant</string>\n'
          '    <string name="settings_vi_project">越南语汉化</string>\n'
+         '    <string name="settings_vi_language">应用语言</string>\n'
+         '    <string name="settings_vi_language_summary">切换后应用会自动重启</string>\n'
+         '    <string name="settings_vi_language_busy">任务运行期间不能切换</string>\n'
+         '    <string name="settings_vi_language_system">跟随系统</string>\n'
          '    <string name="settings_vi_project_summary">github.com/Vynoxel/March7th-Assistant</string>\n'),
         ('    <string name="client_global">国际服</string>\n',
          '    <string name="client_global">国际服</string>\n'

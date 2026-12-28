@@ -71,7 +71,7 @@ Chi tiết xem phần cài đặt trong giao diện hoặc [file cấu hình](..
 
 ## Tải và cài đặt
 
-**Android (giao diện Tiếng Việt):** điện thoại tải `March7thAssistant_full_android_arm64.apk` (nhẹ hơn), giả lập x86 tải `March7thAssistant_full_android.apk`, ở [bản phát hành mới nhất của repo này](https://github.com/Vynoxel/March7th-Assistant/releases/latest) rồi cài. App tự hiện tiếng Việt khi điện thoại đặt ngôn ngữ Tiếng Việt. Mở app và làm theo «Hướng dẫn cấp quyền» trong app để cấp quyền Shizuku hoặc Root, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md).
+**Android (giao diện Tiếng Việt):** điện thoại tải `March7thAssistant_full_android_arm64.apk` (nhẹ hơn), giả lập x86 tải `March7thAssistant_full_android.apk`, ở [bản phát hành mới nhất của repo này](https://github.com/Vynoxel/March7th-Assistant/releases/latest) rồi cài. App tự hiện tiếng Việt khi điện thoại đặt ngôn ngữ Tiếng Việt, hoặc chọn ở «Cài đặt → Giao diện → Ngôn ngữ ứng dụng». Mở app và làm theo «Hướng dẫn cấp quyền» trong app để cấp quyền Shizuku hoặc Root, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md).
 
 - Bản này ký bằng khóa riêng, khác bản chính thức: hãy gỡ bản chính thức (三月七小助手) trước khi cài lần đầu.
 - Mục «Cập nhật ứng dụng» trong app kiểm tra và tải bản mới từ repo này, kèm thông báo cập nhật tiếng Việt.

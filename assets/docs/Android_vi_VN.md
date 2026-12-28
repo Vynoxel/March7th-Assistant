@@ -4,7 +4,7 @@
 Ghi chú bảo trì (không hiển thị trên trang): bản dịch tiếng Việt của Android.md, viết cho app của bản Việt hóa. Tên nút lấy từ Android/app/src/main/res/values-vi/strings.xml, đổi chữ trên app thì sửa cả trang này.
 -->
 
-> Trang này viết cho app **bản Việt hóa**, tên nút ghi đúng như trên màn hình khi điện thoại đặt ngôn ngữ Tiếng Việt. App hiện tiếng Trung nghĩa là điện thoại đang dùng ngôn ngữ khác, hoặc bạn đang cài bản gốc.
+> Trang này viết cho app **bản Việt hóa**, tên nút ghi đúng như trên màn hình khi app hiện Tiếng Việt. App mặc định theo ngôn ngữ của điện thoại; nếu đang hiện tiếng Trung, vào trang cài đặt (设置, mục cuối ở thanh dưới) → 外观 → 应用语言, chọn "Tiếng Việt". Không thấy mục đó thì bạn đang cài bản gốc hoặc bản Việt hóa cũ.
 
 Trợ lý March 7th bản Android được cài thẳng trên điện thoại, có hai cách dùng: **"Bản web" không cần cấp quyền** và **màn hình ảo chạy nền**:
 
@@ -223,11 +223,15 @@ Khi mạng kém, tạm thời không gửi được, bấm "Lưu vào điện th
 
 Khi có bản mới, đầu trang chủ sẽ hiện "Có bản mới", bấm vào là vào trang cập nhật. Cũng có thể vào mục "Giới thiệu" ở cuối "Cài đặt", bấm "Cập nhật ứng dụng" rồi "Kiểm tra cập nhật":
 
-- Ở "Nguồn tải" hãy chọn **GitHub** để nhận bản Việt hóa. **MirrorChyan** chỉ có bản gốc tiếng Trung, không cài đè lên bản Việt hóa được.
+- Bản Việt hóa chỉ tải từ **GitHub**. MirrorChyan chỉ có bản gốc tiếng Trung nên đã được bỏ khỏi app.
 - Tải xong bấm "Cài bản cập nhật", xác nhận trong trình cài đặt của hệ thống là được, cài đặt cũ được giữ nguyên. Đang chạy nhiệm vụ thì không cài được, chờ nhiệm vụ kết thúc.
 - "Kênh phiên bản" mặc định là "Bản chính thức", thường không cần đổi.
 
 ## Câu hỏi thường gặp
+
+### Q: Đổi ngôn ngữ app ở đâu?
+
+"Cài đặt → Giao diện → Ngôn ngữ ứng dụng", chọn "Theo hệ thống", "Tiếng Việt" hoặc "简体中文". Đổi xong app tự khởi động lại; không đổi được khi nhiệm vụ đang chạy. Mục này chỉ đổi chữ của trợ lý, không đổi ngôn ngữ trong game.
 
 ### Q: Bản Android và bản máy tính khác nhau thế nào?
 

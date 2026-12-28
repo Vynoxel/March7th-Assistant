@@ -32,6 +32,8 @@ internal val TaskPhase.label: Int
     }
 
 class TaskRunnerService : Service() {
+    override fun attachBaseContext(newBase: Context) = super.attachBaseContext(newBase.withAppLanguage())
+
     private val scope = CoroutineScope(Dispatchers.Main.immediate + SupervisorJob())
     private val controller by lazy { TaskController.get(this) }
     private val notifications by lazy { getSystemService(NotificationManager::class.java) }

@@ -2,6 +2,8 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Android: thêm «Ngôn ngữ ứng dụng» trong Cài đặt → Giao diện (theo hệ thống, Tiếng Việt, Tiếng Trung)
+- Dịch lại hướng dẫn bản Android
 - Dịch bản gốc v2026.12.26: changelog, gợi ý chiến lược Chiến Tranh Tiền Tệ, giao diện ngày lễ, 39 dòng log
 - Dịch bản gốc v2026.12.25: changelog, sự kiện Planarcadia Reverie, đội hình đặt sẵn, trang Nhiệm vụ chuyên đề trên Android, 230 dòng log
 - Dịch bản gốc v2026.12.23: changelog, nhân vật Ellen và Astra Yao, tài liệu chạy nền, 47 dòng log

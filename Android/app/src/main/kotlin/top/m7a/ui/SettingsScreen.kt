@@ -308,6 +308,8 @@ internal fun SettingsScreen(
             }
             RowDivider()
             HolidayThemeRow(appearance)
+            RowDivider()
+            ViLanguageRow(state.busy)
         }
 
         SectionLabel(tr(R.string.settings_system))

@@ -105,6 +105,8 @@ internal enum class SystemNotice(val level: NoticeLevel, @param:StringRes val te
 }
 
 class MainActivity : ComponentActivity() {
+    override fun attachBaseContext(newBase: Context) = super.attachBaseContext(newBase.withAppLanguage())
+
     private val controller by lazy { TaskController.get(this) }
     private lateinit var appearance: Appearance
     private val updatePreferences by lazy { UpdatePreferences(applicationContext) }

@@ -1425,4 +1425,8 @@
     <string name="holiday_auto">Theo ngày lễ</string>
     <string name="holiday_off">Tắt</string>
     <string name="holiday_christmas">Giáng sinh</string>
+    <string name="settings_vi_language">Ngôn ngữ ứng dụng</string>
+    <string name="settings_vi_language_summary">Đổi xong app sẽ tự khởi động lại</string>
+    <string name="settings_vi_language_busy">Không đổi được khi nhiệm vụ đang chạy</string>
+    <string name="settings_vi_language_system">Theo hệ thống</string>
 </resources>
