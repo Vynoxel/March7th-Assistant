@@ -1,6 +1,6 @@
 # Hướng dẫn kích hoạt Shizuku
 
-Hướng dẫn này viết cho người dùng điện thoại chưa từng đụng tới tùy chọn nhà phát triển, gỡ lỗi USB và ADB: bắt đầu từ lần đầu mở cài đặt điện thoại, từng bước khởi động Shizuku, cuối cùng cấp quyền cho Trợ lý March 7th. Mục "Bước 2: Cấp quyền" trong [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md) là bản rút gọn, làm theo mà bị kẹt thì quay lại đây đối chiếu theo hãng điện thoại và hiện tượng bạn gặp.
+Hướng dẫn này viết cho người dùng điện thoại chưa từng đụng tới tùy chọn nhà phát triển, gỡ lỗi USB và ADB: bắt đầu từ lần đầu mở cài đặt điện thoại, từng bước khởi động Shizuku, cuối cùng cấp quyền cho Trợ lý March 7th. Mục "Bước 2: Chọn dùng game nào và chuẩn bị" trong [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md) là bản rút gọn, làm theo mà bị kẹt thì quay lại đây đối chiếu theo hãng điện thoại và hiện tượng bạn gặp.
 
 Hướng dẫn ưu tiên giới thiệu HyperOS của Xiaomi / Redmi, OriginOS của vivo / iQOO, dòng ColorOS của OPPO / OnePlus / realme, cùng MagicOS của Honor, HarmonyOS / EMUI của Huawei; phía sau bổ sung Lenovo, nubia / RedMagic, Samsung và các thiết bị khác.
 
@@ -982,7 +982,7 @@ Trang chủ bản thedjchi hiển thị phiên bản dịch vụ vẫn là **13.
 
 **Chương này chỉ dành cho người dùng đã Root xong.** Không biết Root là gì thì tiếp tục dùng cách không dây hoặc máy tính ở trên.
 
-Điện thoại đã Root có thể chọn thẳng **Root** ở đầu hướng dẫn quyền của trợ lý, không cần Shizuku, các bước xem mục [Cách 2: Root](/assets/docs/Android_vi_VN.md#cách-2-root) trong hướng dẫn bản Android. Khi cách Root gặp vấn đề, muốn chuyển sang Shizuku, có thể dùng Root để khởi động Shizuku:
+Điện thoại đã Root có thể chọn thẳng **Root** ở đầu hướng dẫn quyền của trợ lý, không cần Shizuku, các bước xem mục [B. Root](/assets/docs/Android_vi_VN.md#b-root) trong hướng dẫn bản Android. Khi cách Root gặp vấn đề, muốn chuyển sang Shizuku, có thể dùng Root để khởi động Shizuku:
 
 1. Mở Shizuku.
 2. Tìm mục "Khởi động (cho thiết bị đã root)" (Start for rooted devices), bấm "Khởi động".

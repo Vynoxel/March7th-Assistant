@@ -1,216 +1,279 @@
 # Hướng dẫn sử dụng bản Android
 
 <!--
-Ghi chú bảo trì (không hiển thị trên trang): bản dịch tiếng Việt của Android.md. App Android hiện chỉ có giao diện tiếng Trung, nên tên nút được ghi kèm chữ Hán gốc trong ngoặc để người dùng dò theo.
+Ghi chú bảo trì (không hiển thị trên trang): bản dịch tiếng Việt của Android.md, viết cho app của bản Việt hóa. Tên nút lấy từ Android/app/src/main/res/values-vi/strings.xml, đổi chữ trên app thì sửa cả trang này.
 -->
 
-> **Lưu ý:** app Android hiện chỉ có giao diện Tiếng Trung giản thể. Trong tài liệu này, tên nút và mục trên app được ghi kèm chữ Hán gốc trong ngoặc, ví dụ "Bắt đầu (开始)", để bạn dò theo trên màn hình.
+> Trang này viết cho app **bản Việt hóa**, tên nút ghi đúng như trên màn hình khi điện thoại đặt ngôn ngữ Tiếng Việt. App hiện tiếng Trung nghĩa là điện thoại đang dùng ngôn ngữ khác, hoặc bạn đang cài bản gốc.
 
-Trợ lý March 7th bản Android được cài thẳng trên điện thoại. Sau khi bắt đầu nhiệm vụ, game sẽ chạy trong một **màn hình ảo chạy nền không nhìn thấy được**, trợ lý thay bạn làm nhiệm vụ hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, trong lúc đó điện thoại vẫn nhắn tin, xem video bình thường.
+Trợ lý March 7th bản Android được cài thẳng trên điện thoại, có hai cách dùng: **"Bản web" không cần cấp quyền** và **màn hình ảo chạy nền**:
 
-Cả quá trình chỉ có ba bước: **cài app → cấp quyền theo hướng dẫn (chỉ một lần) → chọn nhiệm vụ rồi bấm bắt đầu**. Lần cài đặt đầu tiên mất khoảng 5～10 phút, sau đó mỗi lần chỉ cần bấm "Bắt đầu (开始)" là xong.
+- **Bản web (không cần cấp quyền, nhiều nhiệm vụ hơn)**: không cần Shizuku, không cần Root, cũng không cần tải game nặng mấy chục GB. Trợ lý mở trang web Cloud Star Rail ngay trong app. Ngoài Hằng ngày, Huấn luyện hằng ngày, Tiêu thể lực và Mã đổi quà, còn làm được Chạy toàn bộ, Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Ánh Sáng Kho Báu (Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế) và các nhiệm vụ chuyên đề như Vũ Trụ Mô Phỏng: Vùng Không Biết, sự kiện giới hạn "Planarcadia Reverie". Trong lúc chạy phải ở lại trong trợ lý và để màn hình sáng. **Chỉ dùng được tài khoản máy chủ chính thức Trung Quốc**, không đăng nhập được tài khoản máy chủ Việt Nam hay quốc tế.
+- **Màn hình ảo chạy nền (game cài trên điện thoại: máy chủ Việt Nam, quốc tế, chính thức Trung Quốc, Bilibili hoặc app Cloud Star Rail)**: nhờ quyền Shizuku (không cần Root) hoặc Root, game chạy trong một **màn hình ảo không nhìn thấy được**, trong lúc đó điện thoại vẫn nhắn tin, xem video bình thường. Hiện làm được Hằng ngày, Huấn luyện hằng ngày, Tiêu thể lực và Mã đổi quà.
 
-> Bản Android vẫn đang được hoàn thiện, khi chạy có thể gặp lỗi, chúng tôi sẽ dần cải thiện qua các bản cập nhật sau. Gặp lỗi thì bấm "Báo cáo sự cố (上报问题)" trong thông báo lỗi để gửi bản ghi của lượt này cho chúng tôi bằng một chạm, chi tiết xem mục "Gặp sự cố thì làm sao" bên dưới.
+> **Chơi máy chủ Việt Nam thì chọn cách nào?** Dùng màn hình ảo chạy nền, và đặt ngôn ngữ chữ trong game là **Tiếng Trung giản thể**.
+
+Cả quá trình chỉ có ba bước: **cài app → chọn dùng game nào (bản web thì đăng nhập một lần, game trên điện thoại thì cấp quyền một lần) → chọn nhiệm vụ rồi bấm bắt đầu**. Chọn cách nào thì cài đặt nhiệm vụ cũng dùng chung, đổi lúc nào cũng được ở "Cài đặt → Dùng game nào".
+
+> Bản Android vẫn đang được hoàn thiện, khi chạy có thể gặp lỗi, nhà phát triển sẽ dần cải thiện qua các bản cập nhật sau. Gặp lỗi thì bấm "Báo cáo sự cố" trong thông báo lỗi để gửi bản ghi của lượt này cho nhà phát triển, chi tiết xem mục "Gặp sự cố thì làm sao" bên dưới.
 
 ## Làm được gì
 
-- **Hằng ngày (日常)** (khuyên dùng): làm một lượt mã đổi quà → Dư Âm Chiến Đấu → Tiêu thể lực → nhận phần thưởng → Huấn luyện hằng ngày. Một bước chưa xong thì các bước sau vẫn tiếp tục bình thường.
-- **Huấn luyện hằng ngày (每日实训)**: làm bù các nhiệm vụ huấn luyện chưa xong, nhận điểm năng động và hộp quà.
-- **Tiêu thể lực (清体力)**: tiêu Sức Mạnh Khai Phá vào phó bản bạn chọn, có thể kết hợp kế hoạch thể lực, mục tiêu bồi dưỡng, Sức Mạnh Khai Phá Dự Bị, Nhiên Liệu và nhân vật hỗ trợ.
-- **Mã đổi quà (兑换码)**: một chạm lấy mã đổi quà mới nhất từ livestream, sự kiện rồi đổi lần lượt, cũng có thể tự điền.
+Các nhiệm vụ cơ bản, cả hai cách đều có:
 
-"Nhận phần thưởng" gồm Ủy thác, thư, hỗ trợ, Huấn luyện hằng ngày, Vinh Dự Vô Danh, mã đổi quà và tin nhắn, có thể bật tắt từng mục trong cài đặt. Bật mã đổi quà thì trợ lý sẽ tự lấy mã mới nhất, khi đổi sẽ ghi đè nội dung trong clipboard của điện thoại.
+- **Hằng ngày** (khuyên dùng): làm một lượt mã đổi quà → Dư Âm Chiến Đấu → Tiêu thể lực → nhận thưởng → Huấn luyện hằng ngày (bản web còn có thể kiểm tra sự kiện và dọn Di Vật hằng tuần). Một bước chưa xong thì các bước sau vẫn tiếp tục.
+- **Huấn luyện hằng ngày**: làm bù các nhiệm vụ huấn luyện chưa xong, nhận điểm năng động và hộp quà.
+- **Tiêu thể lực**: tiêu Sức Mạnh Khai Phá vào phó bản bạn chọn, có thể kết hợp kế hoạch thể lực, mục tiêu bồi dưỡng, Sức Mạnh Khai Phá Dự Bị, Nhiên Liệu và nhân vật hỗ trợ.
+- **Mã đổi quà**: một chạm lấy mã mới nhất từ livestream, sự kiện rồi đổi lần lượt, cũng có thể tự điền (bản web chỉ đổi được mã của máy chủ chính thức Trung Quốc).
 
-Các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, càn quét bản đồ, Ánh Sáng Kho Báu, cùng các tính năng như tự chạy theo lịch hẹn giờ, gửi thông báo tới QQ / WeChat, hiện chỉ có [bản máy tính](/assets/docs/Tutorial_vi_VN.md) hỗ trợ. Bản Android mỗi lần cần bạn tự bấm "Bắt đầu (开始)".
+"Nhận thưởng" gồm Ủy thác, thư, hỗ trợ, Huấn luyện hằng ngày, Vinh Dự Vô Danh, mã đổi quà và tin nhắn (bản web có thêm thành tựu), bật tắt từng mục trong cài đặt. Bật mã đổi quà thì trợ lý tự lấy mã mới nhất, khi đổi sẽ ghi đè nội dung trong clipboard của điện thoại.
+
+Chọn **Bản web** thì có thêm nhiều nhiệm vụ của bản máy tính:
+
+- **Chạy toàn bộ**: làm lần lượt Hằng ngày cùng các việc hằng tuần, hằng tháng đã thêm vào, việc nào xong trong chu kỳ này thì tự bỏ qua.
+- **Nhiệm vụ hằng tuần**: **Chiến Tranh Tiền Tệ** (một lần / lặp lại), **Vũ Trụ Sai Phân** (một lần / lặp lại), **Ánh Sáng Kho Báu** (Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế) và dọn Di Vật hằng tuần.
+- **Sự kiện và việc hằng tháng**: **Sự kiện** (điểm danh hằng ngày, ưu tiên nhân đôi phần thưởng) và **Quản lý tài sản** (tổng hợp Nhựa Tự Tạo Hình hằng tháng, Đổi Tàn Lửa), tự xử lý theo "Hằng ngày" và "Chạy toàn bộ".
+- **Nhiệm vụ chuyên đề**: sự kiện giới hạn **Planarcadia Reverie** (kết thúc 03:59 ngày 01/02/2027) và **Vũ Trụ Mô Phỏng: Vùng Không Biết**. Hai mục này không thuộc "Hằng ngày" và "Chạy toàn bộ", phải chuyển sang "Nhiệm vụ chuyên đề" ở đầu trang "Nhiệm vụ" để chạy riêng; nhận hết thưởng thì bấm "Đánh dấu đã nhận hết", mục đó sẽ được thu xuống dưới cùng.
+
+Càn quét bản đồ, tự chạy theo lịch hẹn giờ, gửi thông báo tới Telegram, Discord… hiện chỉ có [bản máy tính](/assets/docs/Tutorial_vi_VN.md) hỗ trợ. Bản Android lần nào cũng cần bạn tự bấm bắt đầu.
+
+### Chọn game nào
+
+Trong "Dùng game nào", chọn một mục là được: "Bản web" không cần cấp quyền, hoặc game đã cài trên điện thoại. Cạnh mỗi game có ghi điện thoại đã cài hay chưa.
+
+| Chọn | Cần cấp quyền | Nhiệm vụ hỗ trợ | Cần cài gì | Rời app khi đang chạy | Tốn thời lượng game đám mây |
+| --- | --- | --- | --- | --- | --- |
+| **Bản web** | **Không** (không cần Shizuku / Root) | **Nhiều hơn**: ngoài Hằng ngày, Huấn luyện, Tiêu thể lực, Mã đổi quà còn có Chạy toàn bộ, Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Ánh Sáng Kho Báu, Vùng Không Biết, Planarcadia Reverie… | Không cần cài game | Phải ở lại trong trợ lý và để màn hình sáng (có thể bấm "Làm tối") | Có |
+| **Máy chủ Việt Nam / quốc tế / chính thức Trung Quốc / Bilibili** | Shizuku hoặc Root | Chỉ Hằng ngày, Huấn luyện hằng ngày, Tiêu thể lực, Mã đổi quà | Client tương ứng trên điện thoại | Dùng điện thoại bình thường (màn hình ảo chạy nền) | Không |
+| **App Cloud Star Rail** | Shizuku hoặc Root | Chỉ Hằng ngày, Huấn luyện hằng ngày, Tiêu thể lực, Mã đổi quà | App Cloud Star Rail (máy chủ chính thức Trung Quốc) | Dùng điện thoại bình thường (màn hình ảo chạy nền) | Có |
 
 ## Chuẩn bị trước khi dùng
 
-Đối chiếu mấy điều dưới đây trước, đủ hết rồi mới đọc tiếp:
+Đối chiếu mấy điều dưới đây, đủ điều kiện của cách bạn chọn rồi mới đọc tiếp:
 
-- **Android 10 trở lên**, điện thoại hoặc máy tính bảng 64-bit (điện thoại mấy năm gần đây gần như đều là 64-bit). Phiên bản hệ thống xem ở "Cài đặt → Giới thiệu điện thoại".
-  - "HarmonyOS NEXT" (HarmonyOS thuần) của Huawei không cài được ứng dụng Android, tạm thời không dùng được.
-- **Đã cài Honkai: Star Rail server chính thức Trung Quốc, server Bilibili, server quốc tế hoặc Cloud Star Rail**, và đã tự mở một lần: đăng nhập tài khoản, tải xong tài nguyên (Cloud Star Rail không cần tải), đặt ngôn ngữ văn bản trong game là **Tiếng Trung giản thể**, vào được game và điều khiển nhân vật.
-- **Cấp quyền được bằng Shizuku hoặc Root** (chọn một). Trợ lý cần nhờ chúng mới khởi động game ở nền và bấm thay bạn được:
-  - **Android 11 trở lên**: khởi động Shizuku bằng "Gỡ lỗi không dây", **toàn bộ chỉ cần điện thoại**, cần kết nối Wi‑Fi.
-  - **Android 10**: hệ thống không có gỡ lỗi không dây, khởi động Shizuku phải nối cáp với máy tính một lần, và **mỗi lần khởi động lại điện thoại đều phải nối máy tính để khởi động lại**.
-  - Điện thoại đã Root (Magisk, KernelSU…) có thể dùng thẳng Root, không cần Shizuku.
-- Chừa khoảng **150 MB** dung lượng để cài trợ lý.
+- **Điều kiện chung**: **Android 10 trở lên**, điện thoại hoặc máy tính bảng 64-bit (máy mấy năm gần đây gần như đều là 64-bit), còn trống khoảng **200 MB** để cài trợ lý. Phiên bản hệ thống xem ở "Cài đặt → Giới thiệu điện thoại".
+  - "HarmonyOS NEXT" (HarmonyOS thuần) của Huawei không cài được ứng dụng Android nên tạm thời không dùng được.
+- **Nếu chọn "Bản web" (không cần cấp quyền)**:
+  - Chỉ cần WebView có sẵn của điện thoại (Android System WebView hoặc Chrome) từ bản **82 trở lên**. Khi chuyển sang "Bản web", trợ lý tự kiểm tra; không cần cài game, Shizuku hay Root.
+  - Cần tài khoản miHoYo của máy chủ chính thức Trung Quốc, và Cloud Star Rail còn thời lượng miễn phí, thẻ chơi hoặc thời lượng Xu Tinh Vân.
+- **Nếu chọn game cài trên điện thoại (màn hình ảo chạy nền)**:
+  - **Đã cài Honkai: Star Rail (máy chủ Việt Nam, quốc tế, chính thức Trung Quốc, Bilibili) hoặc Cloud Star Rail**, và đã tự mở một lần: đăng nhập tài khoản, tải xong tài nguyên (Cloud Star Rail không cần tải), đặt ngôn ngữ chữ trong game là **Tiếng Trung giản thể**, vào được game và điều khiển được nhân vật.
+  - **Cấp quyền được bằng Shizuku hoặc Root** (chọn một). Trợ lý cần nhờ chúng mới mở game ở nền và bấm thay bạn được:
+    - **Android 11 trở lên**: khởi động Shizuku bằng "Gỡ lỗi không dây", **chỉ cần điện thoại**, phải kết nối Wi‑Fi.
+    - **Android 10**: hệ thống không có gỡ lỗi không dây, khởi động Shizuku phải nối cáp với máy tính, và **mỗi lần khởi động lại điện thoại đều phải nối máy tính để khởi động lại**.
+    - Điện thoại đã Root (Magisk, KernelSU…) dùng thẳng Root được, không cần Shizuku.
 
-> **Shizuku là gì?** Một công cụ miễn phí, mã nguồn mở, nhờ chức năng gỡ lỗi có sẵn của Android để ứng dụng thường có quyền cao hơn bình thường, **không cần Root và không sửa hệ thống**. Trợ lý có tích hợp sẵn gói cài Shizuku: Android 16 trở xuống dùng bản chính thức 13.6.0, Android 17 trở lên dùng bản tương thích 13.7.0 do thedjchi duy trì (nhánh bên thứ ba), bấm vài cái theo hướng dẫn là cài xong.
+> **Shizuku là gì?** Một công cụ miễn phí, mã nguồn mở, nhờ chức năng gỡ lỗi có sẵn của Android để ứng dụng thường có quyền cao hơn bình thường, **không cần Root và không sửa hệ thống**. Trợ lý có sẵn gói cài Shizuku: Android 16 trở xuống dùng bản chính thức 13.6.0, Android 17 trở lên dùng bản tương thích 13.7.0 do thedjchi duy trì (nhánh bên thứ ba), bấm vài cái theo hướng dẫn là cài xong.
 
 ## Bước 1: Tải về và cài đặt
 
-1. Mở [trang tải về chính thức](https://m7a.top/#download) bằng trình duyệt trên điện thoại, chọn "Điện thoại Android (安卓手机)", tải gói cài (APK, khoảng 150 MB) từ một kênh bất kỳ:
-   - **Mirror酱**: tải tốc độ cao ở Trung Quốc, cần mua CDK, doanh thu chia với nhà phát triển.
-   - **GitHub**: miễn phí, tên tệp là `March7thAssistant_full_android.apk`. Truy cập từ Trung Quốc đại lục có thể rất chậm, thậm chí không kết nối được.
+1. Mở [bản phát hành mới nhất của bản Việt hóa](https://github.com/Vynoxel/March7th-Assistant/releases/latest) bằng trình duyệt trên điện thoại, kéo xuống phần file đính kèm (Assets) rồi tải:
+   - **Điện thoại**: `March7thAssistant_full_android_arm64.apk` (khoảng 150 MB, nhẹ hơn).
+   - **Trình giả lập x86**, hoặc cài bản trên không được: `March7thAssistant_full_android.apk` (khoảng 200 MB).
 2. Tải xong thì mở gói cài. Nếu hệ thống báo "không cho phép cài ứng dụng không rõ nguồn gốc", hãy cho phép trình duyệt (hoặc trình quản lý tệp) cài ứng dụng theo hướng dẫn, quay lại rồi bấm cài lần nữa.
-3. Một số điện thoại sẽ báo "ứng dụng rủi ro", "chưa được kiểm tra", hoặc bị "chế độ thuần" (pure mode) chặn, đó là vì trợ lý không được tải từ cửa hàng ứng dụng. Xác nhận gói cài đến từ trang chính thức hoặc GitHub rồi cho phép cài theo hướng dẫn của hệ thống là được.
-4. Nếu khi cài báo "Cài đặt thất bại", "Gói cài không chứa chứng chỉ nào", "Gói cài không có file chữ ký", nghĩa là gói cài tải chưa đủ hoặc bị hỏng khi tải (gói cài chính thức đều có chữ ký). Xóa file APK đã tải rồi tải lại; nếu lặp lại nhiều lần thì đổi trình duyệt hoặc mạng.
+3. Một số điện thoại sẽ báo "ứng dụng rủi ro", "chưa được kiểm tra", hoặc bị Google Play Protect hay "chế độ thuần" chặn, vì trợ lý không được tải từ cửa hàng ứng dụng. Kiểm tra gói cài đúng là tải từ trang phát hành ở trên rồi cho phép cài.
+4. Nếu báo "Cài đặt thất bại", "Gói cài không chứa chứng chỉ nào", "Gói cài không có file chữ ký", nghĩa là gói cài tải chưa đủ hoặc bị hỏng khi tải. Xóa file APK rồi tải lại; nếu lặp lại nhiều lần thì đổi trình duyệt hoặc mạng.
+5. Nếu điện thoại đang cài **bản gốc tiếng Trung**, phải gỡ bản đó trước rồi mới cài được bản Việt hóa, vì hai bản có chữ ký khác nhau. Gỡ app sẽ mất cài đặt cũ.
 
-> Trợ lý March 7th hoàn toàn miễn phí, nếu bạn phải trả tiền để có nó, hãy hoàn tiền ngay và tố cáo người bán.
+> Trợ lý March 7th hoàn toàn miễn phí, nếu bạn phải trả tiền để có nó, hãy đòi hoàn tiền ngay và tố cáo người bán.
 
-## Bước 2: Cấp quyền
+## Bước 2: Chọn dùng game nào và chuẩn bị
 
-Lần đầu mở trợ lý, trang chủ sẽ báo "Hãy cấp quyền trước (先完成授权)". Bấm "Đi cấp quyền (去完成授权)" ở dưới để vào "Hướng dẫn cấp quyền (权限引导)", chọn cách cấp quyền ở phía trên: **không có Root thì chọn Shizuku**, đã Root có thể chọn Root.
+Lần đầu mở trợ lý, ở "Dùng game nào" trên trang chủ có thể chọn thẳng "Bản web" (không cần cấp quyền), hoặc chọn game trên điện thoại rồi bấm "Đi cấp quyền". Trang chủ chỉ liệt kê game đã cài, game chưa cài nằm trong "Mở rộng". Sau này đổi lúc nào cũng được ở "Cài đặt → Dùng game nào".
 
-### Cách 1: Shizuku (không cần Root, khuyên dùng)
+### Cách 1: Bản web (không cần Shizuku / Root)
 
-Trang hướng dẫn sẽ dẫn bạn làm lần lượt ba việc, xong một bước sẽ tự sang bước sau.
+1. **Chuyển sang "Bản web"**. Trợ lý tự kiểm tra WebView của điện thoại có chạy được game đám mây không (chỉ vài giây, không cần mạng, không tốn thời lượng).
+   - Nếu báo "WebView hệ thống quá cũ" hoặc "Điện thoại này không chạy được bản web", bấm "Đi cập nhật WebView", cập nhật "Android System WebView" hoặc "Chrome" trong cửa hàng ứng dụng, xong quay lại trợ lý bấm "Kiểm tra lại"; vẫn không được thì bấm "Đổi game khác" để dùng game cài trên điện thoại.
+2. **Đăng nhập tài khoản Cloud Star Rail (máy chủ chính thức Trung Quốc)**. Kiểm tra WebView xong, trang chủ báo "Đăng nhập Cloud Star Rail trước". Bấm "Đăng nhập Cloud Star Rail", trợ lý mở khung đăng nhập trong app, đăng nhập một lần bằng mã SMS hoặc mật khẩu.
+3. **Tự quay về trang chủ**. Đăng nhập xong trợ lý tự về trang chủ và báo đã sẵn sàng. App nhớ đăng nhập, khởi động lại hay cập nhật app cũng không phải đăng nhập lại; muốn đổi tài khoản hoặc đăng xuất thì bấm "Tài khoản Cloud Star Rail" ở trang chủ.
+
+### Cách 2: Màn hình ảo chạy nền (cần Shizuku hoặc Root)
+
+Nếu muốn game chạy nền để vẫn dùng điện thoại, hoặc muốn dùng game đã cài (gồm máy chủ Việt Nam), hãy chọn game đó trong "Dùng game nào", bấm "Đi cấp quyền" để vào "Hướng dẫn cấp quyền", rồi chọn cách cấp quyền ở phía trên: **không có Root thì chọn Shizuku**, đã Root thì có thể chọn Root.
+
+#### A. Shizuku (không cần Root, khuyên dùng)
+
+Trang hướng dẫn sẽ dẫn bạn làm lần lượt ba việc, xong một bước tự sang bước sau.
 
 #### 1. Cài Shizuku
 
-Bấm "Cài ngoại tuyến (离线安装)", dùng gói cài Shizuku mà trợ lý chọn theo phiên bản Android. Nếu hệ thống yêu cầu cấp quyền, cho phép trợ lý "cài ứng dụng không rõ nguồn gốc", quay lại rồi bấm "Cài ngoại tuyến (离线安装)" lần nữa. Cũng có thể bấm "Trang phát hành chính thức (官方发布页)" (Android 17 trở lên là "Trang phát hành bản tương thích (兼容版发布页)") để tự tải về cài. Trên Android 17, nếu đã có bản chính thức cũ mà không kết nối được, hoặc đang cài bản 13.5 trở về trước (mở game một lúc là dịch vụ dừng), hãy gỡ đi rồi cài bản tương thích, sau đó ghép đôi, khởi động và cấp quyền lại, chi tiết xem [hướng dẫn Shizuku](/assets/docs/Shizuku_vi_VN.md).
+Bấm "Cài đặt ngoại tuyến", dùng gói cài Shizuku mà trợ lý chọn theo phiên bản Android. Nếu hệ thống yêu cầu, cho phép trợ lý "cài ứng dụng không rõ nguồn gốc", quay lại rồi bấm "Cài đặt ngoại tuyến" lần nữa. Cũng có thể bấm "Trang phát hành chính thức" (Android 17 trở lên là "Trang phát hành bản tương thích") để tự tải về cài. Trên Android 17, nếu đã có bản chính thức cũ mà không kết nối được, hoặc đang cài bản 13.5 trở về trước (mở game một lúc là dịch vụ dừng), hãy gỡ đi rồi cài bản tương thích, sau đó ghép nối, khởi động và cấp quyền lại, chi tiết xem mục "8.9 Android 17" trong [hướng dẫn Shizuku](/assets/docs/Shizuku_vi_VN.md).
 
 #### 2. Khởi động dịch vụ Shizuku
 
-Trang hướng dẫn sẽ hiển thị cách tương ứng theo phiên bản hệ thống điện thoại của bạn ("本机是 Android ××，按下面的方式启动" — máy này là Android ××, khởi động theo cách dưới đây).
+Trang hướng dẫn sẽ hiện cách phù hợp với phiên bản hệ thống của bạn ("Máy này chạy Android ××, khởi động theo cách dưới đây").
 
-> **Cài lần đầu, hoặc làm theo mà bị kẹt?** [Hướng dẫn kích hoạt Shizuku](/assets/docs/Shizuku_vi_VN.md) giải thích từng bước theo hãng điện thoại (Xiaomi, vivo, OPPO, Honor, Huawei…) cách mở tùy chọn nhà phát triển, ghép đôi gỡ lỗi không dây và khởi động qua máy tính, đồng thời tổng hợp cách xử lý các lỗi thường gặp như ghép đôi thất bại, dịch vụ dừng.
+> **Cài lần đầu, hoặc làm theo mà bị kẹt?** [Hướng dẫn kích hoạt Shizuku](/assets/docs/Shizuku_vi_VN.md) giải thích từng bước theo hãng điện thoại (Xiaomi, vivo, OPPO, Honor, Huawei…) cách mở tùy chọn nhà phát triển, ghép nối gỡ lỗi không dây và khởi động qua máy tính, kèm cách xử lý các lỗi thường gặp như ghép nối thất bại, dịch vụ dừng.
 
 **Android 11 trở lên (chỉ dùng điện thoại):**
 
-1. **Mở tùy chọn nhà phát triển.** Vào "Cài đặt → Giới thiệu điện thoại", bấm liên tục "Số bản dựng" 7 lần, cho tới khi báo đã vào chế độ nhà phát triển. Vị trí ở mỗi hãng hơi khác: Xiaomi / Redmi bấm "Phiên bản OS" ở "Cài đặt → Thiết bị của tôi → Tất cả thông số" (hệ thống cũ là "Phiên bản MIUI"). Không tìm thấy thì có thể tìm "số bản dựng" trong ô tìm kiếm ở đầu Cài đặt.
-2. **Bật gỡ lỗi không dây.** Kết nối Wi‑Fi, vào "Tùy chọn nhà phát triển" (vị trí thường gặp là "Cài đặt → Hệ thống → Tùy chọn nhà phát triển", Xiaomi ở "Cài đặt → Cài đặt bổ sung → Tùy chọn nhà phát triển"), bật "Gỡ lỗi không dây".
-3. **Bắt đầu ghép đôi trong Shizuku.** Bấm "Mở Shizuku (打开 Shizuku)" trên trang hướng dẫn, ở mục "Khởi động qua gỡ lỗi không dây" bấm "Ghép đôi". Shizuku yêu cầu quyền thông báo thì hãy cho phép, mã ghép đôi phải được nhập trong thông báo của nó.
-4. **Lấy mã ghép đôi.** Quay về "Tùy chọn nhà phát triển → Gỡ lỗi không dây", bấm "Ghép đôi thiết bị bằng mã ghép đôi", màn hình sẽ hiện mã ghép đôi gồm 6 chữ số.
-5. **Nhập mã ghép đôi.** Kéo thanh thông báo từ đầu màn hình xuống, nhập 6 chữ số này vào thông báo của Shizuku. Báo ghép đôi thành công là được.
+1. **Mở tùy chọn nhà phát triển.** Vào "Cài đặt → Giới thiệu điện thoại", bấm liên tục "Số bản dựng" 7 lần, tới khi báo đã vào chế độ nhà phát triển. Vị trí ở mỗi hãng hơi khác: Xiaomi / Redmi bấm "Phiên bản OS" ở "Cài đặt → Thiết bị của tôi → Tất cả thông số" (hệ thống cũ là "Phiên bản MIUI"). Không thấy thì tìm "số bản dựng" trong ô tìm kiếm ở đầu Cài đặt.
+2. **Bật gỡ lỗi không dây.** Kết nối Wi‑Fi, vào "Tùy chọn nhà phát triển" (thường ở "Cài đặt → Hệ thống → Tùy chọn nhà phát triển", Xiaomi ở "Cài đặt → Cài đặt bổ sung → Tùy chọn nhà phát triển"), bật "Gỡ lỗi không dây".
+3. **Bắt đầu ghép nối trong Shizuku.** Bấm "Mở Shizuku" trên trang hướng dẫn, ở mục "Khởi động qua gỡ lỗi không dây" bấm "Ghép nối". Shizuku xin quyền thông báo thì hãy cho phép, vì mã ghép nối phải nhập trong thông báo của nó.
+4. **Lấy mã ghép nối.** Quay về "Tùy chọn nhà phát triển → Gỡ lỗi không dây", bấm "Ghép nối thiết bị bằng mã ghép nối", màn hình sẽ hiện mã gồm 6 chữ số.
+5. **Nhập mã ghép nối.** Kéo thanh thông báo xuống, nhập 6 chữ số này vào thông báo của Shizuku. Báo ghép nối thành công là được.
 6. **Khởi động dịch vụ.** Quay lại Shizuku bấm "Khởi động", thấy "Đang chạy" là thành công.
 
-Ghép đôi chỉ cần làm một lần. **Khởi động lại điện thoại thì Shizuku sẽ dừng**, lúc đó mở Shizuku bấm "Khởi động" lần nữa là được; nếu báo chưa bật gỡ lỗi không dây, hãy kết nối Wi‑Fi trước, vào tùy chọn nhà phát triển bật "Gỡ lỗi không dây" rồi khởi động.
+Ghép nối chỉ cần làm một lần. **Khởi động lại điện thoại thì Shizuku sẽ dừng**, lúc đó mở Shizuku bấm "Khởi động" lần nữa là được; nếu báo chưa bật gỡ lỗi không dây, hãy kết nối Wi‑Fi, bật "Gỡ lỗi không dây" trong tùy chọn nhà phát triển rồi khởi động.
 
 **Android 10 (cần máy tính):**
 
 1. Mở tùy chọn nhà phát triển (cách như trên), bật "Gỡ lỗi USB" trong "Tùy chọn nhà phát triển".
 2. Nối điện thoại với máy tính bằng cáp, khi điện thoại hiện "Cho phép gỡ lỗi USB?", đánh dấu "Luôn cho phép" rồi bấm "OK".
 3. Máy tính cần có adb: chưa có thì tải SDK Platform-Tools từ [trang chính thức của Android](https://developer.android.com/tools/releases/platform-tools) rồi giải nén (máy Windows chọn bản dành cho Windows).
-4. Mở Shizuku, ở mục "Khởi động qua kết nối máy tính" bấm "Xem lệnh", mở dòng lệnh trong thư mục chứa Platform-Tools trên máy tính và chạy lệnh được hiển thị.
+4. Mở Shizuku, ở mục "Khởi động qua kết nối máy tính" bấm "Xem lệnh", mở dòng lệnh trong thư mục chứa Platform-Tools trên máy tính và chạy lệnh đó.
 5. Shizuku hiện "Đang chạy" là có thể rút cáp.
 
 Android 10 không có gỡ lỗi không dây, **mỗi lần khởi động lại điện thoại đều phải nối máy tính chạy lại một lần**.
 
 #### 3. Cho phép trợ lý dùng Shizuku
 
-Quay lại trợ lý, bấm "Cấp quyền (授权)", trong cửa sổ bật lên chọn "Luôn cho phép". Không có cửa sổ thì ở trang chủ Shizuku bấm "Đã cấp quyền cho X ứng dụng", tự bật công tắc của Trợ lý March 7th (三月七小助手).
+Quay lại trợ lý, bấm "Cấp quyền", trong cửa sổ hiện ra chọn "Luôn cho phép". Không có cửa sổ thì ở trang chủ Shizuku bấm "Đã cấp quyền cho X ứng dụng", tự bật công tắc của "Trợ lý March 7th".
 
-Thấy "Quyền đã sẵn sàng (权限已就绪)" là xong, bấm "Về trang chủ (回到首页)".
+Thấy "Quyền đã sẵn sàng" là xong, bấm "Về trang chủ".
 
-### Cách 2: Root
+#### B. Root
 
-Bấm "Kiểm tra Root (检查 Root)", trong cửa sổ bật lên của ứng dụng quản lý Root (như Magisk, KernelSU) cho phép Trợ lý March 7th dùng quyền superuser, báo "Đã có quyền Root (已获得 Root 权限)" là được. Không có phản ứng thì vào ứng dụng quản lý Root tự cho phép, rồi bấm "Kiểm tra Root (检查 Root)" lần nữa. Gặp vấn đề thì chuyển sang dùng Shizuku.
+Bấm "Kiểm tra Root", trong cửa sổ của ứng dụng quản lý Root (như Magisk, KernelSU) cho phép trợ lý dùng quyền superuser, báo "Đã có quyền Root" là được. Không có phản ứng thì vào ứng dụng quản lý Root tự cho phép, rồi bấm "Kiểm tra Root" lần nữa. Gặp vấn đề thì chuyển sang Shizuku hoặc "Bản web".
 
 ## Bước 3: Chọn nhiệm vụ, bắt đầu chạy
 
-1. Bấm "Nhiệm vụ (任务)" ở dưới, chọn một nhiệm vụ cần chạy. Lần đầu dùng khuyên chọn "Hằng ngày (日常)". Nếu chọn "Mã đổi quà (兑换码)", bấm "Lấy mã đổi quà mới nhất (获取最新兑换码)" bên dưới (cũng có thể tự điền), rồi bấm "Bắt đầu đổi (开始兑换)".
-2. Ở "Cài đặt (设置)" bên dưới, điều chỉnh việc cần làm, ví dụ Tiêu thể lực cày phó bản nào ("Loại phó bản (副本类型)" và "Tên phó bản (副本名称)"), có dùng Sức Mạnh Khai Phá Dự Bị không. Bật "Bật mục tiêu bồi dưỡng (启用培养目标)" thì Tiêu thể lực và Dư Âm Chiến Đấu sẽ đọc mục tiêu bồi dưỡng trong game trước, chọn phó bản theo mục tiêu, không đọc được thì mới cày phó bản bạn chọn. Các cài đặt này dùng chung cho Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, sửa một lần là được.
-3. Nếu điện thoại cài server Bilibili, server quốc tế hoặc Cloud Star Rail, vào "Cài đặt → Game → Client game (设置 → 游戏 → 游戏客户端)" chọn bản tương ứng; cài đặt liên quan tới Cloud Star Rail xem mục "Dùng Cloud Star Rail" bên dưới.
-4. Quay về "Trang chủ (首页)" bấm "Bắt đầu Hằng ngày (开始日常)" (chữ trên nút đổi theo nhiệm vụ đã chọn). Android 13 trở lên lần đầu bắt đầu sẽ hỏi có cho phép thông báo không, nên cho phép, như vậy có thể xem tiến độ trên thanh thông báo và dừng bất cứ lúc nào.
+1. Bấm "Nhiệm vụ" ở dưới, mở nhiệm vụ cần chạy để xem cài đặt; có thể bắt đầu ngay trong trang đó hoặc đặt làm "Nhiệm vụ trang chủ". Lần đầu nên dùng "Hằng ngày". Với mã đổi quà, mở "Mã đổi quà", bấm "Lấy mã đổi quà mới nhất" (cũng có thể tự điền) rồi bấm "Bắt đầu đổi". Khi dùng Bản web, đầu trang Nhiệm vụ chia làm hai: "Nhiệm vụ thường" có thêm Chạy toàn bộ, Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân và Ánh Sáng Kho Báu; "Nhiệm vụ chuyên đề" có Planarcadia Reverie và Vùng Không Biết.
+2. Chỉnh việc cần làm trong từng trang nhiệm vụ, ví dụ ở "Tiêu thể lực" chọn cày phó bản nào ("Loại phó bản" và "Tên phó bản"), có dùng Sức Mạnh Khai Phá Dự Bị không. Bật "Bật mục tiêu bồi dưỡng" thì Tiêu thể lực và Dư Âm Chiến Đấu sẽ đọc mục tiêu bồi dưỡng trong game trước và chọn phó bản theo đó, không đọc được thì mới cày phó bản bạn chọn. Hằng ngày, Chạy toàn bộ, Huấn luyện hằng ngày và Tiêu thể lực dùng chung các cài đặt này, sửa một lần là được.
+3. Không dùng Bản web thì kiểm tra "Cài đặt → Dùng game nào" đã chọn đúng game trên điện thoại (người chơi máy chủ Việt Nam chọn "Máy chủ Việt Nam"); cài đặt cho Cloud Star Rail xem mục "Dùng Cloud Star Rail" bên dưới.
+4. Quay về "Trang chủ" bấm nút bắt đầu (chữ trên nút đổi theo nhiệm vụ, ví dụ "Bắt đầu Hằng ngày"). Android 13 trở lên lần đầu sẽ hỏi có cho phép thông báo không, nên cho phép để xem tiến độ và dừng ngay trên thanh thông báo.
 5. Tiếp theo giao cho March 7th:
-   - Đầu tiên chuẩn bị môi trường chạy, thường chỉ vài giây.
-   - Sau đó khởi động game, mất khoảng một đến hai phút. Trong lúc này **hình ảnh game sẽ lóe lên trên màn hình điện thoại vài giây**, đó là hiện tượng bình thường do màn hình đăng nhập gây ra, đừng chạm vào màn hình, nó sẽ tự quay về nền. Cloud Star Rail sẽ không lóe lên, nhưng có thể phải xếp hàng, trang chủ sẽ hiển thị thời gian chờ ước tính.
-   - Game quay về màn hình ảo chạy nền rồi mới bắt đầu làm nhiệm vụ, lúc này điện thoại dùng bình thường được. Muốn xem trong game đang làm gì, có thể mở rộng "Hình ảnh game (游戏画面)" ở trang chủ.
-6. Xong thì trang chủ hiện "Hằng ngày đã hoàn thành (日常已完成)", kết quả từng bước nằm trong "Kết quả lượt này (本轮结果)", chi tiết điểm năng động và phần thưởng ở trang "Nhật ký (日志)".
+   - **Bản web**: đầu trang chủ luôn hiện hình ảnh game đám mây, chuyển sang trang "Nhiệm vụ", "Nhật ký" hay "Cài đặt" thì hình tự thu nhỏ vào góc. Bấm "Toàn màn hình" để xem ngang, bấm "Làm tối" để giảm độ sáng cho đỡ tốn pin. Lúc xếp hàng, trang chủ hiện thời gian chờ ước tính. Trong lúc chạy hãy ở lại trong trợ lý và để màn hình sáng; rời app hoặc khóa màn hình thì nhiệm vụ tạm dừng ngay, quay lại bấm "Tiếp tục nhiệm vụ" là chạy tiếp, **tạm dừng quá 3 phút sẽ tự kết thúc lượt này và thoát game đám mây**.
+   - **Màn hình ảo chạy nền**: chuẩn bị môi trường chạy, thường chỉ vài giây, rồi mở game, mất khoảng một đến hai phút. Trong lúc này **hình ảnh game sẽ lóe lên trên màn hình điện thoại vài giây**, đó là hiện tượng bình thường do màn hình đăng nhập, đừng chạm vào, nó sẽ tự quay về nền (app Cloud Star Rail không bị lóe, nhưng có thể phải xếp hàng). Game về màn hình ảo rồi mới bắt đầu làm nhiệm vụ, lúc này dùng điện thoại bình thường; muốn xem game đang làm gì thì mở rộng "Hình ảnh game" ở trang chủ.
+6. Xong thì trang chủ báo nhiệm vụ đã hoàn thành, kết quả từng bước nằm trong "Kết quả lượt này", chi tiết điểm năng động và phần thưởng ở trang "Nhật ký".
 
-Muốn dừng giữa chừng, bấm "Dừng (停止)" ở trang chủ hoặc trên thanh thông báo. Trợ lý sẽ làm xong bước đang dở rồi mới dừng, sau đó giải phóng màn hình ảo.
+Muốn dừng giữa chừng, bấm "Dừng" ở trang chủ hoặc trên thanh thông báo. Trợ lý làm xong bước đang dở rồi mới dừng, sau đó thoát game đám mây hoặc giải phóng màn hình ảo.
 
-> Nếu game dừng ở màn hình đăng nhập chờ bạn nhập tài khoản, trang chủ sẽ báo "Game đang chờ đăng nhập (游戏正在等待登录)". Hoàn tất đăng nhập trên màn hình điện thoại là được; không đăng nhập được thì bấm "Dừng (停止)" trước, tự mở game đăng nhập xong rồi bắt đầu lại.
+> Khi dùng màn hình ảo chạy nền, nếu game dừng ở màn hình đăng nhập chờ bạn nhập tài khoản, trang chủ sẽ báo. Đăng nhập ngay trên màn hình điện thoại là được; không đăng nhập được thì bấm "Dừng", tự mở game đăng nhập xong rồi bắt đầu lại.
 
 ## Dùng Cloud Star Rail
 
-Nếu điện thoại cài Cloud Star Rail, vào "Cài đặt → Game → Client game (设置 → 游戏 → 游戏客户端)" chọn "Cloud Star Rail (云·星穹铁道)". Trước khi bắt đầu hãy tự mở nó một lần và đăng nhập tài khoản. Khi client chọn trong cài đặt không có trên điện thoại, hoặc máy đang cài bản khác, bấm bắt đầu thì trang chủ sẽ báo, bấm một cái là đổi sang bản đó (khi đổi server với nhiệm vụ "Mã đổi quà" sẽ xóa danh sách cũ trước, rồi vào trang nhiệm vụ để lấy lại hoặc điền lại).
+Có hai cách chơi Cloud Star Rail (đều là máy chủ chính thức Trung Quốc): trong "Dùng game nào" chọn **"Bản web"** (không cần cấp quyền, không cần cài app), hoặc chọn **"App Cloud Star Rail"** (cần Shizuku hoặc Root, chạy được trên màn hình ảo; trước khi bắt đầu hãy tự mở app một lần và đăng nhập). Khi dùng game trên điện thoại, nếu game đã chọn chưa cài mà máy có game khác, bấm bắt đầu thì trang chủ sẽ báo, bấm một cái là đổi sang game đó (đổi máy chủ với nhiệm vụ "Mã đổi quà" thì danh sách cũ bị xóa, bạn vào trang nhiệm vụ lấy lại hoặc điền lại).
 
-Chọn xong, mục "Game (游戏)" sẽ có thêm ba mục:
+Cả Bản web và App Cloud Star Rail đều có ba mục trong cài đặt:
 
-- "Dùng thời lượng trả phí (使用付费时长)": khi xếp hàng dùng thời lượng Nebula Coin để đi đường nhanh, hết thời lượng miễn phí cũng sẽ tiếp tục tiêu thời lượng Nebula Coin. Mặc định tắt, trước khi bật sẽ xác nhận lại một lần.
-- "Thời gian xếp hàng tối đa (最长排队时间)": xếp hàng quá thời gian này thì dừng lượt này, mặc định 60 phút. Khi xếp hàng, trang chủ sẽ hiển thị thời gian chờ ước tính.
-- "Cho phép dùng dữ liệu di động (允许使用移动数据)": khi điện thoại không kết nối Wi‑Fi, Cloud Star Rail sẽ báo đang dùng dữ liệu di động. Mặc định tắt, lúc đó trợ lý sẽ dừng lượt này; bật lên thì tiếp tục chơi bằng dữ liệu di động. Game đám mây khá tốn dữ liệu, nên dùng khi có Wi‑Fi.
+- "Dùng thời gian trả phí": khi xếp hàng dùng thời lượng Xu Tinh Vân để đi đường nhanh, hết thời lượng miễn phí cũng sẽ tiếp tục tiêu thời lượng Xu Tinh Vân. Mặc định tắt, trước khi bật sẽ hỏi lại một lần.
+- "Thời gian xếp hàng tối đa": xếp hàng quá thời gian này thì dừng lượt này, mặc định không giới hạn. Lúc xếp hàng, trang chủ hiện thời gian chờ ước tính.
+- "Cho phép dùng dữ liệu di động": mặc định tắt. Điện thoại không có Wi‑Fi (hoặc đang chạy bản web mà chuyển sang dữ liệu di động) thì trợ lý dừng lượt này; bật lên thì chơi tiếp bằng dữ liệu di động. Game đám mây khá tốn dữ liệu, nên dùng Wi‑Fi.
 
-Trong lúc chạy sẽ tiêu thời lượng game đám mây. Sau mỗi lượt, kể cả khi dừng giữa chừng hoặc gặp lỗi, trợ lý đều sẽ thoát game đám mây và đóng Cloud Star Rail, không để nó tiếp tục chiếm thời lượng.
+Trong lúc chạy sẽ tốn thời lượng game đám mây. Sau mỗi lượt, kể cả khi dừng giữa chừng, tạm dừng quá lâu hoặc gặp lỗi, trợ lý đều thoát game đám mây (cách dùng app còn đóng cả Cloud Star Rail) để không chiếm thêm thời lượng.
 
 ## Lưu ý trong lúc chạy
 
-- **Giữ màn hình mở khóa, đừng bấm nút nguồn.** Khóa màn hình hoặc tắt màn hình thì thao tác chạm không tới được game, nhiệm vụ sẽ bị kẹt. Muốn tiết kiệm pin, bật "Tắt màn hình khi game sẵn sàng (游戏就绪后关闭屏幕)" trong "Cài đặt (设置)": chỉ tắt hiển thị màn hình, nhiệm vụ vẫn chạy bình thường, xong sẽ tự bật sáng.
-- **Đừng "dọn dẹp tất cả" trong danh sách ứng dụng gần đây**, nó sẽ kết thúc luôn cả game đang chạy nền.
-- **Đặt chế độ tiết kiệm pin của trợ lý và game là "Không hạn chế" và cho phép tự khởi động**, tránh bị hệ thống kết thúc giữa chừng. Ở "Cài đặt → Chạy nền và tiết kiệm pin (设置 → 后台运行与省电)" của trợ lý có thể mở thẳng trang cài đặt hệ thống của trợ lý.
-- **Điện thoại Xiaomi, Redmi (MIUI / HyperOS)**: bật "Gỡ lỗi USB (Cài đặt bảo mật)" trong "Tùy chọn nhà phát triển", nếu không hệ thống sẽ chặn thao tác chạm giả lập của trợ lý. Khi bật, hệ thống sẽ yêu cầu đăng nhập tài khoản Xiaomi và lắp thẻ SIM.
-- **Điện thoại OPPO, OnePlus, realme (ColorOS / realme UI)**: nếu khi chạy bấm không có tác dụng, cứ kẹt ở màn hình tiêu đề, hãy bật "Tắt giám sát quyền" ở cuối "Tùy chọn nhà phát triển" và khởi động lại Shizuku; từ ColorOS 16.0.7 mục này đổi tên thành "Tắt tối ưu hóa hệ thống" và giao diện tiếng Trung có thể bị ẩn, cần tạm đổi ngôn ngữ hệ thống sang tiếng Anh rồi bật `Disable system optimization` ở cuối `Developer options` (phía trên `Autofill`) (ở cửa sổ bật lên bấm `Turn on anyway` ở dưới cùng), bật xong đổi lại ngôn ngữ và khởi động lại Shizuku, chi tiết xem [Hướng dẫn kích hoạt Shizuku](/assets/docs/Shizuku_vi_VN.md).
-- **Trong lúc chạy đừng đăng nhập cùng tài khoản trên thiết bị khác**, nếu không sẽ bị đá ra.
-- Không muốn nghe tiếng game, có thể bật "Tắt tiếng game khi chạy (运行时静音游戏)" trong "Cài đặt (设置)", chỉ tắt tiếng game, không ảnh hưởng ứng dụng khác.
-- Khi chạy khá tốn pin, điện thoại cũng sẽ nóng lên, nên vừa sạc vừa chạy.
+**Riêng Bản web:**
+
+- **Ở lại trong trợ lý và để màn hình sáng.** Chuyển sang ứng dụng khác hoặc khóa màn hình thì trợ lý tự tạm dừng và nhả hết các phím; quay lại bấm "Tiếp tục nhiệm vụ" là chạy tiếp. Rời đi quá **3 phút** thì tự dừng lượt này và thoát game đám mây để khỏi phí thời lượng.
+- Muốn tiết kiệm pin, tránh cháy màn hình, bấm "Làm tối" trên thanh công cụ của hình ảnh game để giảm độ sáng xuống thấp nhất và phủ một lớp tối, chạm màn hình một cái là sáng lại.
+- **Đừng đăng nhập cùng tài khoản game đám mây trên thiết bị khác**, nếu không sẽ bị đá ra.
+- **Nhiệm vụ chuyên đề có vài đoạn phải tự làm.** Planarcadia Reverie đánh xong 3-4 thì đoạn kết "Xoay Vòng" (回旋) phải tự chạy bản đồ; Vùng Không Biết chưa mở khóa "Someone's Mausoleum" (谁人的陵寝) hoặc gặp cốt truyện "Chaos Ripple" (混沌涟漪) thì phải tự đánh. Trong trợ lý không bấm được vào hình ảnh game, nên nhiệm vụ sẽ dừng và trang chủ ghi rõ các bước tiếp theo: làm xong bằng game trên điện thoại, máy tính hoặc app Cloud Star Rail, rồi quay lại bấm nút như "Chạy xong rồi, tiếp tục".
+- Planarcadia Reverie và Vùng Không Biết **cần điện thoại khá mạnh**, máy cấu hình thấp có thể gặp lỗi.
+
+**Riêng màn hình ảo chạy nền:**
+
+- **Giữ màn hình mở khóa, đừng bấm nút nguồn.** Khóa hoặc tắt màn hình thì thao tác bấm không tới được game, nhiệm vụ sẽ kẹt. Muốn tiết kiệm pin, bật "Tắt màn hình khi game sẵn sàng" trong "Cài đặt": chỉ tắt hiển thị, nhiệm vụ vẫn chạy, xong sẽ tự sáng lại.
+- **Đừng "dọn dẹp tất cả" trong danh sách ứng dụng gần đây**, nó sẽ tắt luôn cả game đang chạy nền.
+- **Đặt chế độ pin của trợ lý và game là "Không hạn chế" và cho phép tự khởi động**, tránh bị hệ thống đóng giữa chừng. Ở "Cài đặt → Chạy nền và tiết kiệm pin" của trợ lý có thể mở thẳng trang cài đặt hệ thống của trợ lý.
+- **Điện thoại Xiaomi, Redmi (MIUI / HyperOS)**: bật "Gỡ lỗi USB (Cài đặt bảo mật)" trong "Tùy chọn nhà phát triển", nếu không hệ thống sẽ chặn thao tác bấm giả lập của trợ lý. Khi bật, hệ thống sẽ yêu cầu đăng nhập tài khoản Xiaomi và lắp thẻ SIM.
+- **Điện thoại OPPO, OnePlus, realme (ColorOS / realme UI)**: nếu bấm không có tác dụng, cứ kẹt ở màn hình tiêu đề, hãy bật "Tắt giám sát quyền" ở cuối "Tùy chọn nhà phát triển" và khởi động lại Shizuku. Từ ColorOS 16.0.7 mục này đổi tên thành "Tắt tối ưu hóa hệ thống" và có thể bị ẩn: tạm đổi ngôn ngữ hệ thống sang tiếng Anh, bật `Disable system optimization` ở cuối `Developer options` (phía trên `Autofill`; ở cửa sổ hiện ra bấm `Turn on anyway` dưới cùng), xong đổi lại ngôn ngữ và khởi động lại Shizuku. Chi tiết xem mục 3.3 của [Hướng dẫn kích hoạt Shizuku](/assets/docs/Shizuku_vi_VN.md).
+- Không muốn nghe tiếng game thì bật "Tắt tiếng game khi chạy" trong "Cài đặt", chỉ tắt tiếng game, không ảnh hưởng ứng dụng khác.
+
+**Lưu ý chung:** trong lúc chạy đừng đăng nhập cùng tài khoản trên thiết bị khác, nếu không sẽ bị đá ra; chạy khá tốn pin và máy sẽ nóng, nên vừa sạc vừa chạy.
 
 ## Gặp sự cố thì làm sao
 
-Khi nhiệm vụ chưa xong, trang chủ sẽ hiển thị lý do và cách xử lý, làm theo xong rồi bắt đầu lại; trong "Câu hỏi thường gặp (常见问题)" ở trang "Nhật ký (日志)" cũng liệt kê các bước xử lý đủ loại lỗi. Mấy lỗi hay gặp nhất:
+Khi nhiệm vụ chưa xong, trang chủ sẽ hiện lý do và cách xử lý, làm theo xong rồi bắt đầu lại; phần "Câu hỏi thường gặp" ở trang "Nhật ký" cũng liệt kê cách xử lý các lỗi. Mấy lỗi hay gặp nhất:
 
-- **Dịch vụ phía thiết bị chưa khởi động thành công**: mở Shizuku, xác nhận nó hiển thị "Đang chạy" (điện thoại đã khởi động lại thì phải khởi động lại), rồi quay về hướng dẫn cấp quyền xác nhận trạng thái là "Đã sẵn sàng (已就绪)". Shizuku không khởi động được thì kiểm tra theo hiện tượng tương ứng trong [Hướng dẫn kích hoạt Shizuku](/assets/docs/Shizuku_vi_VN.md).
-- **Hệ thống chặn thao tác chạm giả lập / chạm vào hình ảnh game không phản hồi**: trước tiên xác nhận trong game không có cửa sổ bật lên che màn hình, rồi theo hãng mà bật công tắc tương ứng trong "Tùy chọn nhà phát triển" và khởi động lại dịch vụ Shizuku:
-  - Điện thoại Xiaomi, Redmi: bật "Gỡ lỗi USB (Cài đặt bảo mật)".
-  - Điện thoại OPPO, OnePlus, realme: bật "Tắt giám sát quyền"; ColorOS 16.0.7 trở lên không tìm thấy mục này thì tạm đổi ngôn ngữ hệ thống sang tiếng Anh, bật `Disable system optimization` ở cuối `Developer options` (phía trên `Autofill`) (ở cửa sổ bật lên bấm `Turn on anyway` ở dưới cùng), bật xong đổi lại ngôn ngữ và khởi động lại Shizuku.
-  - Điện thoại vivo, iQOO: nếu máy có "Giả lập chạm qua USB", hãy bật nó.
-- **Điện thoại đang khóa màn hình / điện thoại đã tắt màn hình**: mở khóa rồi bắt đầu lại, trong lúc chạy đừng khóa màn hình; muốn tắt màn hình tiết kiệm pin thì dùng "Tắt màn hình khi game sẵn sàng (游戏就绪后关闭屏幕)".
-- **Cần bạn đăng nhập game trước**: mở game trên điện thoại hoàn tất đăng nhập, vào tới màn hình điều khiển được nhân vật, rồi quay lại trợ lý bắt đầu lại.
-- **Không tìm thấy game**: cài client Honkai: Star Rail tương ứng trước, tự mở một lần, hoàn tất đăng nhập và tải tài nguyên.
-- **Chờ game sẵn sàng quá thời gian**: mở game xem có cần đăng nhập hay cập nhật không; xác nhận đã tắt các cài đặt làm thay đổi hình ảnh hoặc độ phân giải như chế độ tiết kiệm pin, chế độ bảo vệ mắt. Điện thoại Honor tìm và tắt "Độ phân giải thông minh" trong cài đặt hệ thống; điện thoại OPPO, OnePlus, realme nếu cứ đứng ở màn hình tiêu đề bấm không được, hãy bật "Tắt giám sát quyền / Tắt tối ưu hóa hệ thống" như mục "chạm vào hình ảnh game không phản hồi" ở trên và khởi động lại Shizuku.
-- **Lần chạy trước bị dừng bất ngờ**: trợ lý đã bị hệ thống kết thúc. Đặt chế độ tiết kiệm pin của trợ lý và game là "Không hạn chế" và cho phép tự khởi động, đừng dọn dẹp tất cả trong danh sách ứng dụng gần đây.
-- **Game đã thoát**: game thoát bất ngờ khi đang chạy, có thể do hệ thống dọn ứng dụng chạy nền, cũng có thể do game tự văng. Khuyên bấm "Báo cáo sự cố (上报问题)" để gửi bản ghi lượt này cho chúng tôi trước, rồi bắt đầu lại; nếu lặp lại nhiều lần, đừng dọn dẹp tất cả trong danh sách ứng dụng gần đây, và trong cài đặt hệ thống của điện thoại hãy gỡ giới hạn chạy nền cho game và trợ lý (như chế độ pin "Không hạn chế", "Cho phép tiêu hao pin cao khi chạy nền" của vivo, "Cho phép hoạt động nền" của OPPO, tắt "Tự động quản lý" ở "Quản lý khởi động ứng dụng" của Honor…) và cho phép tự khởi động.
+- **Dịch vụ trên thiết bị khởi động không thành công**: mở Shizuku, xem có hiện "Đang chạy" không (điện thoại vừa khởi động lại thì phải khởi động lại Shizuku), rồi quay về hướng dẫn cấp quyền xem trạng thái có phải "Sẵn sàng" không. Shizuku không khởi động được thì dò theo hiện tượng ở chương 8 của [Hướng dẫn kích hoạt Shizuku](/assets/docs/Shizuku_vi_VN.md).
+- **Hệ thống chặn thao tác bấm giả lập / Bấm vào hình ảnh game không có phản hồi**: xem trong game có cửa sổ nào che màn hình không, rồi bật công tắc theo hãng trong "Tùy chọn nhà phát triển" và khởi động lại dịch vụ Shizuku:
+  - Xiaomi, Redmi: bật "Gỡ lỗi USB (Cài đặt bảo mật)".
+  - OPPO, OnePlus, realme: bật "Tắt giám sát quyền"; ColorOS 16.0.7 trở lên không thấy mục này thì tạm đổi ngôn ngữ hệ thống sang tiếng Anh, bật `Disable system optimization` ở cuối `Developer options` (phía trên `Autofill`; ở cửa sổ hiện ra bấm `Turn on anyway` dưới cùng), xong đổi lại ngôn ngữ và khởi động lại Shizuku.
+  - vivo, iQOO: nếu máy có "Giả lập chạm qua USB" thì bật lên.
+- **Điện thoại đang khóa màn hình / Màn hình điện thoại đã tắt**: mở khóa rồi bắt đầu lại, trong lúc chạy đừng khóa màn hình; muốn tắt màn hình cho đỡ tốn pin thì dùng "Tắt màn hình khi game sẵn sàng".
+- **Cần đăng nhập game trước**: mở game trên điện thoại, đăng nhập, vào tới lúc điều khiển được nhân vật, rồi quay lại trợ lý bắt đầu lại.
+- **Không tìm thấy game**: cài client Honkai: Star Rail tương ứng, tự mở một lần, đăng nhập và tải xong tài nguyên; máy cài bản khác thì vào "Cài đặt → Dùng game nào" đổi sang bản đó.
+- **Chờ game sẵn sàng quá thời gian**: mở game xem có cần đăng nhập hay cập nhật không; kiểm tra ngôn ngữ chữ trong game là Tiếng Trung giản thể; tắt các chế độ làm đổi hình ảnh hoặc độ phân giải như tiết kiệm pin, bảo vệ mắt. Điện thoại Honor tìm và tắt "Độ phân giải thông minh" trong cài đặt hệ thống; OPPO, OnePlus, realme cứ đứng ở màn hình tiêu đề bấm không được thì bật "Tắt giám sát quyền / Tắt tối ưu hóa hệ thống" như mục ở trên và khởi động lại Shizuku.
+- **Lần chạy trước bị dừng bất ngờ**: trợ lý đã bị hệ thống đóng. Đặt chế độ pin của trợ lý và game là "Không hạn chế", cho phép tự khởi động, đừng dọn dẹp tất cả trong danh sách ứng dụng gần đây.
+- **Game đã thoát**: game thoát bất ngờ khi đang chạy, có thể do hệ thống dọn ứng dụng nền, cũng có thể do game tự văng. Nên bấm "Báo cáo sự cố" gửi bản ghi lượt này trước rồi mới bắt đầu lại. Nếu lặp lại nhiều lần, đừng dọn dẹp tất cả ứng dụng gần đây, và gỡ giới hạn chạy nền cho game và trợ lý trong cài đặt điện thoại (như chế độ pin "Không hạn chế", "Cho phép tiêu hao pin cao khi chạy nền" của vivo, "Cho phép hoạt động nền" của OPPO, tắt "Tự động quản lý" ở "Quản lý khởi động ứng dụng" của Honor…), đồng thời cho phép tự khởi động.
+- **WebView hệ thống quá cũ / Điện thoại này không chạy được bản web** (Bản web): bấm "Đi cập nhật WebView", cập nhật "Android System WebView" hoặc "Chrome" trong cửa hàng ứng dụng, xong quay lại trợ lý bấm "Kiểm tra lại"; máy cũ không cập nhật được thì bấm "Đổi game khác" để dùng game cài trên điện thoại.
+- **Cần đăng nhập Cloud Star Rail** (Bản web): đăng nhập đã hết hạn, bấm nút ở trang chủ để đăng nhập lại.
+- **Không mở được trang web Cloud Star Rail / Game đám mây không có hình / Mất kết nối game đám mây** (Bản web): kiểm tra mạng (nếu đang dùng dữ liệu di động mà tắt "Cho phép dùng dữ liệu di động" thì kết nối lại Wi‑Fi), chắc chắn tài khoản không bị đăng nhập ở thiết bị khác rồi bắt đầu lại; mãi không mở được thì bấm "Báo cáo sự cố".
+- **Trang web bất ngờ bị thoát** (Bản web): điện thoại thiếu bộ nhớ nên hệ thống đóng tiến trình WebView, trợ lý không bị văng. Đóng bớt ứng dụng nền rồi bắt đầu lại, trợ lý sẽ tự mở lại trang.
+- **Rời đi quá lâu, đã tự kết thúc** (Bản web): rời app hoặc khóa màn hình quá 3 phút, trợ lý đã thoát game đám mây để khỏi phí thời lượng, về trang chủ bắt đầu lại là được.
+- **Trang web Cloud Star Rail đã đổi giao diện** (Bản web): trang web thay đổi khiến trợ lý không nhận diện được, vào "Cài đặt → Giới thiệu" kiểm tra và cập nhật trợ lý; đã là bản mới nhất thì bấm "Báo cáo sự cố".
 - **Lượt trước chưa thoát hẳn**: đợi mười mấy giây rồi bắt đầu; vẫn không được thì dừng dịch vụ trong Shizuku rồi khởi động lại, hoặc khởi động lại điện thoại.
 
-Vẫn không giải quyết được thì báo cáo bản ghi lượt này cho chúng tôi:
+Vẫn không giải quyết được thì gửi bản ghi lượt này cho nhà phát triển bản gốc:
 
-1. Bấm "Báo cáo sự cố (上报问题)" trong thông báo lỗi ở trang chủ để vào trang "Phản hồi sự cố (反馈问题)". Cũng có thể vào bằng cách bấm "Phản hồi (反馈)" ở góc trên bên phải trang "Nhật ký (日志)".
-2. Xem qua nội dung sẽ gửi: nhật ký lượt này, kiểu máy và phiên bản hệ thống, cùng hình ảnh game lúc xảy ra lỗi. Hình ảnh game đã che UID, bấm ảnh thu nhỏ để phóng to kiểm tra, không muốn đính kèm thì có thể tắt.
-3. Muốn nói thêm thì điền vào "Mô tả thêm (补充说明)", ví dụ bị kẹt ở màn hình nào, trước đây có dùng bình thường không. Đừng điền số QQ hoặc số điện thoại.
-4. Bấm "Báo cáo một chạm (一键上报)". Thành công sẽ hiện một mã (ví dụ A7K3-F9QX). Nếu cần phản hồi, bấm "Sao chép mã (复制编号)" và kèm mã này, chúng tôi sẽ tìm được bản ghi lần đó.
+1. Bấm "Báo cáo sự cố" trong thông báo lỗi ở trang chủ để vào trang "Phản hồi sự cố". Cũng có thể bấm "Phản hồi" ở góc trên bên phải trang "Nhật ký".
+2. Xem qua nội dung sẽ gửi: nhật ký lượt này, kiểu máy và phiên bản hệ thống, cùng hình ảnh game lúc xảy ra lỗi. Hình đã tự che UID trong game và ID thông hành của game đám mây (màn hình đăng nhập và mã xác minh không bị chụp); bấm ảnh thu nhỏ để phóng to kiểm tra, không muốn đính kèm thì tắt đi.
+3. Muốn nói thêm thì điền vào "Mô tả thêm", ví dụ kẹt ở màn hình nào, trước đây có dùng bình thường không. Nhà phát triển là người Trung Quốc, nên viết bằng tiếng Trung hoặc tiếng Anh. Đừng điền số điện thoại hay tài khoản mạng xã hội.
+4. Bấm "Báo cáo một chạm". Thành công sẽ hiện một mã (ví dụ A7K3-F9QX). Khi cần hỏi thêm, bấm "Sao chép mã" và gửi kèm mã này để họ tìm được bản ghi.
 
-Nội dung báo cáo chỉ nhà phát triển xem được, nhật ký và ảnh chụp màn hình thường được lưu 30 ngày. Báo cáo là của lượt gần nhất, nên phải báo cáo trước khi bắt đầu lại; mỗi lượt chỉ báo cáo được một lần, muốn bổ sung tình hình thì gửi mã kèm mô tả cho chúng tôi. Các mã đã báo cáo có thể tìm trong "Lịch sử báo cáo (上报记录)" ở cuối trang phản hồi.
+Chỉ nhà phát triển xem được nội dung báo cáo, nhật ký và ảnh thường được lưu 30 ngày. Báo cáo là của lượt gần nhất, nên phải gửi trước khi bắt đầu lại; mỗi lượt chỉ gửi được một lần, muốn bổ sung thì gửi mã kèm mô tả. Các mã đã gửi nằm trong "Lịch sử báo cáo" ở cuối trang phản hồi.
 
-Khi mạng kém, tạm thời không báo cáo được, có thể bấm "Lưu vào điện thoại (保存到手机)" để đóng gói bản ghi lượt này thành tệp, rồi tải lên [GitHub Issues](https://github.com/moesnow/March7thAssistant/issues).
+Khi mạng kém, tạm thời không gửi được, bấm "Lưu vào điện thoại" để đóng gói bản ghi lượt này thành tệp, rồi tải lên [GitHub Issues của bản gốc](https://github.com/moesnow/March7thAssistant/issues). Riêng lỗi dịch tiếng Việt thì báo ở [repo bản Việt hóa](https://github.com/Vynoxel/March7th-Assistant/issues).
 
 ## Cập nhật
 
-Khi có phiên bản mới, đầu trang chủ sẽ hiện "Có phiên bản mới (有新版本)", bấm vào là vào trang cập nhật. Cũng có thể ở mục "Giới thiệu (关于)" cuối "Cài đặt (设置)" bấm "Cập nhật ứng dụng (应用更新)", rồi bấm "Kiểm tra cập nhật (检查更新)":
+Khi có bản mới, đầu trang chủ sẽ hiện "Có bản mới", bấm vào là vào trang cập nhật. Cũng có thể vào mục "Giới thiệu" ở cuối "Cài đặt", bấm "Cập nhật ứng dụng" rồi "Kiểm tra cập nhật":
 
-- Nguồn tải có thể chọn **GitHub** (miễn phí) hoặc **Mirror酱** (tốc độ cao ở Trung Quốc, cần điền CDK), hai kênh là cùng một gói cài.
-- Tải xong bấm "Cài cập nhật (安装更新)", xác nhận trong trình cài đặt của hệ thống là được, cài đặt cũ được giữ nguyên. Không cài được khi nhiệm vụ đang chạy, chờ nhiệm vụ kết thúc rồi cài.
-- "Kênh phiên bản (版本渠道)" mặc định là "Bản chính thức (正式版)", thường không cần đổi.
+- Ở "Nguồn tải" hãy chọn **GitHub** để nhận bản Việt hóa. **MirrorChyan** chỉ có bản gốc tiếng Trung, không cài đè lên bản Việt hóa được.
+- Tải xong bấm "Cài bản cập nhật", xác nhận trong trình cài đặt của hệ thống là được, cài đặt cũ được giữ nguyên. Đang chạy nhiệm vụ thì không cài được, chờ nhiệm vụ kết thúc.
+- "Kênh phiên bản" mặc định là "Bản chính thức", thường không cần đổi.
 
 ## Câu hỏi thường gặp
 
 ### Q: Bản Android và bản máy tính khác nhau thế nào?
 
-Bản Android hiện hỗ trợ Hằng ngày, Huấn luyện hằng ngày, Tiêu thể lực và mã đổi quà, mỗi lần cần tự bấm bắt đầu. Bản máy tính đầy đủ hơn: làm được Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, càn quét bản đồ, Ánh Sáng Kho Báu…, còn hỗ trợ tự chạy theo lịch hẹn giờ và gửi thông báo. Có thể dùng kết hợp cả hai, tải bản máy tính xem [trang chính thức](https://m7a.top/#download).
+Bản Android dùng "Game cài trên điện thoại" thì làm được Hằng ngày, Huấn luyện hằng ngày, Tiêu thể lực và Mã đổi quà; dùng "Bản web" thì có thêm Chạy toàn bộ, Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Ánh Sáng Kho Báu (Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế), Vũ Trụ Mô Phỏng: Vùng Không Biết và Planarcadia Reverie, nhưng lần nào cũng phải tự bấm bắt đầu. Bản máy tính còn có càn quét bản đồ, tự chạy theo lịch hẹn giờ và gửi thông báo. Dùng kết hợp cả hai được, tải bản máy tính ở [trang phát hành bản Việt hóa](https://github.com/Vynoxel/March7th-Assistant/releases/latest).
 
-### Q: Có nhất thiết phải dùng máy tính không?
+### Q: Chơi máy chủ Việt Nam có chạy được Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân không?
 
-Android 11 trở lên thì không cần, dùng gỡ lỗi không dây của Shizuku là cấp quyền được ngay trên điện thoại. Android 10 khởi động Shizuku cần nối máy tính một lần, sau đó mỗi lần khởi động lại điện thoại đều phải nối lại.
+Trên Android thì không, vì các nhiệm vụ đó chỉ có ở Bản web, mà Bản web chỉ nhận tài khoản máy chủ chính thức Trung Quốc. Muốn chạy với tài khoản Việt Nam, hãy dùng [bản máy tính](/assets/docs/Tutorial_vi_VN.md) với game cài trên Windows.
+
+### Q: Có nhất thiết phải dùng máy tính hoặc cài Shizuku không?
+
+Không. Chọn "Bản web" thì không cần Shizuku, Root hay máy tính, cài trợ lý và đăng nhập tài khoản Cloud Star Rail là chạy được. Muốn dùng màn hình ảo chạy nền thì Android 11 trở lên cấp quyền ngay trên điện thoại bằng gỡ lỗi không dây của Shizuku; chỉ Android 10 mới phải nối máy tính một lần để khởi động Shizuku, và sau mỗi lần khởi động lại điện thoại phải nối lại.
 
 ### Q: Trong lúc chạy điện thoại có làm việc khác được không?
 
-Được. Game chạy trong màn hình ảo chạy nền, màn hình điện thoại dùng bình thường, xem video, nhắn tin đều không vấn đề. Chỉ là đừng khóa màn hình, đừng bấm nút nguồn, cũng đừng dọn dẹp tất cả trong danh sách ứng dụng gần đây. Hiệu năng điện thoại có hạn, cùng lúc chơi game nặng khác có thể bị giật.
+Tùy bạn chọn cách nào:
+
+- **Game cài trên điện thoại** (kể cả app Cloud Star Rail): được. Game chạy trong màn hình ảo, điện thoại vẫn xem video, nhắn tin bình thường. Chỉ là đừng khóa màn hình, đừng bấm nút nguồn, đừng dọn dẹp tất cả ứng dụng gần đây. Hiệu năng điện thoại có hạn, chơi thêm game nặng khác có thể bị giật.
+- **Bản web**: phải ở lại trong trợ lý và để màn hình sáng (có thể bấm "Làm tối" cho đỡ tốn pin). Rời app hoặc khóa màn hình thì nhiệm vụ tạm dừng, quay lại bấm "Tiếp tục nhiệm vụ" là chạy tiếp; tạm dừng quá 3 phút sẽ tự dừng lượt này và thoát game đám mây.
 
 ### Q: Dùng trợ lý có rủi ro không?
 
-Có. Tuyên bố chơi game công bằng của Honkai: Star Rail cấm dùng script và các công cụ bên thứ ba, vi phạm có thể bị trừ phần thưởng thậm chí khóa tài khoản. Bản Android cũng hoàn thành nhiệm vụ bằng cách nhận diện hình ảnh game và giả lập chạm, hãy tìm hiểu rủi ro rồi tự quyết định có dùng hay không.
+Có. Tuyên bố chơi game công bằng của Honkai: Star Rail cấm dùng script và các công cụ bên thứ ba, vi phạm có thể bị trừ phần thưởng, thậm chí khóa tài khoản. Bản Android cũng làm nhiệm vụ bằng cách nhận diện hình ảnh game và giả lập thao tác bấm, hãy tìm hiểu rủi ro rồi tự quyết định có dùng hay không.
 
-### Q: Server Bilibili, server quốc tế hoặc trình giả lập trên máy tính có dùng được không?
+### Q: Máy chủ nào dùng được? Trình giả lập trên máy tính có dùng được không?
 
-Bản Android hiện hỗ trợ server chính thức Trung Quốc, server Bilibili, server quốc tế và Cloud Star Rail, chọn bản đã cài trên điện thoại ở "Client game (游戏客户端)". Trình giả lập trên máy tính có thể kết nối bằng chế độ "Thiết bị Android (ADB)" của bản máy tính, xem mục tiếp theo.
+- **Game cài trên điện thoại** (màn hình ảo chạy nền): máy chủ Việt Nam, quốc tế, chính thức Trung Quốc và Bilibili, chọn bản đã cài ở "Cài đặt → Dùng game nào".
+- **Bản web** và **App Cloud Star Rail**: hiện chỉ có máy chủ chính thức Trung Quốc.
+- **Trình giả lập trên máy tính**: cài bản Android trong trình giả lập, hoặc kết nối bằng cách chạy "Thiết bị Android" của bản máy tính, xem mục tiếp theo.
 
 ### Q: Có thu thập dữ liệu của tôi không?
 
-Bản Android mặc định bật "Thu thập dữ liệu sử dụng ẩn danh (匿名使用数据收集)", dùng mã cài đặt tạo ngẫu nhiên để thống kê mức độ hoạt động. Nội dung gửi đi là phiên bản app, phiên bản hệ thống, hãng và kiểu máy, kiến trúc CPU, cùng thống kê loại nhiệm vụ, cách cấp quyền, client game, kết quả, thời gian và bước bị lỗi…, không chứa tài khoản game. Không muốn tham gia thì có thể tắt ở "Cài đặt → Giới thiệu (设置 → 关于)", tắt rồi sẽ xóa dữ liệu chưa gửi.
+Bản Android mặc định bật "Thu thập dữ liệu sử dụng ẩn danh", dùng mã cài đặt tạo ngẫu nhiên để thống kê mức độ hoạt động, gửi về nhà phát triển bản gốc. Nội dung gồm phiên bản app, phiên bản hệ thống, hãng và kiểu máy, kiến trúc CPU, cùng thống kê cách chạy, loại nhiệm vụ, cách cấp quyền, game đang dùng (bản web có thêm nhà cung cấp và phiên bản WebView), kết quả, thời gian và bước bị lỗi…, không chứa tài khoản game, ID thông hành hay thông tin đăng nhập. Không muốn tham gia thì tắt ở "Cài đặt → Giới thiệu", tắt rồi dữ liệu chưa gửi sẽ bị xóa.
 
-Nhật ký và ảnh chụp màn hình chỉ được gửi khi bạn bấm "Báo cáo một chạm (一键上报)" hoặc "Chia sẻ cho… (分享给…)", tắt thu thập dữ liệu sử dụng vẫn báo cáo được như thường.
+Nhật ký và ảnh chụp chỉ được gửi khi bạn bấm "Báo cáo một chạm" hoặc "Chia sẻ đến…", tắt thu thập dữ liệu vẫn báo cáo được như thường.
 
 ## Cách khác: dùng máy tính điều khiển điện thoại hoặc trình giả lập
 
-Nếu bạn có máy tính Windows, cũng có thể để Trợ lý [bản máy tính](/assets/docs/Tutorial_vi_VN.md) kết nối điện thoại hoặc trình giả lập (như MuMu) qua ADB để chạy Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, điện thoại không cần cài Shizuku, còn có thể kết hợp lịch hẹn giờ của bản máy tính.
+Nếu có máy tính Windows, bạn cũng có thể để [bản máy tính](/assets/docs/Tutorial_vi_VN.md) kết nối điện thoại hoặc trình giả lập (như MuMu) qua ADB để chạy Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực. Điện thoại không cần cài Shizuku, còn dùng được lịch hẹn giờ của bản máy tính.
 
 1. **Chuẩn bị thiết bị.**
-   - Điện thoại: bật "Gỡ lỗi USB" trong tùy chọn nhà phát triển, nối cáp với máy tính, khi điện thoại hiện "Cho phép gỡ lỗi USB?" đánh dấu "Luôn cho phép" rồi bấm "OK". Xiaomi, Redmi còn phải bật "Gỡ lỗi USB (Cài đặt bảo mật)".
-   - Trình giả lập: nên đặt độ phân giải trong cài đặt trình giả lập là 1280×720 (màn hình ngang, 240 DPI), khởi động lại trình giả lập.
+   - Điện thoại: bật "Gỡ lỗi USB" trong tùy chọn nhà phát triển, nối cáp với máy tính, khi điện thoại hiện "Cho phép gỡ lỗi USB?" thì đánh dấu "Luôn cho phép" rồi bấm "OK". Xiaomi, Redmi còn phải bật "Gỡ lỗi USB (Cài đặt bảo mật)".
+   - Trình giả lập: nên đặt độ phân giải là 1280×720 (màn hình ngang, 240 DPI) rồi khởi động lại trình giả lập.
 2. Mở trợ lý bản máy tính, vào "Cài đặt → Cách chạy", chọn "Thiết bị Android".
 3. Ở "Thiết bị Android" bấm "Làm mới" để tìm thiết bị; máy tính chưa có adb thì bấm "Tải adb". Trình giả lập thì bấm "Kết nối thủ công" và nhập địa chỉ, MuMu mặc định là `127.0.0.1:16384`.
-4. Ở "Client game" chọn game đã cài trên thiết bị: server chính thức, server Bilibili, server quốc tế hoặc Cloud Star Rail. Khi chọn Cloud Star Rail, phía dưới cùng trang còn cài được thời lượng trả phí, thời gian chờ xếp hàng tối đa và có cho phép dùng dữ liệu di động không.
-5. Ở "Kiểm tra môi trường" bấm "Bắt đầu kiểm tra", xử lý các mục chưa đạt theo hướng dẫn. Đạt hết rồi thì có thể chạy nhiệm vụ ở trang chủ.
+4. Ở "Client game" chọn game đã cài trên thiết bị. Khi chọn Cloud Star Rail, phía dưới cùng trang còn đặt được thời lượng trả phí, thời gian chờ xếp hàng tối đa và có cho phép dùng dữ liệu di động không.
+5. Ở "Kiểm tra môi trường" bấm "Bắt đầu kiểm tra", xử lý các mục chưa đạt theo hướng dẫn. Đạt hết rồi thì chạy nhiệm vụ ở trang chủ được.
 
-Nếu thích vọc vạch, còn có thể chạy trợ lý ở chế độ game đám mây trong Termux, xem [Triển khai Termux trên Android](/assets/docs/Termux_vi_VN.md). Cách này cần kiến thức Linux nhất định, không khuyên người mới dùng.
+Thích vọc vạch thì còn có thể chạy trợ lý ở chế độ game đám mây trong Termux, xem [Triển khai Termux trên Android](/assets/docs/Termux_vi_VN.md). Cách này cần biết chút Linux, không khuyên người mới dùng.

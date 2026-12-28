@@ -22,7 +22,7 @@ Windows và macOS (Apple Silicon, macOS 15 trở lên) đều có gói cài dùn
 
 **Thiết bị di động** nghĩa là game chạy trên điện thoại, máy tính bảng Android, trình giả lập hoặc PlayCover trên macOS, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và nhận phần thưởng, các nhiệm vụ khác như Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, càn quét bản đồ tạm chưa hỗ trợ. Hiện có ba cách dùng, dùng chung một quy trình di động, các nhiệm vụ hỗ trợ về cơ bản giống nhau:
 
-- **Bản Android**: cài thẳng trên điện thoại hoặc máy tính bảng Android, nhờ Shizuku hoặc Root để chạy game ở nền, chi tiết xem [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md).
+- **Bản Android**: cài thẳng trên điện thoại hoặc máy tính bảng Android, nhờ Shizuku hoặc Root để chạy game ở nền, hoặc dùng "Bản web" không cần cấp quyền, chi tiết xem [Hướng dẫn bản Android](/assets/docs/Android_vi_VN.md).
 - **"Thiết bị Android" của bản máy tính**: ở "Cài đặt → Cách chạy" của bản máy tính chọn "Thiết bị Android", kết nối điện thoại hoặc trình giả lập (như MuMu) qua ADB. Điện thoại không cần cài Shizuku, còn kết hợp được lịch hẹn giờ của bản máy tính. Cách kết nối xem mục "Thiết bị Android" bên dưới.
 - **"PlayCover" trên macOS (thử nghiệm)**: trên Mac chip Apple Silicon, chạy bản game iOS qua PlayCover có giao diện MaaTools, dùng lại cùng quy trình di động (tạm chưa hỗ trợ mã đổi quà), không chiếm chuột. Chi tiết xem [PlayCover (macOS)](/assets/docs/PlayCover_vi_VN.md).
 

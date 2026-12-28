@@ -45,7 +45,7 @@ Gặp sự cố, hãy xem trước khi hỏi: [Câu hỏi thường gặp](../as
 - **Hằng ngày**: Tiêu thể lực, Huấn luyện hằng ngày, nhận thưởng, Ủy thác, dọn bản đồ
 - **Hằng tuần**: Dư Âm Chiến Đấu, Vũ Trụ Mô Phỏng, Vũ Trụ Sai Phân, Chiến Tranh Tiền Tệ, Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế
 - **Cloud Star Rail**: hỗ trợ chạy nền, chạy không cửa sổ và chạy bằng [Docker](../assets/docs/Docker_vi_VN.md)
-- **Bản Android**: cài thẳng lên điện thoại, game chạy trong màn hình ảo ở nền, hỗ trợ Tiêu thể lực, Dư Âm Chiến Đấu, Huấn luyện hằng ngày và Nhận thưởng, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md)
+- **Bản Android**: cài thẳng lên điện thoại. Game cài trên máy (có máy chủ Việt Nam) chạy trong màn hình ảo ở nền, làm Hằng ngày, Tiêu thể lực, Huấn luyện hằng ngày và Mã đổi quà; "Bản web" không cần Shizuku/Root, làm được nhiều hơn nhưng chỉ nhận tài khoản máy chủ Trung Quốc, xem [Hướng dẫn bản Android](../assets/docs/Android_vi_VN.md)
 - **PlayCover (macOS, thử nghiệm)**: chạy bản game iOS trên Mac chip Apple Silicon, không chiếm chuột, xem [PlayCover (macOS)](../assets/docs/PlayCover_vi_VN.md)
 - **Luân phiên nhiều tài khoản**: bản Windows chạy client trên máy có thể thêm nhiều tài khoản và làm nhiệm vụ lần lượt theo thứ tự; máy chủ chính thức Trung Quốc đổi tài khoản ngay trong khung đăng nhập của game, lịch hẹn giờ và `m7a.exe --account` cũng chạy được theo tài khoản, xem [Chi tiết tính năng và cài đặt](../assets/docs/Reference_vi_VN.md)
 - **Xuất lịch sử Bước Nhảy**: hỗ trợ chuẩn [UIGF](https://uigf.org/zh/standards/uigf.html)/[SRGF](https://uigf.org/zh/standards/srgf.html)
