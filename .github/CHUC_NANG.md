@@ -12,7 +12,7 @@ Hằng ngày
 
 Hằng tuần
 - Dư Âm Chiến Đấu
-- Vũ Trụ Mô Phỏng, Vũ Trụ Sai Phân
+- Vũ Trụ Mô Phỏng, Vùng Không Biết, Vũ Trụ Sai Phân
 - Chiến Tranh Tiền Tệ
 - Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế
 
@@ -30,12 +30,26 @@ Khác
 
 ## Android
 
-- Hằng ngày: Mã đổi quà → mục tiêu bồi dưỡng → Dư Âm Chiến Đấu → Tiêu thể lực → Nhận thưởng → Huấn luyện hằng ngày
+Dùng game cài trên điện thoại (máy chủ Việt Nam, quốc tế, chính thức Trung Quốc, Bilibili, app Cloud Star Rail)
 - Game chạy trong màn hình ảo ở nền, cần Shizuku hoặc Root
-- Hỗ trợ client CN, Global, VN (`com.HoYoverse.hkrpgvn`), Cloud Star Rail
-- Cập nhật trong app từ repo này, có kênh thử nghiệm
+- Hằng ngày: Mã đổi quà → Dư Âm Chiến Đấu → Tiêu thể lực → Nhận thưởng → Huấn luyện hằng ngày
+- Mã đổi quà, Huấn luyện hằng ngày, Tiêu thể lực chạy riêng được
 
-Chưa có trên Android: Vũ Trụ Mô Phỏng/Phân Kỳ, Chiến Tranh Tiền Tệ, Hỗn Độn/Hư Cấu/Tận Thế, Tự động hội thoại.
+Dùng «Bản web» (Cloud Star Rail, chỉ tài khoản máy chủ chính thức Trung Quốc)
+- Không cần Shizuku, Root hay tải game; phải để app mở và màn hình sáng
+- Mọi nhiệm vụ ở trên, thêm Chạy toàn bộ, Chiến Tranh Tiền Tệ, Vũ Trụ Sai Phân, Hồi Ức Hỗn Độn, Kể Chuyện Hư Cấu, Ảo Ảnh Tận Thế, dọn Di Vật hằng tuần
+- Nhiệm vụ chuyên đề: Vũ Trụ Mô Phỏng: Vùng Không Biết, sự kiện Planarcadia Reverie
+
+Khác
+- Chọn ngôn ngữ app: theo hệ thống, Tiếng Việt, 简体中文
+- Cập nhật trong app từ repo này
+
+Chưa có trên Android: Vũ Trụ Mô Phỏng thường, càn quét bản đồ, tự động hội thoại, hẹn giờ, gửi thông báo.
+
+## macOS
+
+- Cloud Star Rail bằng trình duyệt có sẵn của máy, chạy nền không cửa sổ
+- PlayCover (thử nghiệm), hoặc điều khiển thiết bị Android qua ADB
 
 ## Docker
 

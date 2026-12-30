@@ -20,7 +20,9 @@ Nếu bạn mua và điền CDK, khi cập nhật sẽ không phải vật lộn
 
 A: Điện thoại Android có thể cài thẳng bản Android (cần điện thoại 64-bit Android 10 trở lên), game chạy trong màn hình ảo chạy nền, trong lúc chạy vẫn dùng điện thoại bình thường.
 
-Bản Android cần cấp quyền qua Shizuku (không cần Root) hoặc Root, từ Android 11 trở lên có thể làm toàn bộ chỉ bằng điện thoại; hiện hỗ trợ Hằng ngày, Huấn luyện hằng ngày và Tiêu thể lực, hỗ trợ server chính thức Trung Quốc, server Bilibili, server quốc tế và Cloud Star Rail (ngôn ngữ trong game phải là Tiếng Trung giản thể).
+Dùng game cài trên điện thoại thì cần cấp quyền qua Shizuku (không cần Root) hoặc Root, từ Android 11 trở lên làm được toàn bộ chỉ bằng điện thoại; hỗ trợ Hằng ngày, Huấn luyện hằng ngày, Tiêu thể lực và Mã đổi quà, trên máy chủ Việt Nam, quốc tế, chính thức Trung Quốc, Bilibili và app Cloud Star Rail (chữ trong game phải là Tiếng Trung giản thể).
+
+Dùng "Bản web" thì không cần cấp quyền và làm được nhiều nhiệm vụ hơn, nhưng chỉ nhận tài khoản máy chủ chính thức Trung Quốc và phải để app mở trong lúc chạy.
 
 Các bước tải về và cấp quyền xem [Hướng dẫn sử dụng bản Android](/assets/docs/Android_vi_VN.md). iPhone tạm thời chưa hỗ trợ.
 
