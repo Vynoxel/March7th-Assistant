@@ -76,6 +76,7 @@ import top.m7a.ui.FeedbackNotice
 import top.m7a.ui.GitHubUpdateReleases
 import top.m7a.ui.HOME_TASKS
 import top.m7a.ui.M7ATheme
+import top.m7a.ui.MirrorUpdateReleases
 import top.m7a.ui.normalizeHolidayPreference
 import top.m7a.ui.Notice
 import top.m7a.ui.NoticeEvent
@@ -88,6 +89,7 @@ import top.m7a.ui.demoFrom
 import top.m7a.ui.rememberDemoUpdater
 import top.m7a.ui.rememberedWebLogin
 import top.m7a.ui.reportServerFrom
+import top.m7a.ui.resolveAndroidUpdateRelease
 import top.m7a.ui.unknownApkSourcesIntent
 
 /** 正式界面的宿主。任务状态和操作都走 TaskController，这里只处理系统权限、文件选择和外部跳转。 */

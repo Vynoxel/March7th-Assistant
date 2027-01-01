@@ -2,6 +2,7 @@
 
 Chỉ ghi thay đổi của bản Việt hóa. Dòng `- ` mới thêm sẽ lên release kế tiếp, dòng mới ghi trên cùng.
 
+- Chặn app tự lấy bản gốc từ MirrorChyan khi GitHub lỗi (bản gốc mới thêm); sửa đồng bộ bị dừng từ 29/12
 - Android: thêm «Ngôn ngữ ứng dụng» trong Cài đặt → Giao diện (theo hệ thống, Tiếng Việt, Tiếng Trung)
 - Dịch lại hướng dẫn bản Android
 - Dịch bản gốc v2026.12.26: changelog, gợi ý chiến lược Chiến Tranh Tiền Tệ, giao diện ngày lễ, 39 dòng log

@@ -255,6 +255,17 @@ EDITS = {
         ("class MainActivity : ComponentActivity() {\n",
          "class MainActivity : ComponentActivity() {\n"
          "    override fun attachBaseContext(newBase: Context) = super.attachBaseContext(newBase.withAppLanguage())\n\n"),
+        # GitHub only, without the MirrorChyan fallback (it would offer the official build).
+        ("            resolveAndroidUpdateRelease(\n"
+         "                channel = channel,\n"
+         "                source = preferences.source,\n"
+         "                readCdk = { if (preferences.hasCdk) preferences.readCdk() else null },\n"
+         "                fetchGitHub = GitHubUpdateReleases::latest,\n"
+         "                fetchMirror = { ch, cdk ->\n"
+         "                    MirrorUpdateReleases.latest(ch, BuildConfig.VERSION_NAME, cdk, Build.SUPPORTED_ABIS.toList())\n"
+         "                },\n"
+         "            )\n",
+         "            GitHubUpdateReleases.latest(channel)\n"),
     ],
     "Android/app/src/main/kotlin/top/m7a/TaskRunnerService.kt": [
         ("class TaskRunnerService : Service() {\n",
@@ -264,8 +275,14 @@ EDITS = {
     # Desktop updater: this repo's releases on GitHub (MirrorChyan serves the official build).
     "module/update/version_check.py": [
         ('GITHUB_REPO = "moesnow/March7thAssistant"', f'GITHUB_REPO = "{REPO}"'),
-        ('    if need_asset and source == "MirrorChyan" and cdk:\n',
+        ('    if need_asset and source == "MirrorChyan" and clean_cdk:\n',
          '    if False:  # Vietnamese build: MirrorChyan only has the official build\n'),
+        # Nor may a failed GitHub check fall back to MirrorChyan's notes: they describe the official release.
+        ("    mirrorchyan_manifest_fallback: bool = True,\n", "    mirrorchyan_manifest_fallback: bool = False,\n"),
+    ],
+    "app/tools/check_update.py": [
+        ('            if in_app_update and source == "MirrorChyan" and cdk:\n',
+         '            if False:  # Vietnamese build: MirrorChyan only has the official build\n'),
     ],
     # Vietnamese for the app's own Chinese log lines, at display time (ViAppLog.kt).
     "Android/app/src/main/kotlin/top/m7a/TaskController.kt": [

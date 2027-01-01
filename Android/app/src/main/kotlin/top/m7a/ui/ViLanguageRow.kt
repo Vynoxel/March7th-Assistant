@@ -2,6 +2,7 @@ package top.m7a.ui
 
 import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.DropdownMenu
@@ -37,7 +38,7 @@ internal fun ViLanguageRow(busy: Boolean) {
         onClick = { menu = true },
         trailing = {
             Box {
-                OutlinedButton({ menu = true }, enabled = !busy) {
+                OutlinedButton({ menu = true }, enabled = !busy, contentPadding = PaddingValues(start = 12.dp, end = 6.dp)) {
                     Text(languageLabel(current), maxLines = 1)
                     Icon(M7Icons.ExpandMore, null, Modifier.size(18.dp))
                 }

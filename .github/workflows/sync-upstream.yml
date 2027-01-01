@@ -62,6 +62,9 @@ jobs:
               set -e
               if (( rc == 0 )); then
                 fails=0
+                # Close the failure notice, or the next breakage would find it open and stay silent.
+                gh issue list -R "$GITHUB_REPOSITORY" --state open --search 'in:title "Đồng bộ bản gốc bị lỗi"' --json number -q '.[].number' \
+                  | xargs -r -n1 gh issue close -R "$GITHUB_REPOSITORY" || true
               else
                 fails=$((fails + 1))
                 echo "::warning::Sync attempt failed ($fails in a row), retrying in 5 minutes"
